@@ -1,0 +1,57 @@
+:root {
+  --mit-body-color: #5A5860;
+  --mit-theme-color: #FFCF4E;
+  --mit-primary-color: #073D30;
+  --mit-primary-color-2: #055C4D;
+  --mit-secondary-color: #FE4E15;
+  --mit-pink-color: #FF73AE;
+  --mit-white-color: #fff;
+  --mit-black-color: #000;
+  --mit-heading-color: #121018;
+  --mit-grey-color: #F2F0EC;
+  --mit-grey-color-2: #F8F3E7;
+}
+
+:root {
+  --mit-font-body: "Inter", serif;
+  --mit-font-heading: "Fraunces", serif;
+  --mit-font-heading-2: "Libre Baskerville", serif;
+  --mit-font-sub-heading: "Sue Ellen Francisco", serif;
+  --mit-font-sub-heading-2: "Tillana", system-ui;
+}
+
+.fns-16 {
+  font-size: 16px;
+  line-height: 24px;
+}
+.fns-18 {
+  font-size: 18px;
+  line-height: 24px;
+}
+.fns-20 {
+  font-size: 20px;
+  line-height: 32px;
+}
+.fns-26 {
+  font-size: 26px;
+}
+.fns-28 {
+  font-size: 28px;
+}
+.fns-34 {
+  font-size: 34px;
+}
+.fns-50 {
+  font-size: 50px;
+}
+@media (max-width: 767px) {
+  .fns-50 {
+    font-size: 45px;
+  }
+}
+.fns-60 {
+  font-size: 60px;
+}
+.fns-80 {
+  font-size: 80px;
+}/*# sourceMappingURL=index.css.map */

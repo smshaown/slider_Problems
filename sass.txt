@@ -1,0 +1,3 @@
+sass --watch "C:\Users\Salim Rana\Dropbox\Web-02\wehelp\assets\scss\main.scss":"C:\Users\Salim Rana\Dropbox\Web-02\wehelp\assets\css\style.css"
+
+sass --watch "C:\Users\Salim Rana\Dropbox\Web-02\wehelp\assets\scss\main.scss":"C:\Users\Salim Rana\Dropbox\Web-02\wehelp\assets\css\style.css"
