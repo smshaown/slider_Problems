@@ -5,18 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML Pack 01</title>
+
+    <!-- CSS Libraries -->
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/magnific-popup.css">
     <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/fontawesome-pro.css">
     <link rel="stylesheet" href="assets/css/style.css">
-
 </head>
 
 <body>
-    <!--========== header start ==========-->
+    <!--========== Header Start ==========-->
     <header class="mit-header-area">
-        <!--====== Top Bar ======-->
+
+        <!-- Top Bar -->
         <div class="mit-header-top">
             <div class="container mit-header-top-inner">
                 <p class="mit-header-top-text">
@@ -27,23 +29,24 @@
             </div>
         </div>
 
-        <!--====== Main Header ======-->
+        <!-- Main Header -->
         <div class="mit-header__main">
             <div class="container mit-header__main-menu">
 
+                <!-- Logo -->
                 <div class="mit-header__main-menu-logo">
                     <a href="index.html" class="logo-img">
                         <img src="https://themes.pixelstrap.net/katie/assets/images/logo/logo.png" alt="Logo">
                     </a>
                 </div>
 
-
-                <nav class="mit-header__main-menu-nav">
+                <!-- Navigation -->
+                <nav class="mit-header__main-menu-nav" aria-label="Primary Navigation">
                     <ul>
                         <li>
                             <a href="#" class="nav-link">
                                 <span data-text="Home"><span>Home</span></span>
-                                <svg class="icon" width="24" height="24" viewBox="0 0 24 24">
+                                <svg class="icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
                                     <path d="M5 9.01266L6.0219 8L12 13.9747L17.9781 8L19 9.01266L12 16L5 9.01266Z"
                                         fill="currentColor" />
                                 </svg>
@@ -52,28 +55,37 @@
                         <li>
                             <a href="#" class="nav-link">
                                 <span data-text="Shop"><span>Shop</span></span>
-                                <svg class="icon" width="24" height="24" viewBox="0 0 24 24">
+                                <svg class="icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
                                     <path d="M5 9.01266L6.0219 8L12 13.9747L17.9781 8L19 9.01266L12 16L5 9.01266Z"
                                         fill="currentColor" />
                                 </svg>
                             </a>
+                            <!-- Submenu -->
+                            <ul class="nav-submenu">
+                                <li><a href="#">Collection Left Sidebar</a></li>
+                                <li><a href="#">Collection Right Sidebar</a></li>
+                                <li><a href="#">Collection No Sidebar</a></li>
+                                <li><a href="#">Collection 3 Grid</a></li>
+                                <li><a href="#">Collection 4 Grid</a></li>
+                                <li><a href="#">Collection List View</a></li>
+                                <li><a href="#">Collection Slider</a></li>
+                                <li><a href="#">Offcanvas Filter</a></li>
+                                <li><a href="#">Load More</a></li>
+                            </ul>
                         </li>
-
                         <li>
                             <a href="#" class="nav-link">
                                 <span data-text="Product"><span>Product</span></span>
-                                <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
-                                    viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
                                     <path d="M5 9.01266L6.0219 8L12 13.9747L17.9781 8L19 9.01266L12 16L5 9.01266Z"
                                         fill="currentColor"></path>
-                                </svg></a>
+                                </svg>
+                            </a>
                         </li>
                         <li>
                             <a href="#" class="nav-link">
                                 <span data-text="FashiOffers"><span>FashiOffers</span></span>
-
-                                <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
-                                    viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
                                     <path d="M5 9.01266L6.0219 8L12 13.9747L17.9781 8L19 9.01266L12 16L5 9.01266Z"
                                         fill="currentColor"></path>
                                 </svg>
@@ -82,9 +94,7 @@
                         <li>
                             <a href="#" class="nav-link">
                                 <span data-text="Page"><span>Page</span></span>
-
-                                <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
-                                    viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
                                     <path d="M5 9.01266L6.0219 8L12 13.9747L17.9781 8L19 9.01266L12 16L5 9.01266Z"
                                         fill="currentColor"></path>
                                 </svg>
@@ -93,8 +103,7 @@
                         <li>
                             <a href="#" class="nav-link">
                                 <span data-text="Blog"><span>Blog</span></span>
-                                <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
-                                    viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
                                     <path d="M5 9.01266L6.0219 8L12 13.9747L17.9781 8L19 9.01266L12 16L5 9.01266Z"
                                         fill="currentColor"></path>
                                 </svg>
@@ -103,47 +112,39 @@
                         <li>
                             <a href="#" class="nav-link">
                                 <span data-text="Contact"><span>Contact</span></span>
-
-                                <svg class="icon" aria-hidden="true" focusable="false" width="24" height="24"
-                                    viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
                                     <path d="M5 9.01266L6.0219 8L12 13.9747L17.9781 8L19 9.01266L12 16L5 9.01266Z"
                                         fill="currentColor"></path>
                                 </svg>
                             </a>
                         </li>
-
                     </ul>
-
-
-
                 </nav>
 
-
-
+                <!-- Header Icons -->
                 <div class="icons">
-                    <a href="#" class="icons--search">🔍</a>
-                    <a href="#" class="icons--wishlist">
+                    <a href="#" class="icons--search" aria-label="Search">🔍</a>
+                    <a href="#" class="icons--wishlist" aria-label="Wishlist">
                         ❤️ <span class="badge--count">2</span>
                     </a>
-                    <a href="#" class="icons--user">👤</a>
-                    <a href="#" class="icons--cart">
+                    <a href="#" class="icons--user" aria-label="User">👤</a>
+                    <a href="#" class="icons--cart" aria-label="Cart">
                         🛒 <span class="cart-text">0 items</span>
                     </a>
                 </div>
+
             </div>
         </div>
+
     </header>
-    <!--========== header end ==========-->
+    <!--========== Header End ==========-->
 
-
-
+    <!-- JS Libraries -->
     <script src="assets/js/jquery.min.js"></script>
     <script src="assets/js/bootstrap.bundle.js"></script>
     <script src="assets/js/jquery.magnific-popup.min.js"></script>
     <script src="assets/js/swiper-bundle.min.js"></script>
     <script src="assets/js/main.js"></script>
-
-
 </body>
 
 </html>

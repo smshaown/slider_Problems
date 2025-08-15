@@ -1,1 +1,0 @@
-sass --watch "D:\selim-rana-themes\wehelp-services\assets\scss\main.scss":"D:\selim-rana-themes\wehelp-services\assets\css\style.css"

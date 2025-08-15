@@ -27,15 +27,14 @@
     })
 
 
-    $('.popup-image').magnificPopup({
-        type: 'image'
-        // other options
-    });
+    // $('.popup-image').magnificPopup({
+    //     type: 'image'
+       
+    // });
 
-    $('.popup-video').magnificPopup({
-        type: 'iframe'
-        // other options
-    });
+    // $('.popup-video').magnificPopup({
+    //     type: 'iframe'      
+    // });
 
 
 

@@ -141,7 +141,7 @@ select,
 textarea,
 li,
 .transition-3{
-	@include tp-transition(.3s);
+	@include mit-transition(.3s);
 
 }
 
@@ -206,7 +206,7 @@ textarea{
 	border-bottom: 1px solid #57595C;
 	font-weight: 500;
 
-	@include tp-placeholder{
+	@include mit-placeholder{
 		color: #57595C;
 	}
 
