@@ -1374,6 +1374,13 @@ img {
   top: 100%;
   visibility: visible;
 }
+.mit-header__nav-icons ul {
+  gap: 20px;
+}
+.mit-header__nav-icons ul li a svg {
+  width: 22px;
+  height: 22px;
+}
 
 .fns-16 {
   font-size: 16px;

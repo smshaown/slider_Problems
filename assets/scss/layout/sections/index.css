@@ -1,23 +1,17 @@
 :root {
-  --mit-body-color: #5A5860;
-  --mit-theme-color: #FFCF4E;
-  --mit-primary-color: #073D30;
-  --mit-primary-color-2: #055C4D;
-  --mit-secondary-color: #FE4E15;
-  --mit-pink-color: #FF73AE;
+  --mit-body-color: #fff;
+  --mit-theme-color: #ff6f61;
+  --mit-primary-color: #ff6f61;
+  --mit-primary-color-hover: #113534;
   --mit-white-color: #fff;
   --mit-black-color: #000;
-  --mit-heading-color: #121018;
-  --mit-grey-color: #F2F0EC;
-  --mit-grey-color-2: #F8F3E7;
 }
 
 :root {
-  --mit-font-body: "Inter", serif;
-  --mit-font-heading: "Fraunces", serif;
-  --mit-font-heading-2: "Libre Baskerville", serif;
-  --mit-font-sub-heading: "Sue Ellen Francisco", serif;
-  --mit-font-sub-heading-2: "Tillana", system-ui;
+  --mit-font-body: "Bricolage Grotesque", sans-serif;
+  --mit-font-heading: "Bricolage Grotesque", sans-serif;
+  --mit-font-sub-heading: "Bricolage Grotesque", sans-serif;
+  --mit-font-sub-heading-2: "Bricolage Grotesque", sans-serif;
 }
 
 .fns-16 {

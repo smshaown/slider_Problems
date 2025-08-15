@@ -34,27 +34,21 @@
 /*----------------------------------------*/
 /*  1.1 Theme Default
 /*----------------------------------------*/
-@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Sue+Ellen+Francisco&family=Tillana:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap");
 :root {
-  --mit-body-color: #5A5860;
-  --mit-theme-color: #FFCF4E;
-  --mit-primary-color: #073D30;
-  --mit-primary-color-2: #055C4D;
-  --mit-secondary-color: #FE4E15;
-  --mit-pink-color: #FF73AE;
+  --mit-body-color: #fff;
+  --mit-theme-color: #ff6f61;
+  --mit-primary-color: #ff6f61;
+  --mit-primary-color-hover: #113534;
   --mit-white-color: #fff;
   --mit-black-color: #000;
-  --mit-heading-color: #121018;
-  --mit-grey-color: #F2F0EC;
-  --mit-grey-color-2: #F8F3E7;
 }
 
 :root {
-  --mit-font-body: "Inter", serif;
-  --mit-font-heading: "Fraunces", serif;
-  --mit-font-heading-2: "Libre Baskerville", serif;
-  --mit-font-sub-heading: "Sue Ellen Francisco", serif;
-  --mit-font-sub-heading-2: "Tillana", system-ui;
+  --mit-font-body: "Bricolage Grotesque", sans-serif;
+  --mit-font-heading: "Bricolage Grotesque", sans-serif;
+  --mit-font-sub-heading: "Bricolage Grotesque", sans-serif;
+  --mit-font-sub-heading-2: "Bricolage Grotesque", sans-serif;
 }
 
 * {
@@ -70,7 +64,7 @@ body {
   font-family: var(--mit-font-body);
   font-size: 18px;
   font-weight: normal;
-  color: var(--mit-body-color);
+  color: var(--mit-black-color);
   line-height: 28px;
 }
 
@@ -83,9 +77,20 @@ h2,
 h3,
 h4,
 h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
 h6 {
   font-family: var(--mit-font-heading);
-  color: var(--mit-heading-color);
+  color: var(--mit-black-color);
   margin-top: 0px;
   font-weight: 700;
   line-height: 1;
@@ -133,11 +138,14 @@ ul {
 
 p {
   font-family: var(--mit-font-body);
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 400;
-  color: var(--mit-body-color);
-  margin-bottom: 15px;
-  line-height: 28px;
+  color: var(--mit-black-color);
+  line-height: 24px;
+}
+
+ol, ul {
+  list-style: none;
 }
 
 a,
@@ -1175,44 +1183,8 @@ img {
   background-color: var(--mit-black-color);
 }
 
-.bg-grey {
-  background-color: var(--mit-grey-color);
-}
-
-.bg-grey-2 {
-  background-color: var(--mit-grey-color-2);
-}
-
-.bg-theme {
-  background-color: var(--mit-theme-color);
-}
-
-.bg-theme-2 {
-  background-color: var(--mit-primary-color);
-}
-
-.bg-theme-3 {
-  background-color: var(--mit-primary-color-2);
-}
-
 .bg-cover {
   background-size: cover;
-}
-
-.tp-sub-font {
-  font-family: var(--mit-font-sub-heading);
-}
-
-.tp-sub-font-2 {
-  font-family: var(--mit-font-sub-heading-2);
-}
-
-.tp-heading-font {
-  font-family: var(--mit-font-heading);
-}
-
-.tp-heading-font-2 {
-  font-family: var(--mit-font-heading-2);
 }
 
 .fnw-300 {
@@ -1251,12 +1223,12 @@ img {
   line-height: 1.2;
 }
 
-.tp-h-630 {
+.mit-h-630 {
   min-height: 630px;
 }
 
 .container-1400 {
-  max-width: 1430px;
+  max-width: 1640px;
   margin: 0 auto;
   padding: 0 15px;
 }/*# sourceMappingURL=index.css.map */
