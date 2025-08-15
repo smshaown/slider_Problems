@@ -39,6 +39,7 @@
   --mit-body-color: #fff;
   --mit-theme-color: #113534;
   --mit-primary-color: #113534;
+  --mit-primary-color-hover: #113534;
   --mit-white-color: #fff;
   --mit-black-color: #000;
 }
@@ -1267,6 +1268,10 @@ img {
   text-decoration: none;
   color: var(--color-text-primary);
   cursor: pointer;
+  transition: transform 0.4s ease;
+}
+.mit-header__main-menu-nav ul li .nav-link:hover {
+  color: var(--mit-primary-color);
 }
 .mit-header__main-menu-nav ul li .nav-link svg.icon {
   width: 18px;
@@ -1312,6 +1317,10 @@ img {
 }
 .mit-header__main-menu-nav ul li .nav-link:hover svg.icon {
   transform: rotate(180deg);
+}
+
+.mit-header__main-menu-nav ul li .nav-link:hover {
+  color: red;
 }
 
 .fns-16 {
