@@ -37,6 +37,27 @@
     // });
 
 
+    // Option Dropdown functionality
+    $('.option-toggle-btn').click(function(e){
+        e.preventDefault();
+
+        // dropdown toggle
+        $(this).siblings('.options-dropdown-list').slideToggle(300);
+        
+        // dropdown close
+        $(this).parent().siblings().find('.options-dropdown-list').slideUp(300);
+
+        // arrow rotate
+        $(this).toggleClass('active');
+        $(this).parent().siblings().find('.option-toggle-btn').removeClass('active');
+    });
+
+    $(document).click(function(e) {
+        if (!$(e.target).closest('.mit-header-top__options-lang, .mit-header-top__options-currency').length) {
+            $('.options-dropdown-list').slideUp(300);
+            $('.option-toggle-btn').removeClass('active');
+        }
+    });
 
 
 

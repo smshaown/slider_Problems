@@ -86,10 +86,15 @@
 
                 </div>
 
-                <div class="mit-header-top__marquee-wrapper flex-grow-1 overflow-hidden ">
+                <div class="mit-header-top__marquee-wrapper">
                     <marquee behavior="scroll" direction="left" scrollamount="4">
-                        🚀 Big Sale is Live! Get up to 50% OFF on selected items! | 🎁 Free shipping on orders over
-                        $100!
+                        <a href="#" target="_blank">
+                            <p class="text-white"> 🚀 Big Sale is Live! Get up to 50% OFF on selected items! | 🎁 Free
+                                shipping on orders
+                                over
+                                $100!</p>
+                        </a>
+
                     </marquee>
                 </div>
 
@@ -97,10 +102,16 @@
                 <div class="mit-header-top__options d-flex align-items-center gap-3">
 
                     <!-- Language -->
-                    <div class="mit-header-top__lang dropdown">
-                        <button class="dropdown-btn">English ▼</button>
-                        <ul class="dropdown-menu">
-                            <li><a href="#">English</a></li>
+                    <div class="mit-header-top__options-lang">
+                        <button class="option-toggle-btn">
+                            English
+                            <svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 9.01266L6.0219 8L12 13.9747L17.9781 8L19 9.01266L12 16L5 9.01266Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </button>
+                        <ul class="options-dropdown-list">
+                            <li><a href="#" class="active">English</a></li>
                             <li><a href="#">العربية</a></li>
                             <li><a href="#">简体中文</a></li>
                             <li><a href="#">اردو</a></li>
@@ -108,12 +119,17 @@
                     </div>
 
                     <!-- Currency -->
-                    <div class="mit-header-top__currency dropdown">
-                        <button class="dropdown-btn">🇺🇸 US (USD $) ▼</button>
-                        <ul class="dropdown-menu">
-                            <li><a href="#">🇺🇸 USD ($)</a></li>
-                            <li><a href="#">🇪🇺 EUR (€)</a></li>
-                            <li><a href="#">🇧🇩 BDT (৳)</a></li>
+                    <div class="mit-header-top__options-currency">
+                        <button class="option-toggle-btn"><img src="assets/img/logo/us.png" alt="Currency Flag"> US (USD $)
+                            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 9.01266L6.0219 8L12 13.9747L17.9781 8L19 9.01266L12 16L5 9.01266Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </button>
+                        <ul class="options-dropdown-list">
+                            <li><a href="#" class="active"><img src="assets/img/logo/us.png" alt="Currency Flag"> USD ($)</a></li>
+                            <li><a href="#"><img src="assets/img/logo/fr.png" alt="Currency Flag"> EUR (€)</a></li>
+                            <li><a href="#"><img src="assets/img/logo/bd.png" alt="Currency Flag"> BDT (৳)</a></li>
                         </ul>
                     </div>
 
