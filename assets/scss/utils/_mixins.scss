@@ -1,16 +1,10 @@
 // mit-transition 
-@mixin mit-transition($time : .3s){
-    -webkit-transition: $time;
-    -o-transition: $time;
-    transition: $time;
+@mixin mit-transition($property: all, $time: 0.3s, $ease: ease){  
+     transition: #{$property} #{$time} #{$ease};
 }
 
 // translateX 
-@mixin translateX($x: 0) {
-    -webkit-transform: translateX($x);
-    -moz-transform: translateX($x);
-    -ms-transform: translateX($x);
-    -o-transform: translateX($x);
+@mixin translateX($x: 0) {    
     transform: translateX($x);
 }
   

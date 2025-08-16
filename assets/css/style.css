@@ -42,6 +42,7 @@
   --mit-primary-color-hover: #113534;
   --mit-white-color: #fff;
   --mit-black-color: #000;
+  --mit-border-color: #efefef;
 }
 
 :root {
@@ -156,9 +157,7 @@ select,
 textarea,
 li,
 .transition-3 {
-  -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
-  transition: 0.3s;
+  transition: 0.3s 0.3s ease;
 }
 
 a:not([href]):not([class]),
@@ -1232,6 +1231,52 @@ img {
   padding: 0 15px;
 }
 
+.mit-theme-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: color 0.35s ease, border-color 0.35s ease;
+}
+.mit-theme-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--mit-primary-color);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+  z-index: 0;
+}
+.mit-theme-btn span,
+.mit-theme-btn svg {
+  position: relative;
+  z-index: 1;
+  transition: fill 0.35s ease, color 0.35s ease;
+}
+.mit-theme-btn svg {
+  fill: var(--mit-primary-color);
+  color: var(--mit-primary-color);
+  width: 20px;
+  height: 20px;
+}
+.mit-theme-btn:hover {
+  color: var(--mit-white-color);
+  border-color: var(--mit-primary-color);
+}
+.mit-theme-btn:hover::before {
+  transform: scaleX(1);
+}
+.mit-theme-btn:hover svg {
+  fill: var(--mit-white-color);
+  color: var(--mit-white-color);
+}
+
 .mit-header-top {
   background-color: var(--mit-black-color);
   padding: 8px 0;
@@ -1245,13 +1290,21 @@ img {
   align-items: center;
   justify-content: space-between;
 }
-.mit-header__main-menu-logo {
+.mit-header__main-menu-logo-img {
+  position: relative;
   width: 138px;
   display: block;
+  z-index: 2;
 }
-.mit-header__main-menu-logo img {
+.mit-header__main-menu-logo-img img {
   width: 100%;
   height: auto;
+}
+.mit-header__main-menu-logo-bg {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 1;
 }
 .mit-header__main-menu-nav ul li {
   position: relative;
@@ -1273,9 +1326,7 @@ img {
   text-decoration: none;
   color: var(--color-text-primary);
   cursor: pointer;
-  -webkit-transition: 0.4s;
-  -o-transition: 0.4s;
-  transition: 0.4s;
+  transition: 0.4s 0.3s ease;
 }
 .mit-header__main-menu-nav ul li .nav-link:hover {
   color: var(--mit-primary-color);
@@ -1374,12 +1425,95 @@ img {
   top: 100%;
   visibility: visible;
 }
-.mit-header__nav-icons ul {
-  gap: 20px;
+.mit-header__nav-icons {
+  position: relative;
 }
-.mit-header__nav-icons ul li a svg {
-  width: 22px;
-  height: 22px;
+.mit-header__nav-icons ul {
+  gap: 16px;
+}
+.mit-header__nav-icons-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--mit-border-color);
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+  transition: color 0.35s ease, transform 0.35s ease;
+  color: var(--mit-black-color);
+}
+.mit-header__nav-icons-btn svg {
+  position: relative;
+  z-index: 1;
+  width: 20px;
+  height: 20px;
+  transition: fill 0.35s ease, color 0.35s ease;
+}
+.mit-header__nav-icons-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--mit-primary-color);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+  z-index: 0;
+  border-radius: 50%;
+}
+.mit-header__nav-icons-btn:hover {
+  color: var(--mit-white-color);
+}
+.mit-header__nav-icons-btn:hover::before {
+  transform: scaleX(1);
+}
+.mit-header__nav-icons .cart-qty {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: var(--mit-primary-color);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 500;
+  width: 20px;
+  height: 20px;
+  text-align: center;
+  line-height: 20px;
+  border-radius: 50%;
+  z-index: 10;
+  transition: transform 0.4s ease;
+}
+.mit-header__nav-icons-cart {
+  position: relative;
+}
+.mit-header__nav-icons .shoping-price {
+  width: inherit !important;
+  border-radius: 25px !important;
+  gap: 8px;
+  padding: 0px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.mit-header__nav-icons .shoping-price span {
+  font-size: 14px;
+  position: relative;
+  z-index: 1;
+  transition: color 0.35s ease;
+  color: var(--mit-black-color);
+}
+.mit-header__nav-icons .shoping-price::before {
+  border-radius: 25px !important;
+}
+.mit-header__nav-icons .shoping-price:hover {
+  color: var(--mit-white-color);
+}
+.mit-header__nav-icons .shoping-price:hover span {
+  color: var(--mit-white-color);
 }
 
 .fns-16 {
