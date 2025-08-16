@@ -4,8 +4,24 @@
 
     // Top Bar
     &-top {
-        background-color: var(--mit-black-color);
+        background-color: var(--mit-white-color);
         padding: 8px 0;
+
+        &__socials {
+            gap: 16px;
+            &-link {
+                width: 28px;
+                height: 28px;
+                border-radius: 50%;
+                border: 1px solid var(--mit-border-color);
+
+                & svg {
+                    color: var(--mit-black-color);
+                    width: 14px;
+                    height: 14px;
+                }
+            }
+        }
 
         &-text {
             color: var(--mit-white-color);
@@ -73,7 +89,7 @@
                         & svg.icon {
                             width: 18px;
                             height: 18px;
-                            @include mit-transition(transform, 0.4s, ease);
+                            transition: all .4s ease;
                         }
 
                         & span {
@@ -86,7 +102,7 @@
                                 display: block;
                                 width: 100%;
                                 transform: translateY(0);
-                                @include mit-transition(transform, 0.4s, ease);
+                                transition: all .4s ease;
                             }
 
                             &::after {
@@ -108,7 +124,7 @@
                             background-color: var(--mit-primary-color);
                             transform: scaleX(0);
                             transform-origin: left;
-                            @include mit-transition(transform, 0.3s, ease);
+                            transition: all .4s ease;
                         }
 
                         &:hover {
@@ -164,7 +180,7 @@
                                     background-color: var(--mit-primary-color);
                                     transform: scaleX(0);
                                     transform-origin: left;
-                                    @include mit-transition(transform, 0.3s, ease);
+                                    transition: all .3s ease;
                                 }
 
                                 &:hover {
@@ -255,7 +271,7 @@
             line-height: 20px;
             border-radius: 50%;
             z-index: 10;
-            @include mit-transition(transform, 0.4s, ease);
+            transition: all .4s ease;
         }
 
         &-cart {

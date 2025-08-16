@@ -5,6 +5,7 @@
   --mit-primary-color-hover: #113534;
   --mit-white-color: #fff;
   --mit-black-color: #000;
+  --mit-border-color: #efefef;
 }
 
 :root {
@@ -12,4 +13,48 @@
   --mit-font-heading: "Bricolage Grotesque", sans-serif;
   --mit-font-sub-heading: "Bricolage Grotesque", sans-serif;
   --mit-font-sub-heading-2: "Bricolage Grotesque", sans-serif;
+}
+
+.mit-theme-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: color 0.35s ease, border-color 0.35s ease;
+}
+.mit-theme-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--mit-primary-color);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+  z-index: 0;
+}
+.mit-theme-btn span,
+.mit-theme-btn svg {
+  position: relative;
+  z-index: 1;
+  transition: fill 0.35s ease, color 0.35s ease;
+}
+.mit-theme-btn svg {
+  color: var(--mit-primary-color);
+  width: 20px;
+  height: 20px;
+}
+.mit-theme-btn:hover {
+  color: var(--mit-white-color);
+  border-color: var(--mit-primary-color);
+}
+.mit-theme-btn:hover::before {
+  transform: scaleX(1);
+}
+.mit-theme-btn:hover svg {
+  color: var(--mit-white-color);
 }/*# sourceMappingURL=index.css.map */

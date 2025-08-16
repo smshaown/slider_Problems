@@ -1,10 +1,10 @@
 // mit-transition 
-@mixin mit-transition($property: all, $time: 0.3s, $ease: ease){  
-     transition: #{$property} #{$time} #{$ease};
+@mixin mit-transition($time : .3s){
+    transition: $time;
 }
 
 // translateX 
-@mixin translateX($x: 0) {    
+@mixin translateX($x: 0) {
     transform: translateX($x);
 }
   

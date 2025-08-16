@@ -33,7 +33,6 @@
 
   // Default SVG color (matching text color)
   svg {
-    fill: var(--mit-primary-color);
     color: var(--mit-primary-color);
     width: 20px;
     height: 20px;
@@ -48,7 +47,6 @@
     }
 
     svg {
-      fill: var(--mit-white-color);
       color: var(--mit-white-color);
     }
   }

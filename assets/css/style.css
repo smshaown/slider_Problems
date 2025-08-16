@@ -157,7 +157,7 @@ select,
 textarea,
 li,
 .transition-3 {
-  transition: 0.3s 0.3s ease;
+  transition: 0.3s;
 }
 
 a:not([href]):not([class]),
@@ -1260,7 +1260,6 @@ img {
   transition: fill 0.35s ease, color 0.35s ease;
 }
 .mit-theme-btn svg {
-  fill: var(--mit-primary-color);
   color: var(--mit-primary-color);
   width: 20px;
   height: 20px;
@@ -1273,13 +1272,26 @@ img {
   transform: scaleX(1);
 }
 .mit-theme-btn:hover svg {
-  fill: var(--mit-white-color);
   color: var(--mit-white-color);
 }
 
 .mit-header-top {
-  background-color: var(--mit-black-color);
+  background-color: var(--mit-white-color);
   padding: 8px 0;
+}
+.mit-header-top__socials {
+  gap: 16px;
+}
+.mit-header-top__socials-link {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--mit-border-color);
+}
+.mit-header-top__socials-link svg {
+  color: var(--mit-black-color);
+  width: 14px;
+  height: 14px;
 }
 .mit-header-top-text {
   color: var(--mit-white-color);
@@ -1326,7 +1338,7 @@ img {
   text-decoration: none;
   color: var(--color-text-primary);
   cursor: pointer;
-  transition: 0.4s 0.3s ease;
+  transition: 0.4s;
 }
 .mit-header__main-menu-nav ul li .nav-link:hover {
   color: var(--mit-primary-color);
@@ -1334,7 +1346,7 @@ img {
 .mit-header__main-menu-nav ul li .nav-link svg.icon {
   width: 18px;
   height: 18px;
-  transition: transform 0.4s ease;
+  transition: all 0.4s ease;
 }
 .mit-header__main-menu-nav ul li .nav-link span {
   position: relative;
@@ -1345,7 +1357,7 @@ img {
   display: block;
   width: 100%;
   transform: translateY(0);
-  transition: transform 0.4s ease;
+  transition: all 0.4s ease;
 }
 .mit-header__main-menu-nav ul li .nav-link span::after {
   content: attr(data-text);
@@ -1364,7 +1376,7 @@ img {
   background-color: var(--mit-primary-color);
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform 0.3s ease;
+  transition: all 0.4s ease;
 }
 .mit-header__main-menu-nav ul li .nav-link:hover::after {
   transform: scaleX(1);
@@ -1412,7 +1424,7 @@ img {
   background-color: var(--mit-primary-color);
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform 0.3s ease;
+  transition: all 0.3s ease;
 }
 .mit-header__main-menu-nav ul li .nav-submenu li a:hover {
   color: var(--mit-primary-color);
@@ -1483,7 +1495,7 @@ img {
   line-height: 20px;
   border-radius: 50%;
   z-index: 10;
-  transition: transform 0.4s ease;
+  transition: all 0.4s ease;
 }
 .mit-header__nav-icons-cart {
   position: relative;

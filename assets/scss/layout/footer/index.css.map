@@ -1,1 +1,1 @@
-{"version":3,"sources":["../../utils/_colors.scss","index.css","../../utils/_typgraphy.scss"],"names":[],"mappings":"AAAA;EACI,sBAAA;EACA,0BAAA;EACA,4BAAA;EACA,kCAAA;EACA,uBAAA;EACA,uBAAA;ACCJ;;ACLA;EACI,kDAAA;EACA,qDAAA;EACA,yDAAA;EACA,2DAAA;ADQJ","file":"index.css"}
+{"version":3,"sources":["../../utils/_colors.scss","index.css","../../utils/_typgraphy.scss"],"names":[],"mappings":"AAAA;EACI,sBAAA;EACA,0BAAA;EACA,4BAAA;EACA,kCAAA;EACA,uBAAA;EACA,uBAAA;EACA,2BAAA;ACCJ;;ACNA;EACI,kDAAA;EACA,qDAAA;EACA,yDAAA;EACA,2DAAA;ADSJ","file":"index.css"}
