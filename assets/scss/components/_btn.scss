@@ -39,9 +39,6 @@
   }
 
   &:hover {
-    color: var(--mit-white-color);
-    border-color: var(--mit-primary-color);
-
     &::before {
       transform: scaleX(1);
     }

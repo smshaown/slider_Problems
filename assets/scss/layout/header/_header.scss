@@ -2,6 +2,9 @@
 
 .mit-header {
 
+    &__main{
+            border-bottom: 1px solid var(--mit-border-color);
+    }
     // Top Bar
     &-top {
         background-color: #313030 !important;
@@ -314,6 +317,7 @@
                         transition: all .4s ease-in-out;
                         visibility: hidden;
                         padding: 10px 25px;
+                        z-index: 9999;
 
                         & li {
                             position: relative;

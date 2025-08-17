@@ -49,4 +49,65 @@
 }
 .fns-80 {
   font-size: 80px;
+}
+
+.mit-banner-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: minmax(200px, auto);
+  gap: 15px;
+  grid-auto-flow: dense;
+}
+.mit-banner-grid .mit-banner__item {
+  position: relative;
+  overflow: hidden;
+}
+.mit-banner-grid .mit-banner__item .mit-banner__img {
+  width: 100%;
+  height: 100%;
+  max-height: 600px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.mit-banner-grid .mit-banner__item .mit-banner__content {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+  color: var(--mit-white-color);
+  background: rgba(0, 0, 0, 0.3);
+  padding: 12px;
+  border-radius: 6px;
+}
+.mit-banner-grid .mit-banner__item .mit-banner__content .mit-banner__subtitle {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.mit-banner-grid .mit-banner__item .mit-banner__content .mit-banner__title {
+  font-size: 24px;
+  margin: 0 0 10px;
+}
+.mit-banner-grid .mit-banner__item .mit-banner__content .mit-banner__btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #ff6f61;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+@media (max-width: 992px) {
+  .mit-banner-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 576px) {
+  .mit-banner-grid {
+    grid-template-columns: 1fr;
+  }
 }/*# sourceMappingURL=index.css.map */

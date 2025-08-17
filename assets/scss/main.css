@@ -1279,26 +1279,144 @@ img {
 }
 
 .mit-header-top {
-  background-color: var(--mit-white-color);
-  padding: 8px 0;
+  background-color: #313030 !important;
+  padding: 7px 0;
+}
+.mit-header-top__inner {
+  gap: 150px;
 }
 .mit-header-top__socials {
   gap: 16px;
 }
 .mit-header-top__socials-link {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
   border: 1px solid var(--mit-border-color);
 }
 .mit-header-top__socials-link svg {
-  color: var(--mit-black-color);
-  width: 16px;
-  height: 16px;
-}
-.mit-header-top-text {
   color: var(--mit-white-color);
-  text-align: center;
+  width: 14px;
+  height: 14px;
+}
+.mit-header-top__marquee-wrapper {
+  flex-grow: 1;
+  overflow: hidden;
+  position: relative;
+}
+.mit-header-top__marquee-wrapper a p {
+  color: var(--mit-white-color);
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 400;
+  margin: 0;
+}
+.mit-header-top__marquee-wrapper::before, .mit-header-top__marquee-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 30px;
+  z-index: 5;
+  pointer-events: none;
+}
+.mit-header-top__marquee-wrapper::before {
+  left: 0;
+  background: linear-gradient(to right, #313030, transparent);
+}
+.mit-header-top__marquee-wrapper::after {
+  right: 0;
+  background: linear-gradient(to left, #313030, transparent);
+}
+.mit-header-top__options {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+}
+.mit-header-top__options-lang .options-dropdown-list {
+  top: 36px;
+  left: -20px;
+  width: 100px;
+}
+.mit-header-top__options-lang .options-dropdown-list .active {
+  color: var(--mit-primary-color);
+}
+.mit-header-top__options-currency .options-dropdown-list {
+  top: 36px;
+  left: 22px;
+  width: 170px;
+}
+.mit-header-top__options-currency .options-dropdown-list .active {
+  color: var(--mit-primary-color);
+}
+.mit-header-top__options .option-toggle-btn {
+  color: #fff;
+  font-size: 14px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.mit-header-top__options .option-toggle-btn img {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.mit-header-top__options .option-toggle-btn svg {
+  transition: transform 0.3s;
+  width: 18px;
+  height: 18px;
+  margin-left: 2px;
+}
+.mit-header-top__options .option-toggle-btn.active svg {
+  transform: rotate(180deg);
+}
+.mit-header-top__options .option-toggle-btn:hover {
+  color: var(--mit-primary-color);
+}
+.mit-header-top__options .options-dropdown-list {
+  display: none;
+  position: absolute;
+  background: var(--mit-white-color);
+  border: 1px solid var(--mit-border-color);
+  border-radius: 4px;
+  list-style: none;
+  padding: 15px 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+}
+.mit-header-top__options .options-dropdown-list li a {
+  display: block;
+  padding: 3px 0px;
+  color: #333;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-size: 14px;
+  line-height: 22px;
+}
+.mit-header-top__options .options-dropdown-list li a img {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.mit-header-top__options .options-dropdown-list li a:hover {
+  color: var(--mit-primary-color);
+}
+.mit-header-top__options .options-dropdown-list::after {
+  position: absolute;
+  content: "";
+  width: 12px;
+  height: 12px;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background-color: var(--mit-white-color);
+  top: 0;
+  left: 50%;
+  z-index: 2;
 }
 .mit-header__main-menu {
   display: flex;
@@ -1565,4 +1683,65 @@ img {
 }
 .fns-80 {
   font-size: 80px;
+}
+
+.mit-banner-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: minmax(200px, auto);
+  gap: 15px;
+  grid-auto-flow: dense;
+}
+.mit-banner-grid .mit-banner__item {
+  position: relative;
+  overflow: hidden;
+}
+.mit-banner-grid .mit-banner__item .mit-banner__img {
+  width: 100%;
+  height: 100%;
+  max-height: 600px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.mit-banner-grid .mit-banner__item .mit-banner__content {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+  color: var(--mit-white-color);
+  background: rgba(0, 0, 0, 0.3);
+  padding: 12px;
+  border-radius: 6px;
+}
+.mit-banner-grid .mit-banner__item .mit-banner__content .mit-banner__subtitle {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.mit-banner-grid .mit-banner__item .mit-banner__content .mit-banner__title {
+  font-size: 24px;
+  margin: 0 0 10px;
+}
+.mit-banner-grid .mit-banner__item .mit-banner__content .mit-banner__btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #ff6f61;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+@media (max-width: 992px) {
+  .mit-banner-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 576px) {
+  .mit-banner-grid {
+    grid-template-columns: 1fr;
+  }
 }/*# sourceMappingURL=main.css.map */
