@@ -307,22 +307,85 @@
     <!--========== Header End ==========-->
 
     <!--========== Banner Section Start ==========-->
-    <section class="banner-grid-area pb-5 mt-3">
+    <section class="banner-grid-area mt-3">
         <div class="container-fluid banner-grid">
 
             <!-- Banner Item 1 -->
             <div class="banner-grid__item banner-grid__item--span-2x2">
-                <a href="#">
-                    <img class="banner-grid__image"
-                        src="https://hyper-pillar.myshopify.com/cdn/shop/files/grid-banner-1-v2.jpg?v=1751698365&width=1332"
-                        alt="Relic Relaxed">
-                    <div class="banner-grid__content">
-                        <span class="banner-grid__tagline">Holiday ‘25 Collection</span>
-                        <h2 class="banner-grid__title">Relic Relaxed</h2>
-                         <button class="mit-theme-btn banner-grid__btn"><span>Shop Now</span></button>
+                <div class="swiper mit-grid-banner-acitve">
+                    <div class="swiper-wrapper">
+
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <a href="#">
+                                <img class="banner-grid__image"
+                                    src="https://hyper-pillar.myshopify.com/cdn/shop/files/grid-banner-1-v2.jpg?v=1751698365&width=1332"
+                                    alt="Relic Relaxed">
+                                <div class="banner-grid__content">
+                                    <span `class="banner-grid__tagline">Holiday ‘25 Collection</span>
+                                    <h2 class="banner-grid__title">Relic Relaxed</h2>
+                                    <button class="mit-theme-btn banner-grid__btn"><span>Shop Now</span></button>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <a href="#">
+                                <img class="banner-grid__image"
+                                    src="https://hyper-pillar.myshopify.com/cdn/shop/files/grid-banner-1-v2.jpg?v=1751698365&width=1332"
+                                    alt="Casual Denim">
+                                <div class="banner-grid__content">
+                                    <span class="banner-grid__tagline">Fresh Drop</span>
+                                    <h2 class="banner-grid__title">Casual Denim</h2>
+                                    <button class="mit-theme-btn banner-grid__btn"><span>Shop Now</span></button>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <a href="#">
+                                <img class="banner-grid__image"
+                                    src="https://hyper-pillar.myshopify.com/cdn/shop/files/grid-banner-1-v2.jpg?v=1751698365&width=1332"
+                                    alt="Winter Edit">
+                                <div class="banner-grid__content">
+                                    <span class="banner-grid__tagline">Trending</span>
+                                    <h2 class="banner-grid__title">Winter Edit</h2>
+                                    <button class="mit-theme-btn banner-grid__btn"><span>Shop Now</span></button>
+                                </div>
+                            </a>
+                        </div>
+
                     </div>
-                </a>
+
+                    <!-- Swiper Controls -->
+                    <div class="swiper-pagination"></div>
+                    <div class="mitcauses-arrow mb-50 text-start text-md-end">
+                        <button class="mit-arrow mit-arrow-prev ">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="8" height="14" viewBox="0 0 8 14"
+                                fill="none">
+                                <path d="M7 13L1 7L7 1" stroke="#121018" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button class="mit-arrow mit-arrow-next ">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="8" height="14" viewBox="0 0 8 14"
+                                fill="none">
+                                <path d="M1 13L7 7L1 1" stroke="#121018" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="autoplay-progress">
+                        <svg viewBox="0 0 48 48">
+                            <circle cx="24" cy="24" r="20"></circle>
+                        </svg>
+                        <span></span>
+                    </div>
+                </div>
             </div>
+
 
             <!-- Banner Item 2 -->
             <div class="banner-grid__item banner-grid__item--span-1x2">
@@ -347,7 +410,7 @@
                     <div class="banner-grid__content">
                         <h4 class="banner-grid__title">Saving 40% Surfing</h4>
                         <p class="banner-grid__text">Starting at $100</p>
-                         <button class="mit-theme-btn banner-grid__btn"><span>Shop Now</span></button>
+                        <button class="mit-theme-btn banner-grid__btn"><span>Shop Now</span></button>
                     </div>
                 </a>
             </div>
@@ -361,7 +424,7 @@
                     <div class="banner-grid__content">
                         <h4 class="banner-grid__title">Holiday Seasonal Socks</h4>
                         <p class="banner-grid__text">Starting at $20</p>
-                         <button class="mit-theme-btn banner-grid__btn"><span>Shop Now</span></button>
+                        <button class="mit-theme-btn banner-grid__btn"><span>Shop Now</span></button>
                     </div>
                 </a>
             </div>
@@ -369,6 +432,86 @@
         </div>
     </section>
     <!--========== Banner Section End ==========-->
+
+    <!--========== Category Section Start ==========-->
+    <section class="mit-category-area overflow-hidden pt-80 pb-100">
+        <div class="container">
+            <header class="mit-section__header d-flex align-items-center justify-content-between mb-60">
+                <div class="mit-section__header-content">
+                    <span class="mit-section__header-subtitle">Categories</span>
+                    <h2 class="mit-section__header-title">Browse By Top Category</h2>
+                </div>
+                <div class="section__header-nav">
+                    <button class="section__header-btn section__header-btn--prev">&#10094;</button>
+                    <button class="section__header-btn section__header-btn--next">&#10095;</button>
+                </div>
+            </header>
+            <div class="mit-category__list d-flex align-items-center">
+                <article class="mit-category__item">
+                    <a href="shop.html"
+                        class="mit-category__link d-flex align-items-center justify-content-between position-relative">
+                        <div class="mit-category__content">
+                            <h3 class="mit-category__name">Man Shirts</h3>
+                            <span class="mit-category__count">38 Available</span>
+                        </div>
+                        <div class="mit-category__image">
+                            <img src="assets/img/category/img-04.jpg" class="img-fluid" alt="Man Shirts">
+                        </div>
+                    </a>
+                </article>
+                <article class="mit-category__item">
+                    <a href="shop.html"
+                        class="mit-category__link d-flex align-items-center justify-content-between position-relative">
+                        <div class="mit-category__content">
+                            <h3 class="mit-category__name">Man Shirts</h3>
+                            <span class="mit-category__count">38 Available</span>
+                        </div>
+                        <div class="mit-category__image">
+                            <img src="assets/img/category/img-01.jpeg" class="img-fluid" alt="Man Shirts">
+                        </div>
+                    </a>
+                </article>
+                <article class="mit-category__item">
+                    <a href="shop.html"
+                        class="mit-category__link d-flex align-items-center justify-content-between position-relative">
+                        <div class="mit-category__content">
+                            <h3 class="mit-category__name">Man Shirts</h3>
+                            <span class="mit-category__count">38 Available</span>
+                        </div>
+                        <div class="mit-category__image">
+                            <img src="assets/img/category/img-02.jpg" class="img-fluid" alt="Man Shirts">
+                        </div>
+                    </a>
+                </article>
+                <article class="mit-category__item">
+                    <a href="shop.html"
+                        class="mit-category__link d-flex align-items-center justify-content-between position-relative">
+                        <div class="mit-category__content">
+                            <h3 class="mit-category__name">Man Shirts</h3>
+                            <span class="mit-category__count">38 Available</span>
+                        </div>
+                        <div class="mit-category__image">
+                            <img src="assets/img/category/img-03.jpg" class="img-fluid" alt="Man Shirts">
+                        </div>
+                    </a>
+                </article>
+                <article class="mit-category__item">
+                    <a href="shop.html"
+                        class="mit-category__link d-flex align-items-center justify-content-between position-relative">
+                        <div class="mit-category__content">
+                            <h3 class="mit-category__name">Man Shirts</h3>
+                            <span class="mit-category__count">38 Available</span>
+                        </div>
+                        <div class="mit-category__image">
+                            <img src="assets/img/category/img-05.jpeg" class="img-fluid" alt="Man Shirts">
+                        </div>
+                    </a>
+                </article>
+            </div>
+
+        </div>
+    </section>
+    <!--========== Category Section End ==========-->
 
 
 

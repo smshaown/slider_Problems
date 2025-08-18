@@ -51,7 +51,7 @@
     left: 30px;
     z-index: 2;
     color: var(--mit-white-color);
-    
+
     &--center {
       top: 20px;
       bottom: auto;
@@ -94,13 +94,165 @@
     background-color: var(--mit-white-color);
     color: var(--mit-black-color);
     position: relative;
-    z-index: 1; 
+    z-index: 1;
 
     &:hover {
-      color: var(--mit-white-color); 
+      color: var(--mit-white-color);
     }
 
   }
 }
 
 
+.autoplay-progress {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: var(--mit-white-color);
+}
+
+.autoplay-progress svg {
+  --progress: 0;
+  position: absolute;
+  left: 0;
+  top: 0px;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  stroke-width: 4px;
+  stroke: var(--mit-primary-color);
+  fill: none;
+  stroke-dashoffset: calc(125.6px * (1 - var(--progress)));
+  stroke-dasharray: 125.6;
+  transform: rotate(-90deg);
+}
+
+.mitcauses-arrow {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  z-index: 10;
+
+  .mit-arrow {
+    border: 1px solid rgba(18, 16, 24, 0.10);
+    width: 35px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--mit-white-color);
+    position: relative;
+
+    &-prev {
+      border-top-right-radius: 50%;
+      border-bottom-right-radius: 50%;
+      right: 1px;
+
+      &:after {
+        content: "";
+        position: absolute;
+        width: 18px;
+        height: 70px;
+        left: 0;
+        top: 50%;
+        background-image: url("/assets/img/hero/shape-1.png");
+        background-repeat: no-repeat;
+        background-size: 100%;
+        transform: translateY(-50%);
+      }
+    }
+
+    &-next {
+      border-top-left-radius: 50%;
+      border-bottom-left-radius: 50%;
+      left: 1px;
+
+      &:after {
+        content: "";
+        position: absolute;
+        width: 18px;
+        height: 70px;
+        right: 0;
+        top: 50%;
+        background-image: url("/assets/img/hero/shape-1.png");
+        background-repeat: no-repeat;
+        background-size: 100%;
+        transform: translateY(-50%) rotate(180deg);
+      }
+    }
+  }
+}
+
+/* ==========================
+   Swiper Pagination Bullets
+========================== */
+.swiper-pagination {
+  // position: relative;
+  left: 89% !important;  
+  // transform: translateX(-50%) !important;
+  width: 110px !important;
+  background-color: var(--mit-white-color);
+  bottom: 0 !important;
+  border-radius: 12px 0px 12px 0px;
+  
+
+  &:after {
+    content: "";
+    width: 18px;
+    height: 15px;
+    position: absolute;
+    right: -17px;
+    bottom: -8px;
+    // background-image: url("https://maraviyainfotech.com/projects/mantu-html/assets/img/hero/shape-2.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    transform: translateY(-50%);
+  }
+
+  &:before {
+    content: "";
+    width: 18px;
+    height: 15px;
+    position: absolute;
+    left: -15px;
+    bottom: -6px;
+    background-image: url("https://maraviyainfotech.com/projects/mantu-html/assets/img/hero/shape-2.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    -webkit-transform: translateY(-50%) rotate(270deg);
+    transform: translateY(-50%) rotate(270deg);
+  }
+
+  .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 1px solid #121018;
+    background: transparent;
+    opacity: 1;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    &:hover {
+     background: var(--mit-primary-color);
+    border-color: var(--mit-primary-color);
+    }
+  }
+
+  .swiper-pagination-bullet-active {
+    background: var(--mit-primary-color);
+    border-color: var(--mit-primary-color);
+    transform: scale(1.1);
+  }
+}
