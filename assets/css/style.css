@@ -1334,10 +1334,6 @@ img {
   opacity: 1;
   transform: scale(1.08);
 }
-.product-card:hover .product-card__wrapper {
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-  transform: translateY(-5px);
-}
 .product-card:hover .product-card__icons .icon:not(:first-child) {
   opacity: 1;
   transform: translateY(0);
@@ -1489,11 +1485,6 @@ img {
 }
 .product-card__color:hover {
   transform: scale(1.1);
-}
-
-.product-card:hover .product-card__wrapper {
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-  transform: translateY(-5px);
 }
 
 .mit-header__main {

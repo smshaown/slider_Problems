@@ -41,13 +41,13 @@
     $('.option-toggle-btn').click(function (e) {
         e.preventDefault();
 
-        // dropdown toggle
+       
         $(this).siblings('.options-dropdown-list').slideToggle(300);
 
-        // dropdown close
+        
         $(this).parent().siblings().find('.options-dropdown-list').slideUp(300);
 
-        // arrow rotate
+      
         $(this).toggleClass('active');
         $(this).parent().siblings().find('.option-toggle-btn').removeClass('active');
     });
@@ -59,16 +59,16 @@
         }
     });
 
+    // Product Card Image Hover Change 
 $(document).ready(function () {
     $(".product-card__color img").on("mouseenter", function () {
         var $this = $(this);
         var $card = $this.closest(".product-card");
         var $mainImage = $card.find(".img-main");
-
-        // মূল ইমেজ পরিবর্তন
+       
         $mainImage.attr("src", $this.attr("src"));
 
-        // Active ক্লাস হ্যান্ডেলিং
+     
         $card.find(".product-card__color").removeClass("is-active");
         $this.closest(".product-card__color").addClass("is-active");
     });

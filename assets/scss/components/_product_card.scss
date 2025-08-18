@@ -21,14 +21,21 @@
     transition: all 0.3s ease;
 
     &:hover {
-      .img-main { opacity: 0; }
-      .img-hover { opacity: 1; transform: scale(1.08); }     
+      .img-main {
+        opacity: 0;
+      }
+
+      .img-hover {
+        opacity: 1;
+        transform: scale(1.08);
+      }
     }
   }
-    &:hover {
+
+  &:hover {
     .product-card__wrapper {
-      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-      transform: translateY(-5px);
+      // box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      // transform: translateY(-5px);
     }
 
     .product-card__icons .icon:not(:first-child) {
@@ -76,10 +83,10 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
       cursor: pointer;
       transition: all 0.3s ease;
-      opacity: 0;          // initially hidden
+      opacity: 0;
       transform: translateY(-20px);
 
       svg {
@@ -91,7 +98,11 @@
 
       &:hover {
         background: #ff0000;
-        svg { stroke: #fff; transform: scale(1.1); }
+
+        svg {
+          stroke: #fff;
+          transform: scale(1.1);
+        }
 
         &::after {
           opacity: 1;
@@ -131,10 +142,21 @@
     }
 
     // Stagger animation delay for other icons
-    .icon:nth-child(2) { transition-delay: 0.05s; }
-    .icon:nth-child(3) { transition-delay: 0.1s; }
-    .icon:nth-child(4) { transition-delay: 0.15s; }
-    .icon:nth-child(5) { transition-delay: 0.2s; }
+    .icon:nth-child(2) {
+      transition-delay: 0.05s;
+    }
+
+    .icon:nth-child(3) {
+      transition-delay: 0.1s;
+    }
+
+    .icon:nth-child(4) {
+      transition-delay: 0.15s;
+    }
+
+    .icon:nth-child(5) {
+      transition-delay: 0.2s;
+    }
   }
 
   &__info {
@@ -188,24 +210,22 @@
       height: 18px;
     }
 
-    &.is-active { border: 1px solid #ff0000; }
+    &.is-active {
+      border: 1px solid #ff0000;
+    }
 
-    &:hover { transform: scale(1.1); }
+    &:hover {
+      transform: scale(1.1);
+    }
   }
 }
 
 // ===========================
 // Product Card hover effects
 // ===========================
-.product-card:hover {
-  .product-card__wrapper {
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-    transform: translateY(-5px);
-  }
-}
-
-
-
-
-
-
+// .product-card:hover {
+//   .product-card__wrapper {
+//     box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+//     transform: translateY(-5px);
+//   }
+// }
