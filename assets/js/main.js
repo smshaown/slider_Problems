@@ -59,6 +59,22 @@
         }
     });
 
+$(document).ready(function () {
+    $(".product-card__color img").on("mouseenter", function () {
+        var $this = $(this);
+        var $card = $this.closest(".product-card");
+        var $mainImage = $card.find(".img-main");
+
+        // মূল ইমেজ পরিবর্তন
+        $mainImage.attr("src", $this.attr("src"));
+
+        // Active ক্লাস হ্যান্ডেলিং
+        $card.find(".product-card__color").removeClass("is-active");
+        $this.closest(".product-card__color").addClass("is-active");
+    });
+});
+
+
     // Banner 1 Slider 
     const progressCircle = document.querySelector(".autoplay-progress svg");
     const progressContent = document.querySelector(".autoplay-progress span");

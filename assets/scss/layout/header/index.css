@@ -15,6 +15,9 @@
   --mit-font-sub-heading-2: "Bricolage Grotesque", sans-serif;
 }
 
+.mit-header__main {
+  border-bottom: 1px solid var(--mit-border-color);
+}
 .mit-header-top {
   background-color: #313030 !important;
   padding: 7px 0;
@@ -258,6 +261,7 @@
   transition: all 0.4s ease-in-out;
   visibility: hidden;
   padding: 10px 25px;
+  z-index: 9999;
 }
 .mit-header__main-menu-nav ul li .nav-submenu li {
   position: relative;

@@ -1,0 +1,94 @@
+:root {
+  --mit-body-color: #fff;
+  --mit-theme-color: #ff6f61;
+  --mit-primary-color: #ff6f61;
+  --mit-primary-color-hover: #113534;
+  --mit-white-color: #fff;
+  --mit-black-color: #000;
+  --mit-border-color: #efefef;
+}
+
+:root {
+  --mit-font-body: "Bricolage Grotesque", sans-serif;
+  --mit-font-heading: "Bricolage Grotesque", sans-serif;
+  --mit-font-sub-heading: "Bricolage Grotesque", sans-serif;
+  --mit-font-sub-heading-2: "Bricolage Grotesque", sans-serif;
+}
+
+.mit-category__list {
+  gap: 20px;
+}
+.mit-category__item {
+  width: 100%;
+  background-color: #F7F7F7;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+.mit-category__item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+.mit-category__item:hover .mit-category__link {
+  text-decoration: none;
+}
+.mit-category__item:hover .mit-category__name {
+  color: var(--mit-primary-color);
+}
+.mit-category__item:hover .mit-category__name::after {
+  width: 100%;
+}
+.mit-category__item:hover .mit-category__image img {
+  transform: scale(1.1);
+  filter: brightness(1.1);
+}
+.mit-category__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+.mit-category__name {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+  color: var(--mit-black-color);
+  position: relative;
+  display: block;
+  transition: color 0.3s ease;
+}
+.mit-category__name::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 2px;
+  background: var(--mit-primary-color);
+  transition: width 0.3s ease;
+}
+.mit-category__count {
+  font-size: 14px;
+  line-height: 20px;
+  color: #8B8B8B;
+  font-weight: 500;
+}
+.mit-category__image {
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+  position: absolute;
+  right: 20px;
+  top: -20px;
+}
+.mit-category__image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}/*# sourceMappingURL=index.css.map */

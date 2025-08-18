@@ -51,63 +51,231 @@
   font-size: 80px;
 }
 
-.mit-banner-grid {
+/* ========================
+   Grid Layout
+======================== */
+.banner-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-auto-rows: minmax(200px, auto);
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: auto;
   gap: 15px;
-  grid-auto-flow: dense;
+  /* ========================
+     Banner Item
+  ======================== */
+  /* ========================
+     Banner Image
+  ======================== */
+  /* ========================
+     Banner Content
+  ======================== */
 }
-.mit-banner-grid .mit-banner__item {
+.banner-grid__item {
   position: relative;
   overflow: hidden;
+  border-radius: 12px;
 }
-.mit-banner-grid .mit-banner__item .mit-banner__img {
+.banner-grid__item--span-2x2 {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+.banner-grid__item--span-1x2 {
+  grid-row: span 2;
+}
+.banner-grid__item:hover .banner-grid__image {
+  transform: scale(1.05);
+}
+.banner-grid__image {
   width: 100%;
   height: 100%;
-  max-height: 600px;
   -o-object-fit: cover;
      object-fit: cover;
   display: block;
+  transition: transform 0.4s ease;
 }
-.mit-banner-grid .mit-banner__item .mit-banner__content {
+.banner-grid__content {
   position: absolute;
-  top: 20px;
-  left: 20px;
-  z-index: 10;
+  bottom: 30px;
+  left: 30px;
+  z-index: 2;
   color: var(--mit-white-color);
-  background: rgba(0, 0, 0, 0.3);
-  padding: 12px;
-  border-radius: 6px;
 }
-.mit-banner-grid .mit-banner__item .mit-banner__content .mit-banner__subtitle {
-  display: block;
-  font-size: 14px;
-  margin-bottom: 5px;
+.banner-grid__content--center {
+  top: 20px;
+  bottom: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+.banner-grid__tagline {
   text-transform: uppercase;
-  letter-spacing: 1px;
-}
-.mit-banner-grid .mit-banner__item .mit-banner__content .mit-banner__title {
-  font-size: 24px;
-  margin: 0 0 10px;
-}
-.mit-banner-grid .mit-banner__item .mit-banner__content .mit-banner__btn {
-  display: inline-block;
-  padding: 8px 16px;
-  background-color: #ff6f61;
-  color: #fff;
-  text-decoration: none;
-  border-radius: 12px;
+  margin-bottom: 5px;
   font-weight: 500;
+  background-color: rgba(255, 255, 255, 0.3);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+  border-radius: 25px;
+  font-size: 13px;
+  line-height: 20px;
+  display: inline-block;
+  padding: 2px 10px;
+  border: 1px solid var(--mit-border-color);
+}
+.banner-grid__title {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--mit-white-color);
+}
+.banner-grid__text {
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+.banner-grid__btn {
+  padding: 10px 32px;
+  background-color: var(--mit-white-color);
+  color: var(--mit-black-color);
+  position: relative;
+  z-index: 1;
+}
+.banner-grid__btn:hover {
+  color: var(--mit-white-color);
 }
 
-@media (max-width: 992px) {
-  .mit-banner-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.autoplay-progress {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: var(--mit-white-color);
 }
-@media (max-width: 576px) {
-  .mit-banner-grid {
-    grid-template-columns: 1fr;
-  }
+
+.autoplay-progress svg {
+  --progress: 0;
+  position: absolute;
+  left: 0;
+  top: 0px;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  stroke-width: 4px;
+  stroke: var(--mit-primary-color);
+  fill: none;
+  stroke-dashoffset: calc(125.6px * (1 - var(--progress)));
+  stroke-dasharray: 125.6;
+  transform: rotate(-90deg);
+}
+
+.mitcauses-arrow {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+.mitcauses-arrow .mit-arrow {
+  border: 1px solid rgba(18, 16, 24, 0.1);
+  width: 35px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--mit-white-color);
+  position: relative;
+}
+.mitcauses-arrow .mit-arrow-prev {
+  border-top-right-radius: 50%;
+  border-bottom-right-radius: 50%;
+  right: 1px;
+}
+.mitcauses-arrow .mit-arrow-prev:after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 70px;
+  left: 0;
+  top: 50%;
+  background-image: url("/assets/img/hero/shape-1.png");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  transform: translateY(-50%);
+}
+.mitcauses-arrow .mit-arrow-next {
+  border-top-left-radius: 50%;
+  border-bottom-left-radius: 50%;
+  left: 1px;
+}
+.mitcauses-arrow .mit-arrow-next:after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 70px;
+  right: 0;
+  top: 50%;
+  background-image: url("/assets/img/hero/shape-1.png");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  transform: translateY(-50%) rotate(180deg);
+}
+
+/* ==========================
+   Swiper Pagination Bullets
+========================== */
+.swiper-pagination {
+  left: 89% !important;
+  width: 110px !important;
+  background-color: var(--mit-white-color);
+  bottom: 0 !important;
+  border-radius: 12px 0px 12px 0px;
+}
+.swiper-pagination:after {
+  content: "";
+  width: 18px;
+  height: 15px;
+  position: absolute;
+  right: -17px;
+  bottom: -8px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  transform: translateY(-50%);
+}
+.swiper-pagination:before {
+  content: "";
+  width: 18px;
+  height: 15px;
+  position: absolute;
+  left: -15px;
+  bottom: -6px;
+  background-image: url("https://maraviyainfotech.com/projects/mantu-html/assets/img/hero/shape-2.png");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  transform: translateY(-50%) rotate(270deg);
+}
+.swiper-pagination .swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #121018;
+  background: transparent;
+  opacity: 1;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.swiper-pagination .swiper-pagination-bullet:hover {
+  background: var(--mit-primary-color);
+  border-color: var(--mit-primary-color);
+}
+.swiper-pagination .swiper-pagination-bullet-active {
+  background: var(--mit-primary-color);
+  border-color: var(--mit-primary-color);
+  transform: scale(1.1);
 }/*# sourceMappingURL=index.css.map */
