@@ -16,7 +16,7 @@
 
 <body>
     <!--========== Header Start ==========-->
-    <header class="mit-header-area">
+    <header class="mit-header-area d-none">
 
         <!-- Top Bar -->
         <div class="mit-header-top">
@@ -307,7 +307,7 @@
     <!--========== Header End ==========-->
 
     <!--========== Banner Section Start ==========-->
-    <section class="banner-grid-area mt-3">
+    <section class="banner-grid-area mt-3 d-none">
         <div class="container-fluid banner-grid">
 
             <!-- Banner Item 1 -->
@@ -434,7 +434,7 @@
     <!--========== Banner Section End ==========-->
 
     <!--========== Category Section Start ==========-->
-    <section class="mit-category-area overflow-hidden pt-80 pb-80">
+    <section class="mit-category-area overflow-hidden pt-80 pb-80 d-none">
         <div class="container">
             <header class="mit-section__header d-flex align-items-center justify-content-between mb-60">
                 <div class="mit-section__header-content">
@@ -527,11 +527,16 @@
 
             <!-- Product Grid -->
             <div class="product-card-area">
-                <div class="row">
+                <div
+                    class="row row-cols-xxl-4 row-cols-xl-4 row-cols-lg-3 row-cols-md-2 row-cols-sm-2 row-cols-2 gx-3 gy-3">
 
                     <!-- Product Card -->
-                    <div class="col-lg-3 col-md-6 col-sm-6 col-6">
+                    <div class="col">
                         <article class="product-card">
+
+                            <!-- Label -->
+                            <span class="product-card__label">New</span>
+
                             <div class="product-card__wrapper">
                                 <a href="product-detail.html" class="product-card__image"
                                     aria-label="View Stylish Sneakers details">
@@ -542,84 +547,89 @@
                                 </a>
 
                                 <!-- Product Action Icons -->
-                                <!-- Product Action Icons -->
-<div class="product-card__icons" role="group" aria-label="Product actions">
-    <a href="#" class="icon" aria-label="Add to Wishlist">
-        <!-- Wishlist Icon -->
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-        </svg>
-        <span class="tooltip">Add to Wishlist</span>
-    </a>
+                                <div class="product-card__icons" role="group" aria-label="Product actions">
+                                    <a href="#" class="icon" aria-label="Add to Wishlist">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <path
+                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                            </path>
+                                        </svg>
+                                        <span class="tooltip">Add to Wishlist</span>
+                                    </a>
 
-    <a href="#" class="icon" aria-label="Compare Product">
-        <!-- Compare Icon -->
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <path d="M10.4493 7.46997C10.2593 7.46997 10.0692 7.4 9.91922 7.25L6.72922 4.06L3.53922 7.25C3.24922 7.54 2.76922 7.54 2.47922 7.25C2.18922 6.96 2.18922 6.48 2.47922 6.19L6.19925 2.46997C6.33925 2.32997 6.52922 2.25 6.72922 2.25C6.92922 2.25 7.11925 2.32997 7.25925 2.46997L10.9792 6.19C11.2692 6.48 11.2692 6.96 10.9792 7.25C10.8292 7.4 10.6392 7.46997 10.4493 7.46997Z"></path>
-        </svg>
-        <span class="tooltip">Compare</span>
-    </a>
+                                    <a href="#" class="icon" aria-label="Compare Product">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                            <path
+                                                d="M10.4493 7.46997C10.2593 7.46997 10.0692 7.4 9.91922 7.25L6.72922 4.06L3.53922 7.25C3.24922 7.54 2.76922 7.54 2.47922 7.25C2.18922 6.96 2.18922 6.48 2.47922 6.19L6.19925 2.46997C6.33925 2.32997 6.52922 2.25 6.72922 2.25C6.92922 2.25 7.11925 2.32997 7.25925 2.46997L10.9792 6.19C11.2692 6.48 11.2692 6.96 10.9792 7.25C10.8292 7.4 10.6392 7.46997 10.4493 7.46997Z">
+                                            </path>
+                                        </svg>
+                                        <span class="tooltip">Compare</span>
+                                    </a>
 
-    <a href="#" class="icon" aria-label="Quick View">
-        <!-- Quick View Icon -->
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <circle cx="12" cy="12" r="3"></circle>
-            <path d="M2.05 12.55C3.52 16.8 7.16 20 12 20c4.84 0 8.48-3.2 9.95-7.45C20.48 7.2 16.84 4 12 4c-4.84 0-8.48 3.2-9.95 7.55z"></path>
-        </svg>
-        <span class="tooltip">Quick View</span>
-    </a>
+                                    <a href="#" class="icon" aria-label="Quick View">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="3"></circle>
+                                            <path
+                                                d="M2.05 12.55C3.52 16.8 7.16 20 12 20c4.84 0 8.48-3.2 9.95-7.45C20.48 7.2 16.84 4 12 4c-4.84 0-8.48 3.2-9.95 7.55z">
+                                            </path>
+                                        </svg>
+                                        <span class="tooltip">Quick View</span>
+                                    </a>
 
-    <a href="#" class="icon" aria-label="Add to Cart">
-        <!-- Add to Cart Icon -->
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <rect x="3" y="3" width="7" height="7"></rect>
-            <rect x="14" y="3" width="7" height="7"></rect>
-            <rect x="3" y="14" width="7" height="7"></rect>
-            <rect x="14" y="14" width="7" height="7"></rect>
-        </svg>
-        <span class="tooltip">Add to Cart</span>
-    </a>
+                                    <a href="#" class="icon" aria-label="Add to Cart">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <rect x="3" y="3" width="7" height="7"></rect>
+                                            <rect x="14" y="3" width="7" height="7"></rect>
+                                            <rect x="3" y="14" width="7" height="7"></rect>
+                                            <rect x="14" y="14" width="7" height="7"></rect>
+                                        </svg>
+                                        <span class="tooltip">Add to Cart</span>
+                                    </a>
 
-    <a href="#" class="icon" aria-label="Share Product">
-        <!-- Share Icon -->
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <polygon points="12 2 15 9 22 9 17 14 19 21 12 17 5 21 7 14 2 9 9 9"></polygon>
-        </svg>
-        <span class="tooltip">Share</span>
-    </a>
-</div>
+                                    <a href="#" class="icon" aria-label="Share Product">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <polygon points="12 2 15 9 22 9 17 14 19 21 12 17 5 21 7 14 2 9 9 9">
+                                            </polygon>
+                                        </svg>
+                                        <span class="tooltip">Share</span>
+                                    </a>
+                                </div>
 
+                                <!-- Discount below image -->
+                                <div class="price-discount d-flex align-items-center justify-content-center">
+                                    <h3>60%</h3>
+                                </div>
                             </div>
 
                             <!-- Product Info -->
                             <div class="product-card__info">
+                                <p class="product-card__info-type">
+                                    <a href="#" aria-label="Type:Sooks">Sooks</a>
+                                </p>
                                 <ul class="product-card__colors" role="list">
-                                    <li class="product-card__color is-active">
-                                        <img src="assets/img/product-img/img-03.jpg" alt="Color Variant 1">
-                                    </li>
-                                    <li class="product-card__color">
-                                        <img src="assets/img/product-img/img-08.jpg" alt="Color Variant 2">
-                                    </li>
-                                    <li class="product-card__color">
-                                        <img src="assets/img/product-img/img-05.jpeg" alt="Color Variant 3">
-                                    </li>
+                                    <li class="product-card__color is-active"><img
+                                            src="assets/img/product-img/img-03.jpg" alt="Color Variant 1"></li>
+                                    <li class="product-card__color"><img src="assets/img/product-img/img-08.jpg"
+                                            alt="Color Variant 2"></li>
+                                    <li class="product-card__color"><img src="assets/img/product-img/img-05.jpeg"
+                                            alt="Color Variant 3"></li>
                                 </ul>
 
-                                <a href="#" class="title">Wide Linen-Blend Trousers </a>
+                                <h3 class="product-card__title">
+                                    <a href="#" class="title-link">Wide Linen-Blend Trousers</a>
+                                </h3>
 
                                 <div class="product-actions d-flex align-items-center justify-content-between">
                                     <div class="price d-flex align-items-center">
-                                        <div class="price-discount d-flex align-items-center justify-content-center">
-                                            <h3>60%</h3>
-                                        </div>
+                                        <span class="old-price">$120.00</span>
                                         <span class="price-price">$89.00</span>
                                     </div>
 
@@ -635,7 +645,127 @@
                                 </div>
                             </div>
                         </article>
-                    </div>                   
+                    </div>
+                      <!-- Product Card -->
+                    <div class="col">
+                        <article class="product-card">
+
+                            <!-- Label -->
+                            <span class="product-card__label">New</span>
+
+                            <div class="product-card__wrapper">
+                                <a href="product-detail.html" class="product-card__image"
+                                    aria-label="View Stylish Sneakers details">
+                                    <img class="product-card__img img-main" src="assets/img/product-img/img-24.jpg"
+                                        alt="Stylish Sneakers Main Image">
+                                    <img class="product-card__img img-hover" src="assets/img/product-img/img-12.png"
+                                        alt="Stylish Sneakers Hover Image">
+                                </a>
+
+                                <!-- Product Action Icons -->
+                                <div class="product-card__icons" role="group" aria-label="Product actions">
+                                    <a href="#" class="icon" aria-label="Add to Wishlist">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <path
+                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                            </path>
+                                        </svg>
+                                        <span class="tooltip">Add to Wishlist</span>
+                                    </a>
+
+                                    <a href="#" class="icon" aria-label="Compare Product">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                            <path
+                                                d="M10.4493 7.46997C10.2593 7.46997 10.0692 7.4 9.91922 7.25L6.72922 4.06L3.53922 7.25C3.24922 7.54 2.76922 7.54 2.47922 7.25C2.18922 6.96 2.18922 6.48 2.47922 6.19L6.19925 2.46997C6.33925 2.32997 6.52922 2.25 6.72922 2.25C6.92922 2.25 7.11925 2.32997 7.25925 2.46997L10.9792 6.19C11.2692 6.48 11.2692 6.96 10.9792 7.25C10.8292 7.4 10.6392 7.46997 10.4493 7.46997Z">
+                                            </path>
+                                        </svg>
+                                        <span class="tooltip">Compare</span>
+                                    </a>
+
+                                    <a href="#" class="icon" aria-label="Quick View">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="3"></circle>
+                                            <path
+                                                d="M2.05 12.55C3.52 16.8 7.16 20 12 20c4.84 0 8.48-3.2 9.95-7.45C20.48 7.2 16.84 4 12 4c-4.84 0-8.48 3.2-9.95 7.55z">
+                                            </path>
+                                        </svg>
+                                        <span class="tooltip">Quick View</span>
+                                    </a>
+
+                                    <a href="#" class="icon" aria-label="Add to Cart">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <rect x="3" y="3" width="7" height="7"></rect>
+                                            <rect x="14" y="3" width="7" height="7"></rect>
+                                            <rect x="3" y="14" width="7" height="7"></rect>
+                                            <rect x="14" y="14" width="7" height="7"></rect>
+                                        </svg>
+                                        <span class="tooltip">Add to Cart</span>
+                                    </a>
+
+                                    <a href="#" class="icon" aria-label="Share Product">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <polygon points="12 2 15 9 22 9 17 14 19 21 12 17 5 21 7 14 2 9 9 9">
+                                            </polygon>
+                                        </svg>
+                                        <span class="tooltip">Share</span>
+                                    </a>
+                                </div>
+
+                                <!-- Discount below image -->
+                                <div class="price-discount d-flex align-items-center justify-content-center">
+                                    <h3>60%</h3>
+                                </div>
+                            </div>
+
+                            <!-- Product Info -->
+                            <div class="product-card__info">
+                                <p class="product-card__info-type">
+                                    <a href="#" aria-label="Type:Sooks">Sooks</a>
+                                </p>
+                                <ul class="product-card__colors" role="list">
+                                    <li class="product-card__color is-active"><img
+                                            src="assets/img/product-img/img-03.jpg" alt="Color Variant 1"></li>
+                                    <li class="product-card__color"><img src="assets/img/product-img/img-08.jpg"
+                                            alt="Color Variant 2"></li>
+                                    <li class="product-card__color"><img src="assets/img/product-img/img-05.jpeg"
+                                            alt="Color Variant 3"></li>
+                                </ul>
+
+                                <h3 class="product-card__title">
+                                    <a href="#" class="title-link">Wide Linen-Blend Trousers</a>
+                                </h3>
+
+                                <div class="product-actions d-flex align-items-center justify-content-between">
+                                    <div class="price d-flex align-items-center">
+                                        <span class="old-price">$120.00</span>
+                                        <span class="price-price">$89.00</span>
+                                    </div>
+
+                                    <a href="cart.html" class="cart-btn mit-theme-btn"
+                                        aria-label="Add Stylish Sneakers to Cart">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                            stroke-width="1.5" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M12 4.5v15m7.5-7.5h-15" />
+                                        </svg>
+                                        <span>Cart</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+
+
+
 
                 </div>
             </div>
