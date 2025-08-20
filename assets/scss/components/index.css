@@ -368,6 +368,10 @@
   display: inline-block;
   line-height: 26px;
   flex-grow: 1;
+  transition: 0.3s;
+}
+.mt-product-card__info .mt-title-link:hover {
+  color: var(--mt-primary-color);
 }
 @media only screen and (max-width: 767px) {
   .mt-product-card__info .mt-title-link {
