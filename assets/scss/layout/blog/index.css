@@ -1,16 +1,16 @@
 :root {
-  --mit-body-color: #fff;
-  --mit-theme-color: #ff6f61;
-  --mit-primary-color: #ff6f61;
-  --mit-primary-color-hover: #113534;
-  --mit-white-color: #fff;
-  --mit-black-color: #000;
-  --mit-border-color: #efefef;
+  --mt-body-color: #fff;
+  --mt-theme-color: #ff6f61;
+  --mt-primary-color: #ff6f61;
+  --mt-primary-color-hover: #113534;
+  --mt-white-color: #fff;
+  --mt-black-color: #000;
+  --mt-border-color: #efefef;
 }
 
 :root {
-  --mit-font-body: "Bricolage Grotesque", sans-serif;
-  --mit-font-heading: "Bricolage Grotesque", sans-serif;
-  --mit-font-sub-heading: "Bricolage Grotesque", sans-serif;
-  --mit-font-sub-heading-2: "Bricolage Grotesque", sans-serif;
+  --mt-font-body: "Bricolage Grotesque", sans-serif;
+  --mt-font-heading: "Bricolage Grotesque", sans-serif;
+  --mt-font-sub-heading: "Bricolage Grotesque", sans-serif;
+  --mt-font-sub-heading-2: "Bricolage Grotesque", sans-serif;
 }/*# sourceMappingURL=index.css.map */

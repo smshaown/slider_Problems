@@ -1,5 +1,5 @@
-// mit-transition 
-@mixin mit-transition($time : .3s){
+// mt-transition 
+@mixin mt-transition($time : .3s) {
     transition: $time;
 }
 
@@ -7,19 +7,22 @@
 @mixin translateX($x: 0) {
     transform: translateX($x);
 }
-  
+
 
 // placeholder input
-@mixin mit-placeholder {
+@mixin mt-placeholder {
     &::-webkit-input-placeholder {
         @content;
     }
+
     &:-moz-placeholder {
         @content;
     }
+
     &::-moz-placeholder {
         @content;
     }
+
     &:-ms-input-placeholder {
         @content;
     }

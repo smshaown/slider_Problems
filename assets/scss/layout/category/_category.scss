@@ -1,6 +1,6 @@
 @use '../../utils/' as *;
 
-.mit-category {
+.mt-category {
   &__list {
     gap: 20px;
   }
@@ -10,28 +10,28 @@
     background-color: #F7F7F7;
     border-radius: 6px;
     transition: all 0.3s ease;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 
     &:hover {
       transform: translateY(-5px);
-      box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
 
-      .mit-category__link {
+      .mt-category__link {
         text-decoration: none;
       }
 
-      .mit-category__name {
-        color: var(--mit-primary-color);
+      .mt-category__name {
+        color: var(--mt-primary-color);
 
         &::after {
           width: 100%;
         }
       }
 
-      
-      .mit-category__image img {
-        transform: scale(1.1);      
-        filter: brightness(1.1);  
+
+      .mt-category__image img {
+        transform: scale(1.1);
+        filter: brightness(1.1);
       }
     }
   }
@@ -52,7 +52,7 @@
     font-size: 16px;
     font-weight: 600;
     line-height: 22px;
-    color: var(--mit-black-color);
+    color: var(--mt-black-color);
     position: relative;
     display: block;
     transition: color 0.3s ease;
@@ -64,7 +64,7 @@
       bottom: -3px;
       width: 0;
       height: 2px;
-      background: var(--mit-primary-color);
+      background: var(--mt-primary-color);
       transition: width 0.3s ease;
     }
   }
@@ -88,7 +88,7 @@
       width: 100%;
       height: 100%;
       border-radius: 4px;
-      transition: transform 0.4s ease, filter 0.4s ease; 
+      transition: transform 0.4s ease, filter 0.4s ease;
     }
   }
 }

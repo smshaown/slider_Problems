@@ -1,152 +1,173 @@
 @use '../utils/' as *;
 
-.w-img{
-	& img{
+.w-img {
+	& img {
 		width: 100%;
 	}
 }
-.m-img{
-	& img{
+
+.m-img {
+	& img {
 		max-width: 100%;
 	}
 }
-img{
+
+img {
 	max-width: 100%;
 }
 
 .fix {
-    overflow:hidden
-}
-.clear{
-    clear: both;
+	overflow: hidden
 }
 
-.z-index-1{
+.clear {
+	clear: both;
+}
+
+.z-index-1 {
 	z-index: 1;
 	position: relative;
 }
-.z-index-2{
+
+.z-index-2 {
 	z-index: 2;
 	position: relative;
 }
-.z-index-3{
+
+.z-index-3 {
 	z-index: 3;
 	position: relative;
 }
 
-.z-index-11{
+.z-index-11 {
 	z-index: 11;
 	position: relative;
 }
-.overflow-y-visible{
+
+.overflow-y-visible {
 	overflow-x: hidden;
 	overflow-y: visible;
 }
-.overflow-x-visible{
+
+.overflow-x-visible {
 	overflow-x: visible;
 	overflow-y: hidden;
 }
 
-.p-relative{
+.p-relative {
 	position: relative;
 }
-.p-absolute{
+
+.p-absolute {
 	position: absolute;
 }
+
 // bg color 
-.white-bg{
-	background-color: var(--mit-white-color);
+.white-bg {
+	background-color: var(--mt-white-color);
 }
-.bg-black{
-	background-color: var(--mit-black-color);
+
+.bg-black {
+	background-color: var(--mt-black-color);
 }
+
 // .bg-grey{
-// 	background-color: var(--mit-grey-color);
+// 	background-color: var(--mt-grey-color);
 // }
 // .bg-grey-2{
-// 	background-color: var(--mit-grey-color-2);
+// 	background-color: var(--mt-grey-color-2);
 // }
 // .bg-theme{
-// 	background-color: var(--mit-theme-color);
+// 	background-color: var(--mt-theme-color);
 // }
 // .bg-theme-2{
-// 	background-color: var(--mit-primary-color);
+// 	background-color: var(--mt-primary-color);
 // }
 // .bg-theme-3{
-// 	background-color: var(--mit-primary-color-2);
+// 	background-color: var(--mt-primary-color-2);
 // }
 
 
 // bg image css 
-.bg-cover{
+.bg-cover {
 	background-size: cover;
 }
 
 // font family 
-// .mit-sub-font{
-// 	font-family: var(--mit-font-sub-heading);
+// .mt-sub-font{
+// 	font-family: var(--mt-font-sub-heading);
 // }
-// .mit-sub-font-2{
-// 	font-family: var(--mit-font-sub-heading-2);
-// }
-
-// .mit-heading-font{
-// 	font-family: var(--mit-font-heading);
+// .mt-sub-font-2{
+// 	font-family: var(--mt-font-sub-heading-2);
 // }
 
-// .mit-heading-font-2{
-// 	font-family: var(--mit-font-heading-2);
+// .mt-heading-font{
+// 	font-family: var(--mt-font-heading);
+// }
+
+// .mt-heading-font-2{
+// 	font-family: var(--mt-font-heading-2);
 // }
 
 // font weight 
-.fnw{
-	&-300{
+.fnw {
+	&-300 {
 		font-weight: 300;
 	}
-	&-400{
+
+	&-400 {
 		font-weight: 400;
 	}
-	&-500{
+
+	&-500 {
 		font-weight: 500;
 	}
-	&-600{
+
+	&-600 {
 		font-weight: 600;
 	}
-	&-700{
+
+	&-700 {
 		font-weight: 700;
 	}
 }
+
 // radius 
-.br{
-	&-12{
+.br {
+	&-12 {
 		border-radius: 12px;
 	}
-	&-16{
+
+	&-16 {
 		border-radius: 16px;
 	}
-	&-20{
+
+	&-20 {
 		border-radius: 20px;
 	}
-	&-30{
+
+	&-30 {
 		border-radius: 30px;
 	}
 }
-.lh{
-	&-24{
+
+.lh {
+	&-24 {
 		line-height: 24px;
 	}
-	&-1-2{
+
+	&-1-2 {
 		line-height: 1.2;
 	}
 }
 
 // height 
-.mit-h-630{
+.mt-h-630 {
 	min-height: 630px;
 }
 
-.container{
-	&-1400{
+.container {
+	&-1400 {
 		max-width: 1640px;
 		margin: 0 auto;
 		padding: 0 15px;

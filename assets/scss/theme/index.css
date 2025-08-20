@@ -36,20 +36,20 @@
 /*----------------------------------------*/
 @import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap");
 :root {
-  --mit-body-color: #fff;
-  --mit-theme-color: #ff6f61;
-  --mit-primary-color: #ff6f61;
-  --mit-primary-color-hover: #113534;
-  --mit-white-color: #fff;
-  --mit-black-color: #000;
-  --mit-border-color: #efefef;
+  --mt-body-color: #fff;
+  --mt-theme-color: #ff6f61;
+  --mt-primary-color: #ff6f61;
+  --mt-primary-color-hover: #113534;
+  --mt-white-color: #fff;
+  --mt-black-color: #000;
+  --mt-border-color: #efefef;
 }
 
 :root {
-  --mit-font-body: "Bricolage Grotesque", sans-serif;
-  --mit-font-heading: "Bricolage Grotesque", sans-serif;
-  --mit-font-sub-heading: "Bricolage Grotesque", sans-serif;
-  --mit-font-sub-heading-2: "Bricolage Grotesque", sans-serif;
+  --mt-font-body: "Bricolage Grotesque", sans-serif;
+  --mt-font-heading: "Bricolage Grotesque", sans-serif;
+  --mt-font-sub-heading: "Bricolage Grotesque", sans-serif;
+  --mt-font-sub-heading-2: "Bricolage Grotesque", sans-serif;
 }
 
 * {
@@ -62,10 +62,10 @@
 	typography css start 
 ---------------------------------*/
 body {
-  font-family: var(--mit-font-body);
+  font-family: var(--mt-font-body);
   font-size: 18px;
   font-weight: normal;
-  color: var(--mit-black-color);
+  color: var(--mt-black-color);
   line-height: 28px;
   background-color: #F7F7F7;
 }
@@ -91,10 +91,10 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--mit-font-heading);
-  color: var(--mit-black-color);
+  font-family: var(--mt-font-heading);
+  color: var(--mt-black-color);
   margin-top: 0px;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1;
   letter-spacing: -1px;
 }
@@ -139,14 +139,15 @@ ul {
 }
 
 p {
-  font-family: var(--mit-font-body);
+  font-family: var(--mt-font-body);
   font-size: 16px;
   font-weight: 400;
-  color: var(--mit-black-color);
+  color: var(--mt-black-color);
   line-height: 24px;
 }
 
-ol, ul {
+ol,
+ul {
   list-style: none;
 }
 
@@ -216,7 +217,7 @@ textarea {
   width: 100%;
   line-height: 56px;
   font-size: 15px;
-  color: var(--mit-primary-color);
+  color: var(--mt-primary-color);
   border: 0;
   border-bottom: 1px solid #57595C;
   font-weight: 500;
@@ -264,7 +265,7 @@ input[type=number]:focus,
 input[type=password]:focus,
 input[type=url]:focus,
 textarea:focus {
-  border-color: var(--mit-common-black);
+  border-color: var(--mt-common-black);
 }
 input[type=text]:focus::-moz-placeholder, input[type=email]:focus::-moz-placeholder, input[type=tel]:focus::-moz-placeholder, input[type=number]:focus::-moz-placeholder, input[type=password]:focus::-moz-placeholder, input[type=url]:focus::-moz-placeholder, textarea:focus::-moz-placeholder {
   opacity: 0;
@@ -1178,11 +1179,11 @@ img {
 }
 
 .white-bg {
-  background-color: var(--mit-white-color);
+  background-color: var(--mt-white-color);
 }
 
 .bg-black {
-  background-color: var(--mit-black-color);
+  background-color: var(--mt-black-color);
 }
 
 .bg-cover {
@@ -1225,7 +1226,7 @@ img {
   line-height: 1.2;
 }
 
-.mit-h-630 {
+.mt-h-630 {
   min-height: 630px;
 }
 

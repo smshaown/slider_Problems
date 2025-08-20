@@ -1,6 +1,6 @@
 @use '../utils/' as *;
 
-.mit-theme-btn {
+.mt-theme-btn {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -17,7 +17,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: var(--mit-primary-color);
+    background: var(--mt-primary-color);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.35s ease;
@@ -33,7 +33,7 @@
 
   // Default SVG color (matching text color)
   svg {
-    color: var(--mit-primary-color);
+    color: var(--mt-primary-color);
     width: 20px;
     height: 20px;
   }
@@ -44,7 +44,7 @@
     }
 
     svg {
-      color: var(--mit-white-color);
+      color: var(--mt-white-color);
     }
   }
 }

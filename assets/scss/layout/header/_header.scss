@@ -1,9 +1,9 @@
 @use '../../utils/' as *;
 
-.mit-header {
+.mt-header {
 
     &__main{
-            border-bottom: 1px solid var(--mit-border-color);
+            border-bottom: 1px solid var(--mt-border-color);
     }
     // Top Bar
     &-top {
@@ -22,10 +22,10 @@
                 width: 28px;
                 height: 28px;
                 border-radius: 50%;
-                border: 1px solid var(--mit-border-color);
+                border: 1px solid var(--mt-border-color);
 
                 & svg {
-                    color: var(--mit-white-color);
+                    color: var(--mt-white-color);
                     width: 14px;
                     height: 14px;
                 }
@@ -42,7 +42,7 @@
 
             a {
                 p {
-                    color: var(--mit-white-color);
+                    color: var(--mt-white-color);
                     font-size: 16px;
                     line-height: 22px;
                     font-weight: 400;
@@ -87,7 +87,7 @@
                     width: 100px;
 
                     & .active {
-                        color: var(--mit-primary-color);
+                        color: var(--mt-primary-color);
                     }
                 }
             }
@@ -99,7 +99,7 @@
                     width: 170px;
 
                     & .active {
-                        color: var(--mit-primary-color);
+                        color: var(--mt-primary-color);
                     }
                 }
             }
@@ -135,15 +135,15 @@
                 }
 
                 &:hover {
-                    color: var(--mit-primary-color);
+                    color: var(--mt-primary-color);
                 }
             }
 
             .options-dropdown-list {
                 display: none;
                 position: absolute;
-                background: var(--mit-white-color);
-                border: 1px solid var(--mit-border-color);
+                background: var(--mt-white-color);
+                border: 1px solid var(--mt-border-color);
                 border-radius: 4px;
                 list-style: none;
                 padding: 15px 16px;
@@ -169,7 +169,7 @@
                         }
 
                         &:hover {
-                            color: var(--mit-primary-color);
+                            color: var(--mt-primary-color);
                         }
 
 
@@ -182,7 +182,7 @@
                     width: 12px;
                     height: 12px;
                     transform: translate(-50%, -50%) rotate(45deg);
-                    background-color: var(--mit-white-color);
+                    background-color: var(--mt-white-color);
                     top: 0;
                     left: 50%;
                     z-index: 2;
@@ -242,10 +242,10 @@
                         text-decoration: none;
                         color: var(--color-text-primary);
                         cursor: pointer;
-                        @include mit-transition(0.4s);
+                        @include mt-transition(0.4s);
 
                         &:hover {
-                            color: var(--mit-primary-color);
+                            color: var(--mt-primary-color);
                         }
 
                         & svg.icon {
@@ -283,7 +283,7 @@
                             bottom: 24px;
                             width: 100%;
                             height: 2px;
-                            background-color: var(--mit-primary-color);
+                            background-color: var(--mt-primary-color);
                             transform: scaleX(0);
                             transform-origin: left;
                             transition: all .4s ease;
@@ -306,7 +306,7 @@
                     }
 
                     & .nav-submenu {
-                        background-color: var(--mit-white-color);
+                        background-color: var(--mt-white-color);
                         border-radius: 6px;
                         box-shadow: 0 0 10px 2px rgba(118, 118, 118, .05);
                         left: 0;
@@ -324,7 +324,7 @@
                             width: 100%;
 
                             & a {
-                                color: var(--mit-black-color);
+                                color: var(--mt-black-color);
                                 display: inline-block;
                                 padding: 4px 0px;
                                 position: relative;
@@ -340,14 +340,14 @@
                                     bottom: 2px;
                                     width: 100%;
                                     height: 2px;
-                                    background-color: var(--mit-primary-color);
+                                    background-color: var(--mt-primary-color);
                                     transform: scaleX(0);
                                     transform-origin: left;
                                     transition: all .3s ease;
                                 }
 
                                 &:hover {
-                                    color: var(--mit-primary-color);
+                                    color: var(--mt-primary-color);
 
                                     &::after {
                                         transform: scaleX(1);
@@ -384,12 +384,12 @@
             justify-content: center;
             width: 40px;
             height: 40px;
-            border: 1px solid var(--mit-border-color);
+            border: 1px solid var(--mt-border-color);
             border-radius: 50%;
             overflow: hidden;
             cursor: pointer;
             transition: color 0.35s ease, transform 0.35s ease;
-            color: var(--mit-black-color);
+            color: var(--mt-black-color);
 
             svg {
                 position: relative;
@@ -403,7 +403,7 @@
                 content: "";
                 position: absolute;
                 inset: 0;
-                background: var(--mit-primary-color);
+                background: var(--mt-primary-color);
                 transform: scaleX(0);
                 transform-origin: left;
                 transition: transform 0.35s ease;
@@ -412,7 +412,7 @@
             }
 
             &:hover {
-                color: var(--mit-white-color);
+                color: var(--mt-white-color);
 
                 &::before {
                     transform: scaleX(1);
@@ -424,7 +424,7 @@
             position: absolute;
             top: -8px;
             right: -8px;
-            background: var(--mit-primary-color);
+            background: var(--mt-primary-color);
             color: #fff;
             font-size: 12.5px;
             font-weight: 500;
@@ -460,7 +460,7 @@
                 position: relative;
                 z-index: 1;
                 transition: color 0.35s ease;
-                color: var(--mit-black-color);
+                color: var(--mt-black-color);
             }
 
             &::before {
@@ -468,10 +468,10 @@
             }
 
             &:hover {
-                color: var(--mit-white-color);
+                color: var(--mt-white-color);
 
                 span {
-                    color: var(--mit-white-color);
+                    color: var(--mt-white-color);
                 }
             }
         }

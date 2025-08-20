@@ -53,32 +53,32 @@
     });
 
     $(document).click(function (e) {
-        if (!$(e.target).closest('.mit-header-top__options-lang, .mit-header-top__options-currency').length) {
+        if (!$(e.target).closest('.mt-header-top__options-lang, .mt-header-top__options-currency').length) {
             $('.options-dropdown-list').slideUp(300);
             $('.option-toggle-btn').removeClass('active');
         }
     });
 
-    // Product Card Image Hover Change 
+// Product Card Image Hover Change 
 $(document).ready(function () {
-    $(".product-card__color img").on("mouseenter", function () {
+    $(".mt-product-card__color img").on("mouseenter", function () {
         var $this = $(this);
-        var $card = $this.closest(".product-card");
-        var $mainImage = $card.find(".img-main");
+        var $card = $this.closest(".mt-product-card");
+        var $mainImage = $card.find(".mt-img-main");
        
         $mainImage.attr("src", $this.attr("src"));
 
-     
-        $card.find(".product-card__color").removeClass("is-active");
-        $this.closest(".product-card__color").addClass("is-active");
+        $card.find(".mt-product-card__color").removeClass("is-active");
+        $this.closest(".mt-product-card__color").addClass("is-active");
     });
 });
+
 
 
     // Banner 1 Slider 
     const progressCircle = document.querySelector(".autoplay-progress svg");
     const progressContent = document.querySelector(".autoplay-progress span");
-    var swiper = new Swiper(".mit-grid-banner-acitve", {
+    var swiper = new Swiper(".mt-grid-banner-acitve", {
         loop: true,
         spaceBetween: 30,
         centeredSlides: false,
@@ -87,8 +87,8 @@ $(document).ready(function () {
             disableOnInteraction: false
         },
         navigation: {
-            nextEl: ".mit-arrow-next",
-            prevEl: ".mit-arrow-prev"
+            nextEl: ".mt-arrow-next",
+            prevEl: ".mt-arrow-prev"
         },
          pagination: {
             el: ".swiper-pagination",

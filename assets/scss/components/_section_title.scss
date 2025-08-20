@@ -1,13 +1,13 @@
 @use '../utils/' as *;
 
-.mit-section__header {
+.mt-section__header {
   &-content {
     display: flex;
     flex-direction: column;
   }
 
   &-subtitle {
-    color: var(--mit-primary-color);
+    color: var(--mt-primary-color);
     font-size: 16px;
     font-weight: 600;
     margin-bottom: 5px;
