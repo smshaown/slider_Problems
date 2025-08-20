@@ -212,11 +212,11 @@
     }
 
     .mt-title-link {
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 600;
-      margin: 14px 0;
-      display: block;
-      line-height: 22px;
+      margin: 12px 0px;
+      display: inline-block;
+      line-height: 26px;
       flex-grow: 1;
     }
 
@@ -274,9 +274,6 @@
       }
     }
 
-    .mt-mt-theme-btn::before {
-      background-color: var(--mt-white-color) !important;
-    }
   }
 
   // Color Variants
@@ -311,6 +308,10 @@
     &:hover {
       transform: scale(1.1);
     }
+  }
+
+  .mt-theme-btn::before{
+    background-color: var(--mt-white-color);
   }
 }
 
