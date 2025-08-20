@@ -16,7 +16,7 @@
 
 <body>
     <!--========== Header Start ==========-->
-    <header class="mt-header-area">
+    <header class="mt-header-area d-none">
 
         <!-- Top Bar -->
         <div class="mt-header-top">
@@ -307,7 +307,7 @@
     <!--========== Header End ==========-->
 
     <!--========== Banner Section Start ==========-->
-    <section class="banner-grid-area mt-3">
+    <section class="banner-grid-area mt-3 d-none">
         <div class="container-fluid banner-grid">
 
             <!-- Banner Item 1 -->
@@ -434,7 +434,7 @@
     <!--========== Banner Section End ==========-->
 
     <!--========== Category Section Start ==========-->
-    <section class="mt-category-area overflow-hidden pt-80 pb-80">
+    <section class="mt-category-area overflow-hidden pt-80 pb-80 d-none">
         <div class="container">
             <header class="mt-section__header d-flex align-items-center justify-content-between mb-60">
                 <div class="mt-section__header-content">
@@ -549,58 +549,29 @@
                                 <!-- Product Action Icons -->
                                 <div class="mt-product-card__icons" role="group" aria-label="Product actions">
                                     <a href="#" class="mt-icon" aria-label="Add to Wishlist">
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                            stroke-linejoin="round">
-                                            <path
-                                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                                            </path>
+                                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 21.6516C11.69 21.6516 11.39 21.6116 11.14 21.5216C7.32 20.2116 1.25 15.5616 1.25 8.69156C1.25 5.19156 4.08 2.35156 7.56 2.35156C9.25 2.35156 10.83 3.01156 12 4.19156C13.17 3.01156 14.75 2.35156 16.44 2.35156C19.92 2.35156 22.75 5.20156 22.75 8.69156C22.75 15.5716 16.68 20.2116 12.86 21.5216C12.61 21.6116 12.31 21.6516 12 21.6516ZM7.56 3.85156C4.91 3.85156 2.75 6.02156 2.75 8.69156C2.75 15.5216 9.32 19.3216 11.63 20.1116C11.81 20.1716 12.2 20.1716 12.38 20.1116C14.68 19.3216 21.26 15.5316 21.26 8.69156C21.26 6.02156 19.1 3.85156 16.45 3.85156C14.93 3.85156 13.52 4.56156 12.61 5.79156C12.33 6.17156 11.69 6.17156 11.41 5.79156C10.48 4.55156 9.08 3.85156 7.56 3.85156Z" fill="currentColor"></path>
                                         </svg>
                                         <span class="mt-tooltip">Add to Wishlist</span>
                                     </a>
 
                                     <a href="#" class="mt-icon" aria-label="Compare Product">
-                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                            <path
-                                                d="M10.4493 7.46997C10.2593 7.46997 10.0692 7.4 9.91922 7.25L6.72922 4.06L3.53922 7.25C3.24922 7.54 2.76922 7.54 2.47922 7.25C2.18922 6.96 2.18922 6.48 2.47922 6.19L6.19925 2.46997C6.33925 2.32997 6.52922 2.25 6.72922 2.25C6.92922 2.25 7.11925 2.32997 7.25925 2.46997L10.9792 6.19C11.2692 6.48 11.2692 6.96 10.9792 7.25C10.8292 7.4 10.6392 7.46997 10.4493 7.46997Z">
-                                            </path>
-                                        </svg>
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M10.4493 7.46997C10.2593 7.46997 10.0692 7.4 9.91922 7.25L6.72922 4.06L3.53922 7.25C3.24922 7.54 2.76922 7.54 2.47922 7.25C2.18922 6.96 2.18922 6.48 2.47922 6.19L6.19925 2.46997C6.33925 2.32997 6.52922 2.25 6.72922 2.25C6.92922 2.25 7.11925 2.32997 7.25925 2.46997L10.9792 6.19C11.2692 6.48 11.2692 6.96 10.9792 7.25C10.8292 7.4 10.6392 7.46997 10.4493 7.46997Z" fill="currentColor"></path>
+                                            <path d="M6.73047 21.75C6.32047 21.75 5.98047 21.41 5.98047 21V3C5.98047 2.59 6.32047 2.25 6.73047 2.25C7.14047 2.25 7.48047 2.59 7.48047 3V21C7.48047 21.41 7.14047 21.75 6.73047 21.75Z" fill="currentColor"></path>
+                                            <path d="M17.28 21.7488C17.08 21.7488 16.89 21.6688 16.75 21.5288L13.03 17.8087C12.74 17.5187 12.74 17.0387 13.03 16.7488C13.32 16.4588 13.8 16.4588 14.09 16.7488L17.28 19.9388L20.4699 16.7488C20.7599 16.4588 21.24 16.4588 21.53 16.7488C21.82 17.0387 21.82 17.5187 21.53 17.8087L17.81 21.5288C17.67 21.6688 17.47 21.7488 17.28 21.7488Z" fill="currentColor"></path>
+                                            <path d="M17.2695 21.75C16.8595 21.75 16.5195 21.41 16.5195 21V3C16.5195 2.59 16.8595 2.25 17.2695 2.25C17.6795 2.25 18.0195 2.59 18.0195 3V21C18.0195 21.41 17.6895 21.75 17.2695 21.75Z" fill="currentColor"></path>
+                                            </svg>
                                         <span class="mt-tooltip">Compare</span>
                                     </a>
 
                                     <a href="#" class="mt-icon" aria-label="Quick View">
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                            stroke-linejoin="round">
-                                            <circle cx="12" cy="12" r="3"></circle>
-                                            <path
-                                                d="M2.05 12.55C3.52 16.8 7.16 20 12 20c4.84 0 8.48-3.2 9.95-7.45C20.48 7.2 16.84 4 12 4c-4.84 0-8.48 3.2-9.95 7.55z">
-                                            </path>
-                                        </svg>
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M15.58 12C15.58 13.98 13.98 15.58 12 15.58C10.02 15.58 8.42004 13.98 8.42004 12C8.42004 10.02 10.02 8.42004 12 8.42004C13.98 8.42004 15.58 10.02 15.58 12Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                <path d="M12 20.27C15.53 20.27 18.82 18.19 21.11 14.59C22.01 13.18 22.01 10.81 21.11 9.39997C18.82 5.79997 15.53 3.71997 12 3.71997C8.46997 3.71997 5.17997 5.79997 2.88997 9.39997C1.98997 10.81 1.98997 13.18 2.88997 14.59C5.17997 18.19 8.46997 20.27 12 20.27Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                </svg>
                                         <span class="mt-tooltip">Quick View</span>
-                                    </a>
-
-                                    <a href="#" class="mt-icon" aria-label="Add to Cart">
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                            stroke-linejoin="round">
-                                            <rect x="3" y="3" width="7" height="7"></rect>
-                                            <rect x="14" y="3" width="7" height="7"></rect>
-                                            <rect x="3" y="14" width="7" height="7"></rect>
-                                            <rect x="14" y="14" width="7" height="7"></rect>
-                                        </svg>
-                                        <span class="mt-tooltip">Add to Cart</span>
-                                    </a>
-
-                                    <a href="#" class="mt-icon" aria-label="Share Product">
-                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                            stroke-linejoin="round">
-                                            <polygon points="12 2 15 9 22 9 17 14 19 21 12 17 5 21 7 14 2 9 9 9">
-                                            </polygon>
-                                        </svg>
-                                        <span class="mt-tooltip">Share</span>
-                                    </a>
+                                    </a> 
                                 </div>
 
                                 <!-- Discount below image -->
@@ -619,20 +590,18 @@
                                         <img src="assets/img/product-img/img-34.jpg" alt="Color Variant 1">
                                     </li>
                                     <li class="mt-product-card__color">
-                                        <img src="assets/img/product-img/img-20.jpg"
-                                            alt="Color Variant 2">
+                                        <img src="assets/img/product-img/img-20.jpg" alt="Color Variant 2">
                                     </li>
                                     <li class="mt-product-card__color">
-                                        <img src="assets/img/product-img/img-31.jpg"
-                                            alt="Color Variant 3">
+                                        <img src="assets/img/product-img/img-31.jpg" alt="Color Variant 3">
                                     </li>
                                 </ul>
 
                                 <h3 class="mt-product-card__title">
-                                    <a href="#" class="mt-title-link mt-theme-underline">Wide Linen-Blend Trousers</a>
+                                    <a href="#" class="mt-title-link">Wide Linen-Blend Trousers</a>
                                 </h3>
 
-                                <div class="mt-product-actions d-flex align-items-center justify-content-between">
+                                <div class="mt-product-actions">
                                     <div class="mt-price d-flex align-items-center">
                                         <span class="mt-old-price">$120.00</span>
                                         <span class="mt-price-price">$89.00</span>
@@ -650,12 +619,286 @@
                                 </div>
                             </div>
                         </article>
-                    </div>
+                    </div>    
+                    
+                     <!-- Product Card -->
+                    <div class="col">
+                        <article class="mt-product-card">
 
+                            <!-- Label -->
+                            <span class="mt-product-card__label">New</span>
 
+                            <div class="mt-product-card__wrapper">
+                                <a href="product-detail.html" class="mt-product-card__image"
+                                    aria-label="View Stylish Sneakers details">
+                                    <img class="mt-product-card__img mt-img-main"
+                                        src="assets/img/product-img/img-24.jpg" alt="Stylish Sneakers Main Image">
+                                    <img class="mt-product-card__img mt-img-hover"
+                                        src="assets/img/product-img/img-30.jpg" alt="Stylish Sneakers Hover Image">
+                                </a>
 
+                                <!-- Product Action Icons -->
+                                <div class="mt-product-card__icons" role="group" aria-label="Product actions">
+                                    <a href="#" class="mt-icon" aria-label="Add to Wishlist">
+                                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 21.6516C11.69 21.6516 11.39 21.6116 11.14 21.5216C7.32 20.2116 1.25 15.5616 1.25 8.69156C1.25 5.19156 4.08 2.35156 7.56 2.35156C9.25 2.35156 10.83 3.01156 12 4.19156C13.17 3.01156 14.75 2.35156 16.44 2.35156C19.92 2.35156 22.75 5.20156 22.75 8.69156C22.75 15.5716 16.68 20.2116 12.86 21.5216C12.61 21.6116 12.31 21.6516 12 21.6516ZM7.56 3.85156C4.91 3.85156 2.75 6.02156 2.75 8.69156C2.75 15.5216 9.32 19.3216 11.63 20.1116C11.81 20.1716 12.2 20.1716 12.38 20.1116C14.68 19.3216 21.26 15.5316 21.26 8.69156C21.26 6.02156 19.1 3.85156 16.45 3.85156C14.93 3.85156 13.52 4.56156 12.61 5.79156C12.33 6.17156 11.69 6.17156 11.41 5.79156C10.48 4.55156 9.08 3.85156 7.56 3.85156Z" fill="currentColor"></path>
+                                        </svg>
+                                        <span class="mt-tooltip">Add to Wishlist</span>
+                                    </a>
 
+                                    <a href="#" class="mt-icon" aria-label="Compare Product">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M10.4493 7.46997C10.2593 7.46997 10.0692 7.4 9.91922 7.25L6.72922 4.06L3.53922 7.25C3.24922 7.54 2.76922 7.54 2.47922 7.25C2.18922 6.96 2.18922 6.48 2.47922 6.19L6.19925 2.46997C6.33925 2.32997 6.52922 2.25 6.72922 2.25C6.92922 2.25 7.11925 2.32997 7.25925 2.46997L10.9792 6.19C11.2692 6.48 11.2692 6.96 10.9792 7.25C10.8292 7.4 10.6392 7.46997 10.4493 7.46997Z" fill="currentColor"></path>
+                                            <path d="M6.73047 21.75C6.32047 21.75 5.98047 21.41 5.98047 21V3C5.98047 2.59 6.32047 2.25 6.73047 2.25C7.14047 2.25 7.48047 2.59 7.48047 3V21C7.48047 21.41 7.14047 21.75 6.73047 21.75Z" fill="currentColor"></path>
+                                            <path d="M17.28 21.7488C17.08 21.7488 16.89 21.6688 16.75 21.5288L13.03 17.8087C12.74 17.5187 12.74 17.0387 13.03 16.7488C13.32 16.4588 13.8 16.4588 14.09 16.7488L17.28 19.9388L20.4699 16.7488C20.7599 16.4588 21.24 16.4588 21.53 16.7488C21.82 17.0387 21.82 17.5187 21.53 17.8087L17.81 21.5288C17.67 21.6688 17.47 21.7488 17.28 21.7488Z" fill="currentColor"></path>
+                                            <path d="M17.2695 21.75C16.8595 21.75 16.5195 21.41 16.5195 21V3C16.5195 2.59 16.8595 2.25 17.2695 2.25C17.6795 2.25 18.0195 2.59 18.0195 3V21C18.0195 21.41 17.6895 21.75 17.2695 21.75Z" fill="currentColor"></path>
+                                            </svg>
+                                        <span class="mt-tooltip">Compare</span>
+                                    </a>
 
+                                    <a href="#" class="mt-icon" aria-label="Quick View">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M15.58 12C15.58 13.98 13.98 15.58 12 15.58C10.02 15.58 8.42004 13.98 8.42004 12C8.42004 10.02 10.02 8.42004 12 8.42004C13.98 8.42004 15.58 10.02 15.58 12Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                <path d="M12 20.27C15.53 20.27 18.82 18.19 21.11 14.59C22.01 13.18 22.01 10.81 21.11 9.39997C18.82 5.79997 15.53 3.71997 12 3.71997C8.46997 3.71997 5.17997 5.79997 2.88997 9.39997C1.98997 10.81 1.98997 13.18 2.88997 14.59C5.17997 18.19 8.46997 20.27 12 20.27Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                </svg>
+                                        <span class="mt-tooltip">Quick View</span>
+                                    </a> 
+                                </div>
+
+                                <!-- Discount below image -->
+                                <div class="mt-price-discount d-flex align-items-center justify-content-center">
+                                    <h3>60%</h3>
+                                </div>
+                            </div>
+
+                            <!-- Product Info -->
+                            <div class="mt-product-card__info">
+                                <p class="mt-product-card__info-type">
+                                    <a href="#" class="mt-theme-underline" aria-label="Type:Sooks">Sooks</a>
+                                </p>
+                                <ul class="mt-product-card__colors" role="list">
+                                    <li class="mt-product-card__color is-active">
+                                        <img src="assets/img/product-img/img-34.jpg" alt="Color Variant 1">
+                                    </li>
+                                    <li class="mt-product-card__color">
+                                        <img src="assets/img/product-img/img-20.jpg" alt="Color Variant 2">
+                                    </li>
+                                    <li class="mt-product-card__color">
+                                        <img src="assets/img/product-img/img-31.jpg" alt="Color Variant 3">
+                                    </li>
+                                </ul>
+
+                                <h3 class="mt-product-card__title">
+                                    <a href="#" class="mt-title-link">Wide Linen-Blend Trousers</a>
+                                </h3>
+
+                                <div class="mt-product-actions">
+                                    <div class="mt-price d-flex align-items-center">
+                                        <span class="mt-old-price">$120.00</span>
+                                        <span class="mt-price-price">$89.00</span>
+                                    </div>
+
+                                    <a href="cart.html" class="mt-cart-btn mt-theme-btn"
+                                        aria-label="Add Stylish Sneakers to Cart">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                            stroke-width="1.5" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M12 4.5v15m7.5-7.5h-15" />
+                                        </svg>
+                                        <span>Cart</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div> 
+
+                     <!-- Product Card -->
+                    <div class="col">
+                        <article class="mt-product-card">
+
+                            <!-- Label -->
+                            <span class="mt-product-card__label">New</span>
+
+                            <div class="mt-product-card__wrapper">
+                                <a href="product-detail.html" class="mt-product-card__image"
+                                    aria-label="View Stylish Sneakers details">
+                                    <img class="mt-product-card__img mt-img-main"
+                                        src="assets/img/product-img/img-24.jpg" alt="Stylish Sneakers Main Image">
+                                    <img class="mt-product-card__img mt-img-hover"
+                                        src="assets/img/product-img/img-30.jpg" alt="Stylish Sneakers Hover Image">
+                                </a>
+
+                                <!-- Product Action Icons -->
+                                <div class="mt-product-card__icons" role="group" aria-label="Product actions">
+                                    <a href="#" class="mt-icon" aria-label="Add to Wishlist">
+                                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 21.6516C11.69 21.6516 11.39 21.6116 11.14 21.5216C7.32 20.2116 1.25 15.5616 1.25 8.69156C1.25 5.19156 4.08 2.35156 7.56 2.35156C9.25 2.35156 10.83 3.01156 12 4.19156C13.17 3.01156 14.75 2.35156 16.44 2.35156C19.92 2.35156 22.75 5.20156 22.75 8.69156C22.75 15.5716 16.68 20.2116 12.86 21.5216C12.61 21.6116 12.31 21.6516 12 21.6516ZM7.56 3.85156C4.91 3.85156 2.75 6.02156 2.75 8.69156C2.75 15.5216 9.32 19.3216 11.63 20.1116C11.81 20.1716 12.2 20.1716 12.38 20.1116C14.68 19.3216 21.26 15.5316 21.26 8.69156C21.26 6.02156 19.1 3.85156 16.45 3.85156C14.93 3.85156 13.52 4.56156 12.61 5.79156C12.33 6.17156 11.69 6.17156 11.41 5.79156C10.48 4.55156 9.08 3.85156 7.56 3.85156Z" fill="currentColor"></path>
+                                        </svg>
+                                        <span class="mt-tooltip">Add to Wishlist</span>
+                                    </a>
+
+                                    <a href="#" class="mt-icon" aria-label="Compare Product">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M10.4493 7.46997C10.2593 7.46997 10.0692 7.4 9.91922 7.25L6.72922 4.06L3.53922 7.25C3.24922 7.54 2.76922 7.54 2.47922 7.25C2.18922 6.96 2.18922 6.48 2.47922 6.19L6.19925 2.46997C6.33925 2.32997 6.52922 2.25 6.72922 2.25C6.92922 2.25 7.11925 2.32997 7.25925 2.46997L10.9792 6.19C11.2692 6.48 11.2692 6.96 10.9792 7.25C10.8292 7.4 10.6392 7.46997 10.4493 7.46997Z" fill="currentColor"></path>
+                                            <path d="M6.73047 21.75C6.32047 21.75 5.98047 21.41 5.98047 21V3C5.98047 2.59 6.32047 2.25 6.73047 2.25C7.14047 2.25 7.48047 2.59 7.48047 3V21C7.48047 21.41 7.14047 21.75 6.73047 21.75Z" fill="currentColor"></path>
+                                            <path d="M17.28 21.7488C17.08 21.7488 16.89 21.6688 16.75 21.5288L13.03 17.8087C12.74 17.5187 12.74 17.0387 13.03 16.7488C13.32 16.4588 13.8 16.4588 14.09 16.7488L17.28 19.9388L20.4699 16.7488C20.7599 16.4588 21.24 16.4588 21.53 16.7488C21.82 17.0387 21.82 17.5187 21.53 17.8087L17.81 21.5288C17.67 21.6688 17.47 21.7488 17.28 21.7488Z" fill="currentColor"></path>
+                                            <path d="M17.2695 21.75C16.8595 21.75 16.5195 21.41 16.5195 21V3C16.5195 2.59 16.8595 2.25 17.2695 2.25C17.6795 2.25 18.0195 2.59 18.0195 3V21C18.0195 21.41 17.6895 21.75 17.2695 21.75Z" fill="currentColor"></path>
+                                            </svg>
+                                        <span class="mt-tooltip">Compare</span>
+                                    </a>
+
+                                    <a href="#" class="mt-icon" aria-label="Quick View">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M15.58 12C15.58 13.98 13.98 15.58 12 15.58C10.02 15.58 8.42004 13.98 8.42004 12C8.42004 10.02 10.02 8.42004 12 8.42004C13.98 8.42004 15.58 10.02 15.58 12Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                <path d="M12 20.27C15.53 20.27 18.82 18.19 21.11 14.59C22.01 13.18 22.01 10.81 21.11 9.39997C18.82 5.79997 15.53 3.71997 12 3.71997C8.46997 3.71997 5.17997 5.79997 2.88997 9.39997C1.98997 10.81 1.98997 13.18 2.88997 14.59C5.17997 18.19 8.46997 20.27 12 20.27Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                </svg>
+                                        <span class="mt-tooltip">Quick View</span>
+                                    </a> 
+                                </div>
+
+                                <!-- Discount below image -->
+                                <div class="mt-price-discount d-flex align-items-center justify-content-center">
+                                    <h3>60%</h3>
+                                </div>
+                            </div>
+
+                            <!-- Product Info -->
+                            <div class="mt-product-card__info">
+                                <p class="mt-product-card__info-type">
+                                    <a href="#" class="mt-theme-underline" aria-label="Type:Sooks">Sooks</a>
+                                </p>
+                                <ul class="mt-product-card__colors" role="list">
+                                    <li class="mt-product-card__color is-active">
+                                        <img src="assets/img/product-img/img-34.jpg" alt="Color Variant 1">
+                                    </li>
+                                    <li class="mt-product-card__color">
+                                        <img src="assets/img/product-img/img-20.jpg" alt="Color Variant 2">
+                                    </li>
+                                    <li class="mt-product-card__color">
+                                        <img src="assets/img/product-img/img-31.jpg" alt="Color Variant 3">
+                                    </li>
+                                    <li class="mt-product-card__color">
+                                        <img src="assets/img/product-img/img-31.jpg" alt="Color Variant 3">
+                                    </li>
+                                    <li class="mt-product-card__color">
+                                        <img src="assets/img/product-img/img-31.jpg" alt="Color Variant 3">
+                                    </li>
+                                </ul>
+
+                                <h3 class="mt-product-card__title">
+                                    <a href="#" class="mt-title-link">Wide Linen-Blend Trousers</a>
+                                </h3>
+
+                                <div class="mt-product-actions">
+                                    <div class="mt-price d-flex align-items-center">
+                                        <span class="mt-old-price">$120.00</span>
+                                        <span class="mt-price-price">$89.00</span>
+                                    </div>
+
+                                    <a href="cart.html" class="mt-cart-btn mt-theme-btn"
+                                        aria-label="Add Stylish Sneakers to Cart">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                            stroke-width="1.5" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M12 4.5v15m7.5-7.5h-15" />
+                                        </svg>
+                                        <span>Cart</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div> 
+
+                     <!-- Product Card -->
+                    <div class="col">
+                        <article class="mt-product-card">
+
+                            <!-- Label -->
+                            <span class="mt-product-card__label">New</span>
+
+                            <div class="mt-product-card__wrapper">
+                                <a href="product-detail.html" class="mt-product-card__image"
+                                    aria-label="View Stylish Sneakers details">
+                                    <img class="mt-product-card__img mt-img-main"
+                                        src="assets/img/product-img/img-24.jpg" alt="Stylish Sneakers Main Image">
+                                    <img class="mt-product-card__img mt-img-hover"
+                                        src="assets/img/product-img/img-30.jpg" alt="Stylish Sneakers Hover Image">
+                                </a>
+
+                                <!-- Product Action Icons -->
+                                <div class="mt-product-card__icons" role="group" aria-label="Product actions">
+                                    <a href="#" class="mt-icon" aria-label="Add to Wishlist">
+                                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 21.6516C11.69 21.6516 11.39 21.6116 11.14 21.5216C7.32 20.2116 1.25 15.5616 1.25 8.69156C1.25 5.19156 4.08 2.35156 7.56 2.35156C9.25 2.35156 10.83 3.01156 12 4.19156C13.17 3.01156 14.75 2.35156 16.44 2.35156C19.92 2.35156 22.75 5.20156 22.75 8.69156C22.75 15.5716 16.68 20.2116 12.86 21.5216C12.61 21.6116 12.31 21.6516 12 21.6516ZM7.56 3.85156C4.91 3.85156 2.75 6.02156 2.75 8.69156C2.75 15.5216 9.32 19.3216 11.63 20.1116C11.81 20.1716 12.2 20.1716 12.38 20.1116C14.68 19.3216 21.26 15.5316 21.26 8.69156C21.26 6.02156 19.1 3.85156 16.45 3.85156C14.93 3.85156 13.52 4.56156 12.61 5.79156C12.33 6.17156 11.69 6.17156 11.41 5.79156C10.48 4.55156 9.08 3.85156 7.56 3.85156Z" fill="currentColor"></path>
+                                        </svg>
+                                        <span class="mt-tooltip">Add to Wishlist</span>
+                                    </a>
+
+                                    <a href="#" class="mt-icon" aria-label="Compare Product">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M10.4493 7.46997C10.2593 7.46997 10.0692 7.4 9.91922 7.25L6.72922 4.06L3.53922 7.25C3.24922 7.54 2.76922 7.54 2.47922 7.25C2.18922 6.96 2.18922 6.48 2.47922 6.19L6.19925 2.46997C6.33925 2.32997 6.52922 2.25 6.72922 2.25C6.92922 2.25 7.11925 2.32997 7.25925 2.46997L10.9792 6.19C11.2692 6.48 11.2692 6.96 10.9792 7.25C10.8292 7.4 10.6392 7.46997 10.4493 7.46997Z" fill="currentColor"></path>
+                                            <path d="M6.73047 21.75C6.32047 21.75 5.98047 21.41 5.98047 21V3C5.98047 2.59 6.32047 2.25 6.73047 2.25C7.14047 2.25 7.48047 2.59 7.48047 3V21C7.48047 21.41 7.14047 21.75 6.73047 21.75Z" fill="currentColor"></path>
+                                            <path d="M17.28 21.7488C17.08 21.7488 16.89 21.6688 16.75 21.5288L13.03 17.8087C12.74 17.5187 12.74 17.0387 13.03 16.7488C13.32 16.4588 13.8 16.4588 14.09 16.7488L17.28 19.9388L20.4699 16.7488C20.7599 16.4588 21.24 16.4588 21.53 16.7488C21.82 17.0387 21.82 17.5187 21.53 17.8087L17.81 21.5288C17.67 21.6688 17.47 21.7488 17.28 21.7488Z" fill="currentColor"></path>
+                                            <path d="M17.2695 21.75C16.8595 21.75 16.5195 21.41 16.5195 21V3C16.5195 2.59 16.8595 2.25 17.2695 2.25C17.6795 2.25 18.0195 2.59 18.0195 3V21C18.0195 21.41 17.6895 21.75 17.2695 21.75Z" fill="currentColor"></path>
+                                            </svg>
+                                        <span class="mt-tooltip">Compare</span>
+                                    </a>
+
+                                    <a href="#" class="mt-icon" aria-label="Quick View">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M15.58 12C15.58 13.98 13.98 15.58 12 15.58C10.02 15.58 8.42004 13.98 8.42004 12C8.42004 10.02 10.02 8.42004 12 8.42004C13.98 8.42004 15.58 10.02 15.58 12Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                <path d="M12 20.27C15.53 20.27 18.82 18.19 21.11 14.59C22.01 13.18 22.01 10.81 21.11 9.39997C18.82 5.79997 15.53 3.71997 12 3.71997C8.46997 3.71997 5.17997 5.79997 2.88997 9.39997C1.98997 10.81 1.98997 13.18 2.88997 14.59C5.17997 18.19 8.46997 20.27 12 20.27Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                                </svg>
+                                        <span class="mt-tooltip">Quick View</span>
+                                    </a> 
+                                </div>
+
+                                <!-- Discount below image -->
+                                <div class="mt-price-discount d-flex align-items-center justify-content-center">
+                                    <h3>60%</h3>
+                                </div>
+                            </div>
+
+                            <!-- Product Info -->
+                            <div class="mt-product-card__info">
+                                <p class="mt-product-card__info-type">
+                                    <a href="#" class="mt-theme-underline" aria-label="Type:Sooks">Sooks</a>
+                                </p>
+                                <ul class="mt-product-card__colors" role="list">
+                                    <li class="mt-product-card__color is-active">
+                                        <img src="assets/img/product-img/img-34.jpg" alt="Color Variant 1">
+                                    </li>
+                                    <li class="mt-product-card__color">
+                                        <img src="assets/img/product-img/img-20.jpg" alt="Color Variant 2">
+                                    </li>
+                                    <li class="mt-product-card__color">
+                                        <img src="assets/img/product-img/img-31.jpg" alt="Color Variant 3">
+                                    </li>
+                                </ul>
+
+                                <h3 class="mt-product-card__title">
+                                    <a href="#" class="mt-title-link">Wide Linen-Blend Trousers</a>
+                                </h3>
+
+                                <div class="mt-product-actions">
+                                    <div class="mt-price d-flex align-items-center">
+                                        <span class="mt-old-price">$120.00</span>
+                                        <span class="mt-price-price">$89.00</span>
+                                    </div>
+
+                                    <a href="cart.html" class="mt-cart-btn mt-theme-btn"
+                                        aria-label="Add Stylish Sneakers to Cart">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                            stroke-width="1.5" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M12 4.5v15m7.5-7.5h-15" />
+                                        </svg>
+                                        <span>Cart</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div> 
 
                 </div>
             </div>

@@ -414,7 +414,7 @@
 .fns-50 {
   font-size: 50px;
 }
-@media (max-width: 767px) {
+@media only screen and (max-width: 575px) {
   .fns-50 {
     font-size: 45px;
   }
