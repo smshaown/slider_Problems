@@ -74,6 +74,49 @@ $(document).ready(function () {
 });
 
 
+$(document).ready(function(){
+  const $links = $(".mt-product-tabs a");
+  const $contents = $(".mt-tab-content");
+  const $animation = $(".mt-animation");
+  let activeIndex = $links.index($(".mt-product-tabs a.active"));
+
+  function moveAnimation(index){
+    const $current = $links.eq(index);
+    const left = $current.position().left;
+    const width = $current.outerWidth();
+    $animation.css({
+      width: width + "px",
+      left: left + "px"
+    });
+  }
+
+  // Click event
+  $links.each(function(index){
+    $(this).on("click",function(){
+      $contents.removeClass("active");
+      $links.removeClass("active");
+
+      $("#" + $(this).data("tab")).addClass("active");
+      $(this).addClass("active");
+
+      activeIndex = index;
+      moveAnimation(index);
+    });
+
+    // Hover event (still functional)
+    $(this).on("mouseenter",function(){
+      moveAnimation(index);
+    });
+    $(this).on("mouseleave",function(){
+      moveAnimation(activeIndex);
+    });
+  });
+
+  // Initial animation
+  moveAnimation(activeIndex);
+});
+
+
 
     // Banner 1 Slider 
     const progressCircle = document.querySelector(".autoplay-progress svg");

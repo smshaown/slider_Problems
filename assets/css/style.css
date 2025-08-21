@@ -1724,6 +1724,61 @@ img {
     border-radius: 30% 70% 70% 30%/30% 30% 70% 70%;
   }
 }
+.mt-product-tabs {
+  position: relative;
+  margin: 50px auto 0;
+  width: 100%;
+  max-width: 800px;
+  height: 50px;
+  background-color: var(--mt-white-color);
+  border-radius: 8px;
+  font-size: 0;
+  display: flex;
+}
+.mt-product-tabs a {
+  flex: 1;
+  font-size: 15px;
+  text-transform: uppercase;
+  color: var(--mit-black-color);
+  text-decoration: none;
+  line-height: 50px;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.mt-product-tabs a:hover {
+  color: var(--mt-white-color) !important;
+  border-radius: 8px;
+}
+.mt-product-tabs a.active {
+  background-color: var(--mt-primary-color);
+  border-radius: 8px;
+  color: var(--mt-white-color);
+}
+.mt-product-tabs .mt-animation {
+  position: absolute;
+  height: 100%;
+  top: 0;
+  z-index: 0;
+  background: var(--mt-primary-color);
+  color: var(--mt-white-color);
+  border-radius: 8px;
+  transition: all 0.4s ease;
+}
+
+.mt-tab-content {
+  display: none;
+  color: var(--mt-black-color);
+  font-size: 18px;
+  padding: 20px;
+  text-align: center;
+}
+.mt-tab-content.active {
+  display: block;
+}
+
 .mt-header__main {
   border-bottom: 1px solid var(--mt-border-color);
 }
@@ -2368,10 +2423,9 @@ img {
 }
 .mt-category__item {
   width: 100%;
-  background-color: #F7F7F7;
+  background-color: var(--mt-white-color);
   border-radius: 6px;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 }
 .mt-category__item:hover {
   transform: translateY(-5px);
