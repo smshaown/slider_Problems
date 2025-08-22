@@ -1244,6 +1244,7 @@ img {
   cursor: pointer;
   overflow: hidden;
   transition: color 0.35s ease, border-color 0.35s ease;
+  padding: 10px 32px;
 }
 .mt-theme-btn::before {
   content: "";
@@ -1777,6 +1778,118 @@ img {
 }
 .mt-tab-content.active {
   display: block;
+}
+
+.mt-sale {
+  background: #F7EFED;
+}
+.mt-sale__wrapper {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  position: relative;
+  width: 100%;
+}
+.mt-sale__wrapper-title {
+  position: absolute;
+  left: 62%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 4;
+  color: white;
+  font-size: 172px;
+  width: 100%;
+  text-align: center;
+}
+.mt-sale__content {
+  background: rgba(255, 255, 255, 0.6);
+  width: 710px;
+  padding: 30px 0;
+  margin-left: 80px;
+  text-align: center;
+  border-radius: 16px;
+  position: relative;
+  z-index: 111;
+}
+.mt-sale__content-heading {
+  margin: 0;
+}
+.mt-sale__content-offer {
+  padding: 0px 20px;
+  font-weight: 600;
+  font-size: 36px;
+  position: relative;
+  z-index: 1;
+}
+.mt-sale__content-offer::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  background-color: var(--mt-primary-color);
+  width: 100%;
+  height: 27px;
+  z-index: -1;
+}
+.mt-sale__content-title {
+  width: 200px;
+  margin-left: 20px;
+  display: inline-block;
+}
+.mt-sale__content-title img {
+  width: 100%;
+  height: auto;
+}
+.mt-sale__content-subtitle {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 28px;
+}
+.mt-sale__content-btn {
+  display: inline-block;
+  background-color: var(--mt-primary-color);
+  color: var(--mt-white-color);
+}
+.mt-sale__content-btn:hover span {
+  color: var(--mt-primary-color) !important;
+}
+.mt-sale__content-btn::before {
+  background-color: var(--mt-white-color);
+  color: var(--mt-primary-color);
+}
+.mt-sale__image {
+  width: 350px;
+}
+.mt-sale__image img {
+  width: 100%;
+  position: relative;
+  z-index: 111;
+}
+.mt-sale__countdown {
+  margin: 24px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mt-sale__countdown .mt-countdown__box {
+  text-align: center;
+  margin: 0 10px;
+}
+.mt-sale__countdown .mt-countdown__time {
+  font-size: 44px;
+  line-height: 50px;
+  font-weight: 700;
+  display: block;
+}
+.mt-sale__countdown .mt-countdown__label {
+  font-size: 14px;
+  line-height: 20px;
+  text-transform: uppercase;
+}
+.mt-sale__countdown .mt-countdown__separator {
+  font-size: 24px;
+  font-weight: 700;
 }
 
 .mt-header__main {
