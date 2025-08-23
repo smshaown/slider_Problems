@@ -1244,7 +1244,6 @@ img {
   cursor: pointer;
   overflow: hidden;
   transition: color 0.35s ease, border-color 0.35s ease;
-  padding: 10px 32px;
 }
 .mt-theme-btn::before {
   content: "";
@@ -1782,6 +1781,13 @@ img {
 
 .mt-sale {
   background: #F7EFED;
+  padding-top: 25px;
+}
+@media only screen and (max-width: 991px) {
+  .mt-sale {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
 }
 .mt-sale__wrapper {
   display: flex;
@@ -1789,6 +1795,16 @@ img {
   gap: 32px;
   position: relative;
   width: 100%;
+}
+@media only screen and (max-width: 1250px) {
+  .mt-sale__wrapper {
+    gap: 4px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .mt-sale__wrapper {
+    flex-direction: column-reverse;
+  }
 }
 .mt-sale__wrapper-title {
   position: absolute;
@@ -1801,6 +1817,20 @@ img {
   width: 100%;
   text-align: center;
 }
+@media only screen and (max-width: 1199px) {
+  .mt-sale__wrapper-title {
+    left: 50%;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .mt-sale__wrapper-title {
+    top: 0;
+    transform: translate(-50%, 50%);
+    z-index: 4;
+    color: white;
+    font-size: 90px;
+  }
+}
 .mt-sale__content {
   background: rgba(255, 255, 255, 0.6);
   width: 710px;
@@ -1810,6 +1840,16 @@ img {
   border-radius: 16px;
   position: relative;
   z-index: 111;
+}
+@media only screen and (max-width: 1199px) {
+  .mt-sale__content {
+    margin-left: 0px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .mt-sale__content {
+    width: 100%;
+  }
 }
 .mt-sale__content-heading {
   margin: 0;
@@ -1850,6 +1890,7 @@ img {
   display: inline-block;
   background-color: var(--mt-primary-color);
   color: var(--mt-white-color);
+  padding: 10px 32px;
 }
 .mt-sale__content-btn:hover span {
   color: var(--mt-primary-color) !important;
@@ -1860,17 +1901,134 @@ img {
 }
 .mt-sale__image {
   width: 350px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 .mt-sale__image img {
   width: 100%;
   position: relative;
-  z-index: 111;
+  z-index: 11;
+  transition: transform 0.3s ease;
+}
+.mt-sale__image::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  width: 30px;
+  height: 30px;
+  border: 9px solid #fff;
+  border-radius: 50%;
+  background-color: #000;
+  z-index: 15;
+  transition: all 0.3s ease;
+}
+.mt-sale__image::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.7);
+  z-index: 14;
+  animation: pulse-ripple 2.5s ease-in-out infinite;
+  transition: all 0.3s ease;
+}
+.mt-sale__image:hover img {
+  transform: scale(1.02);
+}
+.mt-sale__image:hover::before {
+  transform: translate(-50%, -50%) scale(1.1);
+  background-color: var(--mt-primary-color, #000);
+  border-color: rgba(255, 255, 255, 0.9);
+}
+.mt-sale__image:hover::after {
+  animation-duration: 1.8s;
+}
+.mt-sale__image:hover .mt-sale__card {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+.mt-sale__card {
+  position: absolute;
+  top: 54%;
+  right: -50px;
+  background: white;
+  padding: 20px;
+  border-radius: 0px 12px 12px 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  z-index: 13;
+  min-width: 200px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px) scale(0.95);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transition-delay: 0.1s;
+}
+.mt-sale__card-brand {
+  font-size: 12px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+.mt-sale__card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 8px 0;
+  color: #333;
+  transition: color 0.3s ease;
+}
+.mt-sale__card-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--mt-primary-color, #000);
+  display: block;
+  margin: 10px 0;
+  transition: all 0.3s ease;
+}
+.mt-sale__card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.mt-sale__card-link:hover {
+  color: var(--mt-primary-color, #000);
+  gap: 8px;
+}
+.mt-sale__card-link .arrow {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+.mt-sale__card-link:hover .arrow {
+  transform: translateX(3px);
+}
+.mt-sale__card:hover {
+  transform: translateY(0) scale(1.02);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+.mt-sale__card:hover .mt-sale__card-brand {
+  opacity: 1;
 }
 .mt-sale__countdown {
   margin: 24px 0;
   display: flex;
   justify-content: center;
   align-items: center;
+  gap: 8px;
 }
 .mt-sale__countdown .mt-countdown__box {
   text-align: center;
@@ -1892,6 +2050,34 @@ img {
   font-weight: 700;
 }
 
+@keyframes pulse-ripple {
+  0% {
+    transform: translate(-50%, -50%) scale(0.5);
+    opacity: 0.8;
+  }
+  40% {
+    transform: translate(-50%, -50%) scale(0.7);
+    opacity: 0.5;
+  }
+  70% {
+    transform: translate(-50%, -50%) scale(0.9);
+    opacity: 0.2;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+  }
+}
+@keyframes pulse-gentle {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.1);
+    opacity: 0.4;
+  }
+}
 .mt-header__main {
   border-bottom: 1px solid var(--mt-border-color);
 }
