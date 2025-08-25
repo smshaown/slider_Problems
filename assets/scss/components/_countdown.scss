@@ -185,7 +185,7 @@
             }
 
             &::after {
-                animation-duration: 1.8s; // Faster on hover
+                animation-duration: 1.8s; 
             }
 
             .mt-sale__card {
@@ -207,13 +207,11 @@
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
         z-index: 13;
         min-width: 200px;
-
-        // Hidden by default
+        
         opacity: 0;
         visibility: hidden;
         transform: translateY(20px) scale(0.95);
-
-        // Smooth transitions
+       
         transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
         transition-delay: 0.1s;
 
@@ -254,7 +252,7 @@
 
             &:hover {
                 color: var(--mt-primary-color, #000);
-                gap: 8px; // Smooth gap increase
+                gap: 8px; 
             }
 
             .arrow {
@@ -297,6 +295,7 @@
                 line-height: 50px;
                 font-weight: 700;
                 display: block;
+                color: var(--mt-primary-color);
             }
 
             &__label {
@@ -350,3 +349,5 @@
         opacity: 0.4;
     }
 }
+
+
