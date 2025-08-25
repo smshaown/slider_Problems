@@ -8,7 +8,7 @@
     justify-content: space-between;
     align-items: center;
     gap: 50px;
-    
+
 
     @media (max-width: 1499px) {
       gap: 20px;
@@ -32,17 +32,24 @@
       flex: 1 1 65%;
     }
 
-      @media #{$xl} {
-           flex: 1 1 auto;
-        }
+    @media #{$xl} {
+      flex: 1 1 auto;
+    }
+
+    @media #{$sm} {
+      flex-direction: column;
+      gap: 15px;
+    }
   }
 
 
   &__image {
     position: relative;
     width: 100%;
-      @media #{$xl} {
-     display: none;
+
+    @media #{$xl} {
+      //  display: none;
+      flex-direction: column;
     }
 
     .mt-feature__banner {
@@ -126,10 +133,21 @@
     .mt-feature__desc {
       font-size: 16px;
       color: #555;
-      margin-bottom: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #ddd;
+
+      @media #{$sm} {
+        padding-bottom: 16px;
+      }
     }
 
     .mt-feature__app {
+      padding-top: 24px;
+
+      @media #{$sm} {
+        padding-top: 16px;
+      }
+
       p {
         font-weight: 500;
         margin-bottom: 10px;
@@ -159,17 +177,18 @@
       gap: 16px;
       flex: 1 1 35%;
     }
-      @media #{$xl} {
-           flex: inherit;
-           width: 100%;
-        }
+
+    @media #{$xl} {
+      flex: inherit;
+      width: 100%;
+    }
   }
 
-  &__second{
+  &__second {
     margin-top: 15px;
 
-     @media #{$xl} {
-     margin-top: 0px;
+    @media #{$xl} {
+      margin-top: 0px;
     }
 
   }
@@ -191,7 +210,7 @@
     margin-bottom: 12px;
     transition: all 0.3s ease;
 
-     @media #{$sm} {
+    @media #{$sm} {
       align-items: center;
       flex-direction: column;
       text-align: center;
@@ -204,6 +223,7 @@
 
     &-icon {
       flex: 0 0 auto;
+
       img {
         width: 50px;
         height: 50px;

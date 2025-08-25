@@ -2835,13 +2835,19 @@ img {
     flex: 1 1 auto;
   }
 }
+@media only screen and (max-width: 767px) {
+  .mt-feature__left {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
 .mt-feature__image {
   position: relative;
   width: 100%;
 }
 @media only screen and (max-width: 1399px) {
   .mt-feature__image {
-    display: none;
+    flex-direction: column;
   }
 }
 .mt-feature__image .mt-feature__banner {
@@ -2911,7 +2917,21 @@ img {
 .mt-feature__content .mt-feature__desc {
   font-size: 16px;
   color: #555;
-  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #ddd;
+}
+@media only screen and (max-width: 767px) {
+  .mt-feature__content .mt-feature__desc {
+    padding-bottom: 16px;
+  }
+}
+.mt-feature__content .mt-feature__app {
+  padding-top: 24px;
+}
+@media only screen and (max-width: 767px) {
+  .mt-feature__content .mt-feature__app {
+    padding-top: 16px;
+  }
 }
 .mt-feature__content .mt-feature__app p {
   font-weight: 500;
