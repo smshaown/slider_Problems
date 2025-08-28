@@ -48,9 +48,13 @@
     width: 100%;
 
     @media #{$xl} {
-      //  display: none;
-      flex-direction: column;
+      flex: 1 1 45%;
     }
+
+     @media #{$md} {
+      flex: 1 1 100%;
+    }
+
 
     .mt-feature__banner {
       position: relative;
