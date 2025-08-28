@@ -1309,9 +1309,9 @@ img {
   display: block;
 }
 .mt-section__header-title {
-  font-size: 48px;
+  font-size: 32px;
   font-weight: 600;
-  line-height: 54px;
+  line-height: 40px;
 }
 .mt-section__header-nav {
   display: flex;
@@ -1574,6 +1574,7 @@ img {
   font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
+  text-align: start;
 }
 .mt-product-card__info-type a {
   color: rgba(0, 0, 0, 0.6);
@@ -1727,10 +1728,10 @@ img {
 }
 .mt-product-tabs {
   position: relative;
-  margin: 50px auto 0;
+  margin: 0 auto;
   width: 100%;
-  max-width: 800px;
-  height: 50px;
+  max-width: 700px;
+  height: 45px;
   background-color: var(--mt-white-color);
   border-radius: 8px;
   font-size: 0;
@@ -1739,10 +1740,10 @@ img {
 .mt-product-tabs a {
   flex: 1;
   font-size: 15px;
-  text-transform: uppercase;
+  text-transform: capitalize;
   color: var(--mit-black-color);
   text-decoration: none;
-  line-height: 50px;
+  line-height: 45px;
   position: relative;
   z-index: 1;
   text-align: center;
@@ -1771,10 +1772,6 @@ img {
 
 .mt-tab-content {
   display: none;
-  color: var(--mt-black-color);
-  font-size: 18px;
-  padding: 20px;
-  text-align: center;
 }
 .mt-tab-content.active {
   display: block;
@@ -2823,7 +2820,7 @@ img {
   font-weight: 400;
   opacity: 0.9;
 }
-@media only screen and (max-width: 4000px) {
+@media only screen and (max-width: 1399px) {
   .mt-footer__description {
     max-width: 100%;
   }

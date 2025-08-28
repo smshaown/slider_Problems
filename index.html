@@ -519,16 +519,27 @@
     <section class="mt-product-area pb-80">
         <div class="container">
             <!-- Section Header -->
-            <header class="mt-section__header d-flex align-items-center justify-content-between mb-60">
-                <div class="mt-section__header-content">
+            <header class="mt-section__header mb-4">
+                <div class="mt-section__header-contente text-center">
                     <h2 class="mt-section__header-title">Special Products</h2>
-                </div>
-                <a href="products.html" class="products__view-all" aria-label="View all products">View all Products
-                    →</a>
+                </div>             
             </header>
 
             <!-- Product Grid -->
-            <div class="product-card-area">
+             <div class="mt-products-tabs-area mb-20">
+                 <nav class="mt-product-tabs ">
+                    <a data-tab="home" class="active">New Arrivals</a>
+                    <a data-tab="about">Hot Items</a>
+                    <a data-tab="blog">Best Sellers</a>
+                    <div class="mt-animation"></div>
+                </nav>
+             </div>
+
+           
+
+            <!-- Tab contents -->
+        <div id="home" class="mt-tab-content active">
+             <div class="product-card-area">                
                 <div
                     class="row row-cols-xxl-4 row-cols-xl-4 row-cols-lg-3 row-cols-md-2 row-cols-sm-2 row-cols-2 gx-3 gy-3">
 
@@ -970,30 +981,16 @@
                 </div>
             </div>
         </div>
-    </section>
-
-    <!--========== Product Area Section End ==========-->
-
-    <div class="container mb-100 ">
-        <nav class="mt-product-tabs">
-            <a data-tab="home" class="active">Home</a>
-            <a data-tab="about">About</a>
-            <a data-tab="blog">Blog</a>
-            <a data-tab="portfolio">Portfolio</a>
-            <a data-tab="contact">Contact</a>
-            <a data-tab="services">Services</a>
-            <div class="mt-animation"></div>
-        </nav>
-
-        <!-- Tab contents -->
-        <div id="home" class="mt-tab-content active">🏠 Welcome to Home</div>
         <div id="about" class="mt-tab-content">ℹ️ About us details...</div>
         <div id="blog" class="mt-tab-content">📝 Blog posts here...</div>
         <div id="portfolio" class="mt-tab-content">💼 Portfolio showcase...</div>
         <div id="contact" class="mt-tab-content">📞 Contact information...</div>
         <div id="services" class="mt-tab-content">💡 Our Services details...</div>
-    </div>
 
+        </div>
+    </section>
+
+    <!--========== Product Area Section End ==========-->
 
 
 
@@ -1437,7 +1434,8 @@
                     </div>
 
                     <div class="mt-footer__bottom-copy">
-                        <p>Copyright © 2025 <a href="#">Fashion Store</a> All Rights Reserved |  <a href="#">Terms of Service</a></p>
+                        <p>Copyright © 2025 <a href="#">Fashion Store</a> All Rights Reserved | <a href="#">Terms of
+                                Service</a></p>
                     </div>
                 </div>
             </div>
