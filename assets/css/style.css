@@ -2793,6 +2793,119 @@ img {
   transition: transform 0.4s ease, filter 0.4s ease;
 }
 
+.mt-blog-card {
+  background: var(--mt-white-color);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.mt-blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+.mt-blog-card:hover .mt-blog-card__image img {
+  transform: scale(1.05);
+}
+.mt-blog-card__image {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.mt-blog-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.mt-blog-card__content {
+  padding: 16px;
+  position: relative;
+}
+.mt-blog-card__content-date {
+  position: absolute;
+  top: -44px;
+  right: 12px;
+  background-color: var(--mt-black-color);
+  color: var(--mt-white-color);
+  width: 70px;
+  height: 70px;
+  border-top-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.mt-blog-card__content-date .day {
+  font-size: 28px;
+  font-weight: 500;
+  display: block;
+  line-height: 34px;
+}
+.mt-blog-card__content-date .month {
+  font-size: 14px;
+  text-transform: uppercase;
+  line-height: 20px;
+}
+.mt-blog-card__content-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.mt-blog-card__content-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.mt-blog-card__content-meta-item svg {
+  width: 17px;
+  height: 17px;
+  color: #4B5563;
+}
+.mt-blog-card__content-meta-item span {
+  color: #4B5563;
+  font-size: 15px;
+  line-height: 22px;
+}
+.mt-blog-card__content-meta .dots {
+  width: 4px;
+  height: 4px;
+  background-color: gray;
+  border-radius: 100%;
+}
+.mt-blog-card__content-title {
+  font-size: 20px;
+  padding: 16px 0;
+  margin-bottom: 12px;
+  line-height: 26px;
+  border-bottom: 2.5px dashed var(--mt-border-color);
+}
+.mt-blog-card__content-title a {
+  color: var(--mt-black-color);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.mt-blog-card__content-title a:hover {
+  color: var(--mt-primary-color);
+}
+.mt-blog-card__content-read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--mt-primary-color);
+  transition: color 0.3s ease-in-out;
+}
+.mt-blog-card__content-read-more svg {
+  transition: transform 0.3s ease-in-out;
+}
+.mt-blog-card__content-read-more:hover svg {
+  transform: translateX(6px);
+}
+
 .mt-footer {
   background: #2e2e2e;
   color: var(--mt-white-color);
