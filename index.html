@@ -869,7 +869,7 @@
 
 
     <!--========== Blog Area Start ==========-->
-    <section class="mt-blog-area mt-100 mb-100 fix">
+    <section class="mt-blog-area mt-100 mb-100 fix d-none">
         <div class="container">
             <!-- Section Header -->
             <header class="mt-section__header mb-4">
@@ -1204,7 +1204,7 @@
                                     </h4>
 
                                     <div class="mt-blog-card__content-border"></div>
-                                    
+
                                     <a href="#" class="mt-blog-card__content-read-more mt-theme-underline">
                                         <span>Read More</span>
                                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -1254,7 +1254,7 @@
     <!--========== Blog Area End ==========-->
 
     <!--========== Brand Area Start ==========-->
-    <section class="mt-brand-area fix">
+    <section class="mt-brand-area fix d-none">
         <div class="container">
             <div class="row">
                 <div class="col-12">
@@ -1397,54 +1397,73 @@
         </div>
     </section>
     <!--========== Brand Area End ==========-->
-    
+
     <!--========== Instagram Section Start ==========-->
-    <section class="mt-gram">
-    <div class="container">
-        
-        <!-- Header -->
-        <header class="mt-gram__header">
-        <h2 class="mt-gram__title">We're on Gram</h2>
-        <a href="#" class="mt-gram__account">@Mason.Studio</a>
-        </header>
+    <section class="mt-gram mt-100 fix pt-80 pb-80">
+        <div class="container">
 
-        <!-- Grid -->
-        <div class="mt-gram__grid">
+            <header class="mt-section__header mb-4 d-flex align-items-center justify-content-between">
+                <h2 class="mt-section__header-title">Latest News & Blog</h2>
+                <a href="#" class="mt-gram__account mt-theme-underline"><span>@Mason.Studio</span></a>
+            </header>
 
-        <!-- Item -->
-        <article class="mt-gram__item">
-            <div class="mt-gram__image-wrapper">
-            <img src="images/insta-1.jpg" alt="Instagram Post" class="mt-gram__img">
-            </div>
-            <div class="mt-gram__info">
-            <div class="mt-gram__user">
-                <img src="images/user-1.jpg" alt="User" class="mt-gram__avatar">
-                <span class="mt-gram__username">baddyjam</span>
-            </div>
-            <a href="#" class="mt-gram__icon">
-                <i class="fab fa-instagram"></i>
-            </a>
-            </div>
-        </article>
 
-        <!-- Another Item -->
-        <article class="mt-gram__item">
-            <div class="mt-gram__image-wrapper">
-            <img src="images/insta-2.jpg" alt="Instagram Post" class="mt-gram__img">
-            </div>
-            <div class="mt-gram__info">
-            <div class="mt-gram__user">
-                <img src="images/user-2.jpg" alt="User" class="mt-gram__avatar">
-                <span class="mt-gram__username">furniturelover</span>
-            </div>
-            <a href="#" class="mt-gram__icon">
-                <i class="fab fa-instagram"></i>
-            </a>
-            </div>
-        </article>
 
+            <!-- Grid -->
+            <div class="mt-gram__grid">
+              <!-- Image Item -->
+                <!-- Image Item -->
+                <article class="mt-gram__item">
+                <div class="mt-gram__image-wrapper">
+                    <img src="assets/img/instagram/gallery-img5.webp" alt="Instagram Post" class="mt-gram__img">
+                    <div class="mt-gram__image-info">
+                    <div class="mt-gram__user">
+                        <img src="assets/img/instagram/account-1.jpeg" alt="User" class="mt-gram__avatar">
+                        <span class="mt-gram__username">S M Shaown</span>
+                    </div>
+                    <a href="#" class="mt-gram__icon">
+                        <!-- Instagram Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="feather feather-instagram">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    </div>
+                </div>
+                </article>
+
+                <!-- Video Item -->
+                <article class="mt-gram__item">
+                <div class="mt-gram__image-wrapper">
+                    <video class="mt-gram__video" autoplay muted loop playsinline>
+                    <source src="assets/img/instagram/gallery-video1.mp4" type="video/mp4">
+                         Your browser does not support the video tag.
+                    </video>
+                    <div class="mt-gram__image-info">
+                    <div class="mt-gram__user">
+                        <img src="assets/img/instagram/account-2.jpeg" alt="User" class="mt-gram__avatar">
+                        <span class="mt-gram__username">videolover</span>
+                    </div>
+                    <a href="#" class="mt-gram__icon">
+                        <!-- Instagram Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="feather feather-instagram">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    </div>
+                </div>
+                </article>
+
+
+            </div>
         </div>
-    </div>
     </section>
 
     <!--========== Instagram Section End ==========-->
@@ -1732,13 +1751,13 @@
                 disableOnInteraction: false,
             },
             pagination: {
-                el: ".mt-barnd-pagination", 
+                el: ".mt-barnd-pagination",
                 clickable: true,
             },
             breakpoints: {
                 320: {
                     slidesPerView: 2,
-                     spaceBetween: 10,
+                    spaceBetween: 10,
                 },
                 768: {
                     slidesPerView: 3,
