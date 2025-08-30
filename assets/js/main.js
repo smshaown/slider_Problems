@@ -146,7 +146,7 @@ $(document).ready(function(){
         // }
     });
 
-
+    
     // ==========================
     //    Blog Card Sliser Active 
     // =========================
@@ -154,11 +154,12 @@ $(document).ready(function(){
       var swiper = new Swiper(".mtblog-slider-acitve", {
             slidesPerView: 5,
             spaceBetween: 20,
-            loop: false,
-            // autoplay: {
-            //     delay: 3000,
-            //     disableOnInteraction: false,
-            // },
+            loop: true,
+            paginationClickable: true,
+            autoplay: {
+                delay: 2000,
+                disableOnInteraction: false,
+            },
             pagination: {
                 el: ".mt-blog-pagination",
                 clickable: true,
@@ -191,6 +192,16 @@ $(document).ready(function(){
                 },
             },
         });
+
+                // stop autoplay on hover
+            $(".mtblog-slider-acitve").mouseenter(function () {
+                swiper.autoplay.stop();
+            });
+
+            // resume autoplay on mouse leave
+            $(".mtblog-slider-acitve").mouseleave(function () {
+                swiper.autoplay.start();
+            });
 
 
 
