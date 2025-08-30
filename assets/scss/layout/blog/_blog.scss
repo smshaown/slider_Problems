@@ -107,6 +107,7 @@
           text-transform: uppercase;
           line-height: 20px;
         }
+          
       }
 
       &-meta {
@@ -142,10 +143,9 @@
 
       &-title {
         font-size: 20px;
-        padding: 16px 0;
-        margin-bottom: 12px;
         line-height: 26px;
-        border-bottom: 2.5px dashed var(--mt-border-color);
+        padding-top: 16px;
+        
 
         @media #{$md} {
           font-size: 18px;
@@ -161,6 +161,13 @@
             color: var(--mt-primary-color);
           }
         }
+      }
+
+       &-border {
+          width: 100%;
+          border: 1.9px dashed var(--mt-border-color);
+          margin-top: 16px;
+          margin-bottom: 12px;
       }
 
       &-read-more {
@@ -185,6 +192,10 @@
       }
     }
   }
+
+   
+
+  
 
   .mt-blog-arrow {
     max-width: 1646px;

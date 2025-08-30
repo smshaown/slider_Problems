@@ -2922,10 +2922,8 @@ img {
 }
 .mt-blog-card-area .mt-blog-card__content-title {
   font-size: 20px;
-  padding: 16px 0;
-  margin-bottom: 12px;
   line-height: 26px;
-  border-bottom: 2.5px dashed var(--mt-border-color);
+  padding-top: 16px;
 }
 @media only screen and (max-width: 991px) {
   .mt-blog-card-area .mt-blog-card__content-title {
@@ -2940,6 +2938,12 @@ img {
 }
 .mt-blog-card-area .mt-blog-card__content-title a:hover {
   color: var(--mt-primary-color);
+}
+.mt-blog-card-area .mt-blog-card__content-border {
+  width: 100%;
+  border: 1.9px dashed var(--mt-border-color);
+  margin-top: 16px;
+  margin-bottom: 12px;
 }
 .mt-blog-card-area .mt-blog-card__content-read-more {
   display: inline-flex;
