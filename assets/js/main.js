@@ -120,6 +120,7 @@ $(document).ready(function(){
 
     // Banner 1 Slider 
     const progressCircle = document.querySelector(".autoplay-progress svg");
+
     const progressContent = document.querySelector(".autoplay-progress span");
     var swiper = new Swiper(".mt-grid-banner-acitve", {
         loop: true,
@@ -145,6 +146,51 @@ $(document).ready(function(){
         // }
     });
 
+    
+    // ==========================
+    //    Blog Card Sliser Active 
+    // =========================
+
+      var swiper = new Swiper(".mtblog-slider-acitve", {
+            slidesPerView: 5,
+            spaceBetween: 20,
+            loop: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".mt-blog-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".mt-blog-next",
+                prevEl: ".mt-blog-prev",
+            },
+            breakpoints: {
+                320: {
+                    slidesPerView: 1,
+                     spaceBetween: 10
+                },
+                768: {
+                    slidesPerView: 2,
+                },
+                992: {
+                    slidesPerView: 2,
+                },
+
+                1028: {
+                    slidesPerView: 2,
+                },
+
+                1200: {
+                    slidesPerView: 3,
+                },
+                1400: {
+                    slidesPerView: 4,
+                },
+            },
+        });
 
 
 
