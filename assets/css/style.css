@@ -3959,4 +3959,9 @@ img {
   background-color: var(--mt-primary-color);
 }
 
+.mt-reviews {
+  padding: 80px 0;
+  background: #f8f6f2;
+}
+
 /*# sourceMappingURL=style.css.map */
