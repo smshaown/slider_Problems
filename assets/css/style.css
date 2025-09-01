@@ -45,6 +45,7 @@
   --mt-black-color: #000;
   --mt-border-color: #efefef;
   --mt-secondary-color: #fff2f1;
+  --mt-gray-color: #4d4d4d;
 }
 
 :root {
@@ -3972,6 +3973,13 @@ img {
   justify-content: space-between;
   width: 100%;
   height: 100%;
+  background-color: var(--mt-white-color);
+  padding: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.mt-reviews__stars {
+  text-align: center;
 }
 .mt-reviews__stars ul {
   display: flex;
@@ -3982,6 +3990,25 @@ img {
   width: 16px;
   height: 16px;
   color: var(--mt-primary-color);
+}
+.mt-reviews__stars span {
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 600;
+}
+.mt-reviews__footer-btn {
+  width: 100%;
+  background-color: var(--mt-primary-color);
+  color: var(--mt-white-color) !important;
+  padding: 10px 3px;
+  margin-top: 10px;
+  border: 1px solid var(--mt-border-color);
+}
+.mt-reviews__footer-btn::before {
+  background-color: var(--mt-white-color) !important;
+}
+.mt-reviews__footer-btn:hover span {
+  color: var(--mt-primary-color) !important;
 }
 .mt-reviews__clients {
   display: flex;
