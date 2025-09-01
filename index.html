@@ -2193,51 +2193,48 @@
     <script src="assets/js/splide.min.js"></script>
     <script src="assets/js/main.js"></script>
 
-
-    <script>
-        var swiper = new Swiper(".mt-reviews-active", {
-            slidesPerView: 5,
-            spaceBetween: 20,
-            loop: true,
-            paginationClickable: true,
-            autoplay: {
-                delay: 2000,
-                disableOnInteraction: false,
+<script>
+    var swiper = new Swiper(".mt-reviews-active", {
+        slidesPerView: 5,
+        spaceBetween: 20,
+        rewind: true, // ✅ rewind enabled
+        paginationClickable: true,
+        autoplay: {
+            delay: 2000,
+            disableOnInteraction: false,
+        },
+        pagination: {
+            el: ".mt-reviews-pagination",
+            clickable: true,
+        },
+        navigation: {
+            nextEl: ".mt-reviews-next",
+            prevEl: ".mt-reviews-prev",
+        },
+        breakpoints: {
+            320: {
+                slidesPerView: 1,
+                spaceBetween: 10
             },
-            pagination: {
-                el: ".mt-reviews-pagination",
-                clickable: true,
+            768: {
+                slidesPerView: 2,
             },
-            navigation: {
-                nextEl: ".mt-reviews-next",
-                prevEl: ".mt-reviews-prev",
+            992: {
+                slidesPerView: 2,
             },
-            breakpoints: {
-                320: {
-                    slidesPerView: 1,
-                    spaceBetween: 10
-                },
-                768: {
-                    slidesPerView: 2,
-                },
-                992: {
-                    slidesPerView: 2,
-                },
-
-                1028: {
-                    slidesPerView: 2,
-                },
-
-                1200: {
-                    slidesPerView: 3,
-                },
-                1400: {
-                    slidesPerView: 3,
-                },
+            1028: {
+                slidesPerView: 2,
             },
-        });
+            1200: {
+                slidesPerView: 3,
+            },
+            1400: {
+                slidesPerView: 3,
+            },
+        },
+    });
+</script>
 
-    </script>
 
 
 </body>
