@@ -134,3 +134,16 @@
     }
 
 }
+
+.mt-reviews__rating {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+}
+
+.mt-reviews__header {
+    width: 100%;
+    height: 100%;
+}
