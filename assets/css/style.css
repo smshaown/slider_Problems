@@ -3973,6 +3973,16 @@ img {
   width: 100%;
   height: 100%;
 }
+.mt-reviews__stars ul {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.mt-reviews__stars ul li svg {
+  width: 16px;
+  height: 16px;
+  color: var(--mt-primary-color);
+}
 .mt-reviews__clients {
   display: flex;
   align-items: center;
@@ -3984,11 +3994,22 @@ img {
   border-radius: 2px;
   overflow: hidden;
   flex: 0 0 auto;
+  background-color: var(--mt-black-color);
 }
 .mt-reviews__clients li img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+.mt-reviews__clients-count {
+  font-size: 16px;
+  line-height: 16px;
+  color: var(--mt-white-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  font-weight: 700;
 }
 .mt-reviews__product {
   display: flex;
