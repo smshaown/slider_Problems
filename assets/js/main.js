@@ -41,13 +41,10 @@
     $('.option-toggle-btn').click(function (e) {
         e.preventDefault();
 
-       
         $(this).siblings('.options-dropdown-list').slideToggle(300);
 
-        
         $(this).parent().siblings().find('.options-dropdown-list').slideUp(300);
 
-      
         $(this).toggleClass('active');
         $(this).parent().siblings().find('.option-toggle-btn').removeClass('active');
     });
@@ -59,62 +56,60 @@
         }
     });
 
-// Product Card Image Hover Change 
-$(document).ready(function () {
-    $(".mt-product-card__color img").on("mouseenter", function () {
-        var $this = $(this);
-        var $card = $this.closest(".mt-product-card");
-        var $mainImage = $card.find(".mt-img-main");
-       
-        $mainImage.attr("src", $this.attr("src"));
+    // Product Card Image Hover Change 
+    $(document).ready(function () {
+        $(".mt-product-card__color img").on("mouseenter", function () {
+            var $this = $(this);
+            var $card = $this.closest(".mt-product-card");
+            var $mainImage = $card.find(".mt-img-main");
 
-        $card.find(".mt-product-card__color").removeClass("is-active");
-        $this.closest(".mt-product-card__color").addClass("is-active");
-    });
-});
+            $mainImage.attr("src", $this.attr("src"));
 
-
-$(document).ready(function(){
-  const $links = $(".mt-product-tabs a");
-  const $contents = $(".mt-tab-content");
-  const $animation = $(".mt-animation");
-  let activeIndex = $links.index($(".mt-product-tabs a.active"));
-
-  function moveAnimation(index){
-    const $current = $links.eq(index);
-    const left = $current.position().left;
-    const width = $current.outerWidth();
-    $animation.css({
-      width: width + "px",
-      left: left + "px"
-    });
-  }
-
-  // Click event
-  $links.each(function(index){
-    $(this).on("click",function(){
-      $contents.removeClass("active");
-      $links.removeClass("active");
-
-      $("#" + $(this).data("tab")).addClass("active");
-      $(this).addClass("active");
-
-      activeIndex = index;
-      moveAnimation(index);
+            $card.find(".mt-product-card__color").removeClass("is-active");
+            $this.closest(".mt-product-card__color").addClass("is-active");
+        });
     });
 
-    // Hover event (still functional)
-    $(this).on("mouseenter",function(){
-      moveAnimation(index);
-    });
-    $(this).on("mouseleave",function(){
-      moveAnimation(activeIndex);
-    });
-  });
+    // Product Tab with Animation
+    $(document).ready(function () {
+        const $links = $(".mt-product-tabs a");
+        const $contents = $(".mt-tab-content");
+        const $animation = $(".mt-animation");
+        let activeIndex = $links.index($(".mt-product-tabs a.active"));
 
-  // Initial animation
-  moveAnimation(activeIndex);
-});
+        function moveAnimation(index) {
+            const $current = $links.eq(index);
+            const left = $current.position().left;
+            const width = $current.outerWidth();
+            $animation.css({
+                width: width + "px",
+                left: left + "px"
+            });
+        }
+
+        // Click event
+        $links.each(function (index) {
+            $(this).on("click", function () {
+                $contents.removeClass("active");
+                $links.removeClass("active");
+
+                $("#" + $(this).data("tab")).addClass("active");
+                $(this).addClass("active");
+
+                activeIndex = index;
+                moveAnimation(index);
+            });
+            
+            $(this).on("mouseenter", function () {
+                moveAnimation(index);
+            });
+            $(this).on("mouseleave", function () {
+                moveAnimation(activeIndex);
+            });
+        });
+
+        moveAnimation(activeIndex);
+    });
 
 
 
@@ -134,7 +129,7 @@ $(document).ready(function(){
             nextEl: ".mt-arrow-next",
             prevEl: ".mt-arrow-prev"
         },
-         pagination: {
+        pagination: {
             el: ".swiper-pagination",
             clickable: true
         },
@@ -146,62 +141,115 @@ $(document).ready(function(){
         // }
     });
 
-    
+
     // ==========================
     //    Blog Card Sliser Active 
     // =========================
 
-      var swiper = new Swiper(".mtblog-slider-acitve", {
+    var swiper = new Swiper(".mtblog-slider-active", {
+        slidesPerView: 5,
+        spaceBetween: 20,
+        loop: true,
+        paginationClickable: true,
+        autoplay: {
+            delay: 2000,
+            disableOnInteraction: false,
+        },
+        pagination: {
+            el: ".mt-blog-pagination",
+            clickable: true,
+        },
+        navigation: {
+            nextEl: ".mt-blog-next",
+            prevEl: ".mt-blog-prev",
+        },
+        breakpoints: {
+            320: {
+                slidesPerView: 1,
+                spaceBetween: 10
+            },
+            768: {
+                slidesPerView: 2,
+            },
+            992: {
+                slidesPerView: 2,
+            },
+
+            1028: {
+                slidesPerView: 2,
+            },
+
+            1200: {
+                slidesPerView: 3,
+            },
+            1400: {
+                slidesPerView: 4,
+            },
+        },
+    });
+
+        // stop autoplay on hover
+    $(".mtblog-slider-acitve").mouseenter(function () {
+        swiper.autoplay.stop();
+    });
+
+    // resume autoplay on mouse leave
+    $(".mtblog-slider-acitve").mouseleave(function () {
+        swiper.autoplay.start();
+    });
+
+
+    // ==========================
+    //    Brand Slider Active
+    // =========================
+
+    var swiper = new Swiper(".mt-brand-active", {
             slidesPerView: 5,
-            spaceBetween: 20,
+            spaceBetween: 16,
             loop: true,
-            paginationClickable: true,
             autoplay: {
                 delay: 2000,
                 disableOnInteraction: false,
             },
             pagination: {
-                el: ".mt-blog-pagination",
+                el: ".mt-barnd-pagination",
                 clickable: true,
-            },
-            navigation: {
-                nextEl: ".mt-blog-next",
-                prevEl: ".mt-blog-prev",
             },
             breakpoints: {
                 320: {
-                    slidesPerView: 1,
-                     spaceBetween: 10
+                    slidesPerView: 2,
+                    spaceBetween: 10,
                 },
                 768: {
-                    slidesPerView: 2,
-                },
-                992: {
-                    slidesPerView: 2,
-                },
-
-                1028: {
-                    slidesPerView: 2,
-                },
-
-                1200: {
                     slidesPerView: 3,
                 },
-                1400: {
+                992: {
                     slidesPerView: 4,
+                },
+                1028: {
+                    slidesPerView: 4,
+                },
+                1200: {
+                    slidesPerView: 6,
+                },
+                1400: {
+                    slidesPerView: 7,
                 },
             },
         });
 
-                // stop autoplay on hover
-            $(".mtblog-slider-acitve").mouseenter(function () {
-                swiper.autoplay.stop();
-            });
+    // stop autoplay on hover
+    $(".mt-brand-active").mouseenter(function () {
+        swiper.autoplay.stop();
+    });
 
-            // resume autoplay on mouse leave
-            $(".mtblog-slider-acitve").mouseleave(function () {
-                swiper.autoplay.start();
-            });
+    // resume autoplay on mouse leave
+    $(".mt-brand-active").mouseleave(function () {
+        swiper.autoplay.start();
+    });
+
+
+
 
 
 

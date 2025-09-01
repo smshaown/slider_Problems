@@ -2,7 +2,7 @@
 
 .mt-blog-card-area {
   .swiper {
-    &.mtblog-slider-acitve {
+    &.mtblog-slider-active{
       margin-right: -170px;
       @media #{$md} {
         margin-right: 0;

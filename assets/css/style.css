@@ -2872,16 +2872,16 @@ img {
   transition: transform 0.4s ease, filter 0.4s ease;
 }
 
-.mt-blog-card-area .swiper.mtblog-slider-acitve {
+.mt-blog-card-area .swiper.mtblog-slider-active {
   margin-right: -170px;
 }
 @media only screen and (max-width: 991px) {
-  .mt-blog-card-area .swiper.mtblog-slider-acitve {
+  .mt-blog-card-area .swiper.mtblog-slider-active {
     margin-right: 0;
   }
 }
 @media only screen and (max-width: 575px) {
-  .mt-blog-card-area .swiper.mtblog-slider-acitve {
+  .mt-blog-card-area .swiper.mtblog-slider-active {
     margin-right: 0;
   }
 }
