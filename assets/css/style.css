@@ -4165,7 +4165,8 @@ img {
 }
 .mt-reviews__customerproduct-image {
   width: 100%;
-  height: auto;
+  aspect-ratio: 1/1; /* square image */
+  overflow: hidden;
 }
 .mt-reviews__customerproduct-image img {
   width: 100%;
