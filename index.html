@@ -17,7 +17,7 @@
 
 <body>
     <!--========== Header Start ==========-->
-    <header class="mt-header-area">
+    <header class="mt-header-area d-none">
 
         <!-- Top Bar -->
         <div class="mt-header-top">
@@ -308,7 +308,7 @@
     <!--========== Header End ==========-->
 
     <!--========== Banner Section Start ==========-->
-    <section class="banner-grid-area mt-3">
+    <section class="banner-grid-area mt-3 d-none">
         <div class="container-fluid banner-grid">
 
             <!-- Banner Item 1 -->
@@ -436,7 +436,7 @@
     <!--========== Banner Section End ==========-->
 
     <!--========== Category Section Start ==========-->
-    <section class="mt-category-area fix pt-80 pb-80">
+    <section class="mt-category-area fix pt-80 pb-80 d-none">
         <div class="container">
             <header class="mt-section__header d-flex align-items-center justify-content-between mb-60">
                 <div class="mt-section__header-content">
@@ -516,7 +516,7 @@
     <!--========== Category Section End ==========-->
 
     <!--========== Product Area Section Start ==========-->
-    <section class="mt-product-area pb-80">
+    <section class="mt-product-area pb-80 d-none">
         <div class="container">
             <!-- Section Header -->
             <header class="mt-section__header mb-4">
@@ -559,9 +559,11 @@
                                     <a href="product-detail.html" class="mt-product-card__image"
                                         aria-label="View Stylish Sneakers details">
                                         <img class="mt-product-card__img mt-img-main"
-                                            src="assets/img/product-image/Colletion-list_3.jpg" alt="Stylish Sneakers Main Image">
+                                            src="assets/img/product-image/Colletion-list_3.jpg"
+                                            alt="Stylish Sneakers Main Image">
                                         <img class="mt-product-card__img mt-img-hover"
-                                            src="assets/img/product-image/Fleece_Jacket_Navy_06.jpeg" alt="Stylish Sneakers Hover Image">
+                                            src="assets/img/product-image/Fleece_Jacket_Navy_06.jpeg"
+                                            alt="Stylish Sneakers Hover Image">
                                     </a>
 
                                     <!-- Product Action Icons -->
@@ -623,10 +625,12 @@
                                             <img src="assets/img/product-image/img-12.webp" alt="Color Variant 1">
                                         </li>
                                         <li class="mt-product-card__color">
-                                            <img src="assets/img/product-image/Colletion-list_4.jpg" alt="Color Variant 2">
+                                            <img src="assets/img/product-image/Colletion-list_4.jpg"
+                                                alt="Color Variant 2">
                                         </li>
                                         <li class="mt-product-card__color">
-                                            <img src="assets/img/product-image/Fleece_Jacket_Navy_06.jpeg" alt="Color Variant 3">
+                                            <img src="assets/img/product-image/Fleece_Jacket_Navy_06.jpeg"
+                                                alt="Color Variant 3">
                                         </li>
                                         <li class="mt-product-card__color">
                                             <img src="assets/img/product-image/gallery-img5.webp" alt="Color Variant 3">
@@ -672,209 +676,247 @@
     <!--========== Product Area Section End ==========-->
 
 
-    <!--========== Winter Sale Section Start ==========-->
-    <section class="mt-sale mt-80 fix mb-100" aria-labelledby="mt-sale-heading">
-        <div class="container">
-            <div class="mt-sale__wrapper">
+ <!--========== Winter Sale Section Start ==========-->
+    <section class="mt-sale mt-80 fix mb-100  d-none" aria-labelledby="mt-sale-heading" >
+      <div class="container">
+        <div class="mt-sale__wrapper">
+          <h2 class="mt-sale__wrapper-title">Winter Sale</h2>
 
-                <h2 class="mt-sale__wrapper-title">Winter Sale</h2>
+          <!-- Left Content -->
+          <div class="mt-sale__content">
+            <h2
+              class="mt-sale__content-heading position-relative"
+              id="mt-sale-heading"
+            >
+              <span class="mt-sale__content-offer">Get 30% Off</span>
+              <span class="mt-sale__content-title">
+                <img
+                  src="assets/img/others/winter-wins.png"
+                  alt="winter-wins"
+                />
+              </span>
+            </h2>
 
-                <!-- Left Content -->
-                <div class="mt-sale__content">
-                    <h2 class="mt-sale__content-heading position-relative" id="mt-sale-heading">
-                        <span class="mt-sale__content-offer">Get 30% Off</span>
-                        <span class="mt-sale__content-title">
-                            <img src="assets/img/others/winter-wins.png" alt="winter-wins">
-                        </span>
-                    </h2>
+            <p class="mt-sale__content-subtitle">
+              Limited time only – don’t miss out!
+            </p>
 
-                    <p class="mt-sale__content-subtitle">Limited time only – don’t miss out!</p>
-
-                    <!-- Countdown -->
-                    <div class="mt-sale__countdown mt-countdown" id="mt-countdown" aria-label="Countdown timer">
-                        <div class="mt-countdown__box">
-                            <h5 class="mt-countdown__time" id="mt-days">00</h5>
-                            <span class="mt-countdown__label">Days</span>
-                        </div>
-                        <span class="mt-countdown__separator">:</span>
-                        <div class="mt-countdown__box">
-                            <h5 class="mt-countdown__time" id="mt-hours">00</h5>
-                            <span class="mt-countdown__label">Hours</span>
-                        </div>
-                        <span class="mt-countdown__separator">:</span>
-                        <div class="mt-countdown__box">
-                            <h5 class="mt-countdown__time" id="mt-minutes">00</h5>
-                            <span class="mt-countdown__label">Minutes</span>
-                        </div>
-                        <span class="mt-countdown__separator">:</span>
-                        <div class="mt-countdown__box">
-                            <h5 class="mt-countdown__time" id="mt-seconds">00</h5>
-                            <span class="mt-countdown__label">Seconds</span>
-                        </div>
-                    </div>
-
-                    <!-- Button -->
-                    <a href="#" class="mt-sale__content-btn mt-theme-btn"><span>Explore</span></a>
-                </div>
-
-                <!-- Right Image -->
-                <div class="mt-sale__image">
-                    <img src="assets/img/others/winter-img.png" alt="Woman wearing winter sweater" loading="lazy">
-
-                    <!-- Floating Card -->
-                    <div class="mt-sale__card">
-                        <span class="mt-sale__card-brand">Kevlar</span>
-                        <h3 class="mt-sale__card-title">Essential Crew Neck Tee</h3>
-                        <span class="mt-sale__card-price">$24.90</span>
-                        <a href="#" class="mt-sale__card-link">
-                            <span>Shop Now</span>
-                            <i class="arrow">&rsaquo;</i>
-                        </a>
-                    </div>
-                </div>
+            <!-- Countdown -->
+            <div
+              class="mt-sale__countdown mt-countdown"
+              id="mt-countdown"
+              aria-label="Countdown timer"
+            >
+              <div class="mt-countdown__box">
+                <h5 class="mt-countdown__time" id="mt-days">00</h5>
+                <span class="mt-countdown__label">Days</span>
+              </div>
+              <span class="mt-countdown__separator">:</span>
+              <div class="mt-countdown__box">
+                <h5 class="mt-countdown__time" id="mt-hours">00</h5>
+                <span class="mt-countdown__label">Hours</span>
+              </div>
+              <span class="mt-countdown__separator">:</span>
+              <div class="mt-countdown__box">
+                <h5 class="mt-countdown__time" id="mt-minutes">00</h5>
+                <span class="mt-countdown__label">Minutes</span>
+              </div>
+              <span class="mt-countdown__separator">:</span>
+              <div class="mt-countdown__box">
+                <h5 class="mt-countdown__time" id="mt-seconds">00</h5>
+                <span class="mt-countdown__label">Seconds</span>
+              </div>
             </div>
+
+            <!-- Button -->
+            <a href="#" class="mt-sale__content-btn mt-theme-btn"
+              ><span>Explore</span></a
+            >
+          </div>
+
+          <!-- Right Image -->
+          <div class="mt-sale__image">
+            <img
+              src="assets/img/others/winter-img.png"
+              alt="Woman wearing winter sweater"
+              loading="lazy"
+            />
+
+            <!-- Floating Card -->
+            <div class="mt-sale__card">
+              <span class="mt-sale__card-brand">Kevlar</span>
+              <h3 class="mt-sale__card-title">Essential Crew Neck Tee</h3>
+              <span class="mt-sale__card-price">$24.90</span>
+              <a href="#" class="mt-sale__card-link">
+                <span>Shop Now</span>
+                <i class="arrow">&rsaquo;</i>
+              </a>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
     <!--========== Winter Sale Section End ==========-->
 
     <!--========== Feature Section Start ==========-->
-    <section class="mt-feature" aria-labelledby="mt-feature-title">
-        <div class="container">
-            <div class="mt-feature__wrapper">
+    <section class="mt-feature d-none" aria-labelledby="mt-feature-title">
+      <div class="container">
+        <div class="mt-feature__wrapper">
+          <div class="mt-feature__left">
+            <div class="mt-feature__image">
+              <a href="#" class="mt-feature__banner">
+                <img
+                  src="assets/img/others/banner-vertical.webp"
+                  alt="Sale Banner"
+                />
 
-                <!-- Left: Image + Content -->
-                <div class="mt-feature__left">
-
-                    <!-- Image Banner with Text -->
-                    <div class="mt-feature__image">
-                        <a href="#" class="mt-feature__banner">
-                            <img src="assets/img/others/banner-vertical.webp" alt="Sale Banner">
-
-                            <!-- Banner Text Overlay -->
-                            <div class="mt-feature__banner-content">
-                                <h4 class="mt-feature__banner-subtitle">SALE UP TO</h4>
-                                <h2 class="mt-feature__banner-title">60% OFF</h2>
-                                <p class="mt-feature__banner-desc">
-                                    Discover fresh arrivals and timeless favorites at irresistible prices.
-                                </p>
-                                <button class="mt-feature__banner-btn mt-theme-btn">
-                                    <span>Shop Now</span>
-                                </button>
-                            </div>
-                        </a>
-                    </div>
-
-                    <!-- Content -->
-                    <div class="mt-feature__content">
-                        <h2 class="mt-feature__title" id="mt-feature-title">
-                            Get the Ultimate Desktop Setup for Productivity
-                        </h2>
-                        <p class="mt-feature__desc">
-                            Explore our latest and greatest electronics and accessories. Their new
-                            features will be sure to blow your mind and your workflow.
-                        </p>
-
-                        <div class="mt-feature__app">
-                            <p>
-                                Download App on Mobile <br>
-                                <span>15% discount on your first purchase</span>
-                            </p>
-                            <div class="mt-feature__store">
-                                <a href="#"><img src="assets/img/others/payment1.png" alt="Google Play"></a>
-                                <a href="#"><img src="assets/img/others/payment2.png" alt="App Store"></a>
-                            </div>
-                        </div>
-                    </div>
+                <div class="mt-feature__banner-content">
+                  <h4 class="mt-feature__banner-subtitle">SALE UP TO</h4>
+                  <h2 class="mt-feature__banner-title">60% OFF</h2>
+                  <p class="mt-feature__banner-desc">
+                    Discover fresh arrivals and timeless favorites at
+                    irresistible prices.
+                  </p>
+                  <button class="mt-feature__banner-btn mt-theme-btn">
+                    <span>Shop Now</span>
+                  </button>
                 </div>
-
-                <!-- Right: Services -->
-                <div class="mt-feature__right">
-                    <div class="mt-feature__services">
-                        <div>
-                            <div class="mt-feature__service">
-                                <div class="mt-feature__service-icon">
-                                    <img src="assets/img/feature/feature1.svg" alt="Feature Image">
-                                </div>
-                                <div>
-                                    <h4>Free shipping</h4>
-                                    <p>Free shipping on orders over $65.</p>
-                                </div>
-                            </div>
-
-                            <div class="mt-feature__service">
-                                <div class="mt-feature__service-icon">
-                                    <img src="assets/img/feature/feature2.svg" alt="Feature Image">
-                                </div>
-                                <div>
-                                    <h4>Free Returns</h4>
-                                    <p>30-days free return policy</p>
-                                </div>
-                            </div>
-
-                            <div class="mt-feature__service">
-                                <div class="mt-feature__service-icon">
-                                    <img src="assets/img/feature/feature3.svg" alt="Feature Image">
-                                </div>
-                                <div>
-                                    <h4>Secured Payments</h4>
-                                    <p>We accept all major credit cards</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="mt-feature__second">
-                            <div class="mt-feature__service">
-                                <div class="mt-feature__service-icon">
-                                    <img src="assets/img/feature/feature4.svg" alt="Feature Image">
-                                </div>
-                                <div>
-                                    <h4>Customer Service</h4>
-                                    <p>Top notch customer service</p>
-                                </div>
-                            </div>
-
-                            <div class="mt-feature__service">
-                                <div class="mt-feature__service-icon">
-                                    <img src="assets/img/feature/feature5.svg" alt="Feature Image">
-                                </div>
-                                <div>
-                                    <h4>24/7 Online Support</h4>
-                                    <p>We are always here to help</p>
-                                </div>
-                            </div>
-
-                            <div class="mt-feature__service">
-                                <div class="mt-feature__service-icon">
-                                    <img src="assets/img/feature/feature6.svg" alt="Feature Image">
-                                </div>
-                                <div>
-                                    <h4>Instant Refund</h4>
-                                    <p>Free shipping on orders over $65.</p>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
+              </a>
             </div>
+
+            <div class="mt-feature__content">
+              <h2 class="mt-feature__title" id="mt-feature-title">
+                Get the Ultimate Desktop Setup for Productivity
+              </h2>
+              <p class="mt-feature__desc">
+                Explore our latest and greatest electronics and accessories.
+                Their new features will be sure to blow your mind and your
+                workflow.
+              </p>
+
+              <div class="mt-feature__app">
+                <p>
+                  Download App on Mobile <br />
+                  <span>15% discount on your first purchase</span>
+                </p>
+                <div class="mt-feature__store">
+                  <a href="#"
+                    ><img
+                      src="assets/img/others/payment1.png"
+                      alt="Google Play"
+                  /></a>
+                  <a href="#"
+                    ><img src="assets/img/others/payment2.png" alt="App Store"
+                  /></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-feature__right">
+            <div class="mt-feature__services">
+              <div>
+                <div class="mt-feature__service">
+                  <div class="mt-feature__service-icon">
+                    <img
+                      src="assets/img/feature/feature1.svg"
+                      alt="Feature Image"
+                    />
+                  </div>
+                  <div>
+                    <h4>Free shipping</h4>
+                    <p>Free shipping on orders over $65.</p>
+                  </div>
+                </div>
+
+                <div class="mt-feature__service">
+                  <div class="mt-feature__service-icon">
+                    <img
+                      src="assets/img/feature/feature2.svg"
+                      alt="Feature Image"
+                    />
+                  </div>
+                  <div>
+                    <h4>Free Returns</h4>
+                    <p>30-days free return policy</p>
+                  </div>
+                </div>
+
+                <div class="mt-feature__service">
+                  <div class="mt-feature__service-icon">
+                    <img
+                      src="assets/img/feature/feature3.svg"
+                      alt="Feature Image"
+                    />
+                  </div>
+                  <div>
+                    <h4>Secured Payments</h4>
+                    <p>We accept all major credit cards</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-feature__second">
+                <div class="mt-feature__service">
+                  <div class="mt-feature__service-icon">
+                    <img
+                      src="assets/img/feature/feature4.svg"
+                      alt="Feature Image"
+                    />
+                  </div>
+                  <div>
+                    <h4>Customer Service</h4>
+                    <p>Top notch customer service</p>
+                  </div>
+                </div>
+
+                <div class="mt-feature__service">
+                  <div class="mt-feature__service-icon">
+                    <img
+                      src="assets/img/feature/feature5.svg"
+                      alt="Feature Image"
+                    />
+                  </div>
+                  <div>
+                    <h4>24/7 Online Support</h4>
+                    <p>We are always here to help</p>
+                  </div>
+                </div>
+
+                <div class="mt-feature__service">
+                  <div class="mt-feature__service-icon">
+                    <img
+                      src="assets/img/feature/feature6.svg"
+                      alt="Feature Image"
+                    />
+                  </div>
+                  <div>
+                    <h4>Instant Refund</h4>
+                    <p>Free shipping on orders over $65.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
     <!--========== Feature Section End ==========-->
 
     <!--========== Blog Area Start ==========-->
-    <section class="mt-blog-area mt-100 mb-100 fix">
+    <section class="mt-blog-area mt-100 mb-100 fix d-none">
         <div class="container">
-            <!-- Section Header -->
+
             <header class="mt-section__header mb-4">
-                <h2 class="mt-section__header-title text-center">Latest News & Blog</h2>
+                <h2 class="mt-section__header-title text-center">
+                    Latest News & Blog
+                </h2>
             </header>
 
             <div class="mt-blog-card-area">
                 <div class="swiper mtblog-slider-active">
                     <div class="swiper-wrapper">
-
-                        <!-- Blog Item 1 -->
+                          <!-- Blog Item 1 -->
                         <div class="swiper-slide">
                             <article class="mt-blog-card position-relative">
                                 <div class="mt-blog-card__tag">
@@ -882,7 +924,7 @@
                                 </div>
                                 <div class="mt-blog-card__image position-relative">
                                     <a href="#" aria-label="" rel="noopener">
-                                        <img src="assets/img/blog/blog-1.avif" alt="Blog Image">
+                                        <img src="assets/img/blog/blog-1.avif" alt="Blog Image" />
                                     </a>
                                 </div>
                                 <div class="mt-blog-card__content">
@@ -950,7 +992,7 @@
                                 </div>
                                 <div class="mt-blog-card__image position-relative">
                                     <a href="#" aria-label="" rel="noopener">
-                                        <img src="assets/img/blog/blog-2.avif" alt="Blog Image">
+                                        <img src="assets/img/blog/blog-2.avif" alt="Blog Image" />
                                     </a>
                                 </div>
                                 <div class="mt-blog-card__content">
@@ -1018,7 +1060,7 @@
                                 </div>
                                 <div class="mt-blog-card__image position-relative">
                                     <a href="#" aria-label="" rel="noopener">
-                                        <img src="assets/img/blog/blog-3.avif" alt="Blog Image">
+                                        <img src="assets/img/blog/blog-3.avif" alt="Blog Image" />
                                     </a>
                                 </div>
                                 <div class="mt-blog-card__content">
@@ -1086,7 +1128,7 @@
                                 </div>
                                 <div class="mt-blog-card__image position-relative">
                                     <a href="#" aria-label="" rel="noopener">
-                                        <img src="assets/img/blog/blog-4.avif" alt="Blog Image">
+                                        <img src="assets/img/blog/blog-4.avif" alt="Blog Image" />
                                     </a>
                                 </div>
                                 <div class="mt-blog-card__content">
@@ -1154,7 +1196,7 @@
                                 </div>
                                 <div class="mt-blog-card__image position-relative">
                                     <a href="#" aria-label="" rel="noopener">
-                                        <img src="assets/img/blog/blog-5.avif" alt="Blog Image">
+                                        <img src="assets/img/blog/blog-5.avif" alt="Blog Image" />
                                     </a>
                                 </div>
                                 <div class="mt-blog-card__content">
@@ -1239,8 +1281,6 @@
                             </svg>
                         </span>
                     </div>
-
-
                 </div>
             </div>
         </div>
@@ -1248,678 +1288,1189 @@
     <!--========== Blog Area End ==========-->
 
     <!--========== Brand Area Start ==========-->
-    <section class="mt-brand-area fix mt-100">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="swiper mt-brand-active">
-                        <div class="swiper-wrapper">
-                            <!-- Brand Item -->
-                            <div class="swiper-slide">
-                                <div class="mt-brand-card">
-                                    <a href="#" class="mt-brand-card__image">
-                                        <img src="assets/img/brand/brand-01.png" alt="Brand Images">
-                                        <div class="mt-brand-card__discount-overlay">
-                                            <div class="mt-brand-card__discount-percentage">
-                                                <h3>80%</h3>
-                                            </div>
-                                            <div class="mt-brand-card__discount-text">
-                                                <h5>Women's Fashion</h5>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                            <!-- Brand Item -->
-                            <div class="swiper-slide">
-                                <div class="mt-brand-card">
-                                    <a href="#" class="mt-brand-card__image">
-                                        <img src="assets/img/brand/brand-02.png" alt="Brand Images">
-                                        <div class="mt-brand-card__discount-overlay">
-                                            <div class="mt-brand-card__discount-percentage">
-                                                <h3>60%</h3>
-                                            </div>
-                                            <div class="mt-brand-card__discount-text">
-                                                <h5>Men's Fashion</h5>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                            <!-- Brand Item -->
-                            <div class="swiper-slide">
-                                <div class="mt-brand-card">
-                                    <a href="#" class="mt-brand-card__image">
-                                        <img src="assets/img/brand/brand-03.png" alt="Brand Images">
-                                        <div class="mt-brand-card__discount-overlay">
-                                            <div class="mt-brand-card__discount-percentage">
-                                                <h3>80%</h3>
-                                            </div>
-                                            <div class="mt-brand-card__discount-text">
-                                                <h5>Fashion</h5>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                            <!-- Brand Item -->
-                            <div class="swiper-slide">
-                                <div class="mt-brand-card">
-                                    <a href="#" class="mt-brand-card__image">
-                                        <img src="assets/img/brand/brand-04.png" alt="Brand Images">
-                                        <div class="mt-brand-card__discount-overlay">
-                                            <div class="mt-brand-card__discount-percentage">
-                                                <h3>80%</h3>
-                                            </div>
-                                            <div class="mt-brand-card__discount-text">
-                                                <h5>Fashion</h5>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                            <!-- Brand Item -->
-                            <div class="swiper-slide">
-                                <div class="mt-brand-card">
-                                    <a href="#" class="mt-brand-card__image">
-                                        <img src="assets/img/brand/brand-05.png" alt="Brand Images">
-                                        <div class="mt-brand-card__discount-overlay">
-                                            <div class="mt-brand-card__discount-percentage">
-                                                <h3>80%</h3>
-                                            </div>
-                                            <div class="mt-brand-card__discount-text">
-                                                <h5>Fashion</h5>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                            <!-- Brand Item -->
-                            <div class="swiper-slide">
-                                <div class="mt-brand-card">
-                                    <a href="#" class="mt-brand-card__image">
-                                        <img src="assets/img/brand/brand-06.png" alt="Brand Images">
-                                        <div class="mt-brand-card__discount-overlay">
-                                            <div class="mt-brand-card__discount-percentage">
-                                                <h3>80%</h3>
-                                            </div>
-                                            <div class="mt-brand-card__discount-text">
-                                                <h5>Fashion</h5>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                            <!-- Brand Item -->
-                            <div class="swiper-slide">
-                                <div class="mt-brand-card">
-                                    <a href="#" class="mt-brand-card__image">
-                                        <img src="assets/img/brand/brand-04.png" alt="Brand Images">
-                                        <div class="mt-brand-card__discount-overlay">
-                                            <div class="mt-brand-card__discount-percentage">
-                                                <h3>80%</h3>
-                                            </div>
-                                            <div class="mt-brand-card__discount-text">
-                                                <h5>Fashion</h5>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
-                            <!-- Brand Item -->
-                            <div class="swiper-slide">
-                                <div class="mt-brand-card">
-                                    <a href="#" class="mt-brand-card__image">
-                                        <img src="assets/img/brand/brand-03.png" alt="Brand Images">
-                                        <div class="mt-brand-card__discount-overlay">
-                                            <div class="mt-brand-card__discount-percentage">
-                                                <h3>80%</h3>
-                                            </div>
-                                            <div class="mt-brand-card__discount-text">
-                                                <h5>Fashion</h5>
-                                            </div>
-                                        </div>
-                                    </a>
-                                </div>
-                            </div>
+    <section class="mt-brand-area fix mt-100 d-none">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="swiper mt-brand-active">
+              <div class="swiper-wrapper">
+                <!-- Brand Item -->
+                <div class="swiper-slide">
+                  <div class="mt-brand-card">
+                    <a href="#" class="mt-brand-card__image">
+                      <img
+                        src="assets/img/brand/brand-01.png"
+                        alt="Brand Images"
+                      />
+                      <div class="mt-brand-card__discount-overlay">
+                        <div class="mt-brand-card__discount-percentage">
+                          <h3>80%</h3>
                         </div>
-                        <!-- Pagination (optional) -->
-                        <div class="mt-barnd-pagination"></div>
-                    </div>
+                        <div class="mt-brand-card__discount-text">
+                          <h5>Women's Fashion</h5>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
                 </div>
+                <!-- Brand Item -->
+                <div class="swiper-slide">
+                  <div class="mt-brand-card">
+                    <a href="#" class="mt-brand-card__image">
+                      <img
+                        src="assets/img/brand/brand-02.png"
+                        alt="Brand Images"
+                      />
+                      <div class="mt-brand-card__discount-overlay">
+                        <div class="mt-brand-card__discount-percentage">
+                          <h3>60%</h3>
+                        </div>
+                        <div class="mt-brand-card__discount-text">
+                          <h5>Men's Fashion</h5>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+                <!-- Brand Item -->
+                <div class="swiper-slide">
+                  <div class="mt-brand-card">
+                    <a href="#" class="mt-brand-card__image">
+                      <img
+                        src="assets/img/brand/brand-03.png"
+                        alt="Brand Images"
+                      />
+                      <div class="mt-brand-card__discount-overlay">
+                        <div class="mt-brand-card__discount-percentage">
+                          <h3>80%</h3>
+                        </div>
+                        <div class="mt-brand-card__discount-text">
+                          <h5>Fashion</h5>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+                <!-- Brand Item -->
+                <div class="swiper-slide">
+                  <div class="mt-brand-card">
+                    <a href="#" class="mt-brand-card__image">
+                      <img
+                        src="assets/img/brand/brand-04.png"
+                        alt="Brand Images"
+                      />
+                      <div class="mt-brand-card__discount-overlay">
+                        <div class="mt-brand-card__discount-percentage">
+                          <h3>80%</h3>
+                        </div>
+                        <div class="mt-brand-card__discount-text">
+                          <h5>Fashion</h5>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+                <!-- Brand Item -->
+                <div class="swiper-slide">
+                  <div class="mt-brand-card">
+                    <a href="#" class="mt-brand-card__image">
+                      <img
+                        src="assets/img/brand/brand-05.png"
+                        alt="Brand Images"
+                      />
+                      <div class="mt-brand-card__discount-overlay">
+                        <div class="mt-brand-card__discount-percentage">
+                          <h3>80%</h3>
+                        </div>
+                        <div class="mt-brand-card__discount-text">
+                          <h5>Fashion</h5>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+                <!-- Brand Item -->
+                <div class="swiper-slide">
+                  <div class="mt-brand-card">
+                    <a href="#" class="mt-brand-card__image">
+                      <img
+                        src="assets/img/brand/brand-06.png"
+                        alt="Brand Images"
+                      />
+                      <div class="mt-brand-card__discount-overlay">
+                        <div class="mt-brand-card__discount-percentage">
+                          <h3>80%</h3>
+                        </div>
+                        <div class="mt-brand-card__discount-text">
+                          <h5>Fashion</h5>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+                <!-- Brand Item -->
+                <div class="swiper-slide">
+                  <div class="mt-brand-card">
+                    <a href="#" class="mt-brand-card__image">
+                      <img
+                        src="assets/img/brand/brand-04.png"
+                        alt="Brand Images"
+                      />
+                      <div class="mt-brand-card__discount-overlay">
+                        <div class="mt-brand-card__discount-percentage">
+                          <h3>80%</h3>
+                        </div>
+                        <div class="mt-brand-card__discount-text">
+                          <h5>Fashion</h5>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+                <!-- Brand Item -->
+                <div class="swiper-slide">
+                  <div class="mt-brand-card">
+                    <a href="#" class="mt-brand-card__image">
+                      <img
+                        src="assets/img/brand/brand-03.png"
+                        alt="Brand Images"
+                      />
+                      <div class="mt-brand-card__discount-overlay">
+                        <div class="mt-brand-card__discount-percentage">
+                          <h3>80%</h3>
+                        </div>
+                        <div class="mt-brand-card__discount-text">
+                          <h5>Fashion</h5>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <!-- Pagination (optional) -->
+              <div class="mt-barnd-pagination"></div>
             </div>
+          </div>
         </div>
+      </div>
     </section>
     <!--========== Brand Area End ==========-->
 
     <!--========== Instagram Section Start ==========-->
-    <section class="mt-gram mt-100 fix pt-80 pb-80">
-        <div class="container">
+    <section class="mt-gram mt-100 fix pt-80 pb-80 d-none">
+      <div class="container">
+        <header
+          class="mt-section__header mb-4 d-flex align-items-center justify-content-between"
+        >
+          <h2 class="mt-section__header-title">We’re on Gram</h2>
+          <a href="#" class="mt-gram__account mt-theme-underline"
+            ><span>@SMShaown.Studio</span></a
+          >
+        </header>
 
-            <header class="mt-section__header mb-4 d-flex align-items-center justify-content-between">
-                <h2 class="mt-section__header-title">We’re on Gram
-                </h2>
-                <a href="#" class="mt-gram__account mt-theme-underline"><span>@SMShaown.Studio</span></a>
-            </header>
-
-
-
-            <!-- Grid -->
-            <div class="mt-gram__grid mt-40">
-                <!-- Image Item -->
-                <!-- Image Item -->
-                <article class="mt-gram__item">
-                    <div class="mt-gram__image-wrapper">
-                        <img src="assets/img/instagram/gallery-img5.webp" alt="Instagram Post" class="mt-gram__img">
-                        <div class="mt-gram__image-info">
-                            <div class="mt-gram__user">
-                                <img src="assets/img/instagram/account-1.jpeg" alt="User" class="mt-gram__avatar">
-                                <span class="mt-gram__username">S M Shaown</span>
-                            </div>
-                            <a href="#" class="mt-gram__icon">
-                                <!-- Instagram Icon -->
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="feather feather-instagram">
-                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Video Item -->
-                <article class="mt-gram__item">
-                    <div class="mt-gram__image-wrapper">
-                        <video class="mt-gram__video" autoplay muted loop playsinline>
-                            <source src="assets/img/instagram/gallery-video1.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                        </video>
-                        <div class="mt-gram__image-info">
-                            <div class="mt-gram__user">
-                                <img src="assets/img/instagram/account-2.jpeg" alt="User" class="mt-gram__avatar">
-                                <span class="mt-gram__username">videolover</span>
-                            </div>
-                            <a href="#" class="mt-gram__icon">
-                                <!-- Instagram Icon -->
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="feather feather-instagram">
-                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Image Item -->
-                <article class="mt-gram__item">
-                    <div class="mt-gram__image-wrapper">
-                        <img src="assets/img/instagram/gallery-img6.webp" alt="Instagram Post" class="mt-gram__img">
-                        <div class="mt-gram__image-info">
-                            <div class="mt-gram__user">
-                                <img src="assets/img/instagram/account-3.jpeg" alt="User" class="mt-gram__avatar">
-                                <span class="mt-gram__username">S M Shaown</span>
-                            </div>
-                            <a href="#" class="mt-gram__icon">
-                                <!-- Instagram Icon -->
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="feather feather-instagram">
-                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-
-                <!-- Video Item -->
-                <article class="mt-gram__item">
-                    <div class="mt-gram__image-wrapper">
-                        <video class="mt-gram__video" autoplay muted loop playsinline>
-                            <source src="assets/img/instagram/gallery-video2.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                        </video>
-                        <div class="mt-gram__image-info">
-                            <div class="mt-gram__user">
-                                <img src="assets/img/instagram/account-2.jpeg" alt="User" class="mt-gram__avatar">
-                                <span class="mt-gram__username">videolover</span>
-                            </div>
-                            <a href="#" class="mt-gram__icon">
-                                <!-- Instagram Icon -->
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="feather feather-instagram">
-                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-
-
-
+        <!-- Grid -->
+        <div class="mt-gram__grid mt-40">
+          <!-- Image Item -->
+          <article class="mt-gram__item">
+            <div class="mt-gram__image-wrapper">
+              <img
+                src="assets/img/instagram/gallery-img5.webp"
+                alt="Instagram Post"
+                class="mt-gram__img"
+              />
+              <div class="mt-gram__image-info">
+                <div class="mt-gram__user">
+                  <img
+                    src="assets/img/instagram/account-1.jpeg"
+                    alt="User"
+                    class="mt-gram__avatar"
+                  />
+                  <span class="mt-gram__username">S M Shaown</span>
+                </div>
+                <a href="#" class="mt-gram__icon">
+                  <!-- Instagram Icon -->
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="feather feather-instagram"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="20"
+                      rx="5"
+                      ry="5"
+                    ></rect>
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    ></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </a>
+              </div>
             </div>
+          </article>
+
+          <!-- Video Item -->
+          <article class="mt-gram__item">
+            <div class="mt-gram__image-wrapper">
+              <video class="mt-gram__video" autoplay muted loop playsinline>
+                <source
+                  src="assets/img/instagram/gallery-video1.mp4"
+                  type="video/mp4"
+                />
+                Your browser does not support the video tag.
+              </video>
+              <div class="mt-gram__image-info">
+                <div class="mt-gram__user">
+                  <img
+                    src="assets/img/instagram/account-2.jpeg"
+                    alt="User"
+                    class="mt-gram__avatar"
+                  />
+                  <span class="mt-gram__username">videolover</span>
+                </div>
+                <a href="#" class="mt-gram__icon">
+                  <!-- Instagram Icon -->
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="feather feather-instagram"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="20"
+                      rx="5"
+                      ry="5"
+                    ></rect>
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    ></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Image Item -->
+          <article class="mt-gram__item">
+            <div class="mt-gram__image-wrapper">
+              <img
+                src="assets/img/instagram/gallery-img6.webp"
+                alt="Instagram Post"
+                class="mt-gram__img"
+              />
+              <div class="mt-gram__image-info">
+                <div class="mt-gram__user">
+                  <img
+                    src="assets/img/instagram/account-3.jpeg"
+                    alt="User"
+                    class="mt-gram__avatar"
+                  />
+                  <span class="mt-gram__username">S M Shaown</span>
+                </div>
+                <a href="#" class="mt-gram__icon">
+                  <!-- Instagram Icon -->
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="feather feather-instagram"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="20"
+                      rx="5"
+                      ry="5"
+                    ></rect>
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    ></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Video Item -->
+          <article class="mt-gram__item">
+            <div class="mt-gram__image-wrapper">
+              <video class="mt-gram__video" autoplay muted loop playsinline>
+                <source
+                  src="assets/img/instagram/gallery-video2.mp4"
+                  type="video/mp4"
+                />
+                Your browser does not support the video tag.
+              </video>
+              <div class="mt-gram__image-info">
+                <div class="mt-gram__user">
+                  <img
+                    src="assets/img/instagram/account-2.jpeg"
+                    alt="User"
+                    class="mt-gram__avatar"
+                  />
+                  <span class="mt-gram__username">videolover</span>
+                </div>
+                <a href="#" class="mt-gram__icon">
+                  <!-- Instagram Icon -->
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="feather feather-instagram"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="20"
+                      rx="5"
+                      ry="5"
+                    ></rect>
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    ></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
+      </div>
     </section>
 
     <!--========== Instagram Section End ==========-->
 
-
-
     <!--========== Review Section Start ==========-->
-    <section class="mt-reviews fix">
-        <div class="container">
-            <div class="row">
-                <div class="col-xxl-3 col-xl-3 col-lg-3 col-md-12">
-                    <div class="mt-reviews__header">
-                        <div class="mt-reviews__rating">
-
-                            <div class="mt-reviews__content">
-                                <h2 class="mt-reviews__score">4.9<span>/5</span></h2>
-                                <p>
-                                    More than <strong>25,000</strong><br>
-                                    <strong>5-Star</strong> Reviews for Our Award-Winning Eco Products
-                                </p>
-                            </div>
-
-                            <div class="mt-reviews__footer">
-                                <div class="mt-reviews__trusted d-flex align-items-center gap-3">
-                                    <ul class="mt-reviews__clients">
-                                        <li><img src="assets/img/instagram/account-1.jpeg" alt="Client"></li>
-                                        <li><img src="assets/img/instagram/account-2.jpeg" alt="Client"></li>
-                                        <li><img src="assets/img/instagram/account-3.jpeg" alt="Client"></li>
-                                        <li><img src="assets/img/instagram/account-1.jpeg" alt="Client"></li>
-                                        <li class="mt-reviews__clients-count">25k+</li>
-                                    </ul>
-                                    <span class="mt-reviews__stars d-flex align-items-center flex-column">
-                                        <ul>
-                                            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                    viewBox="0 0 24 24" fill="currentColor"
-                                                    class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                    <path
-                                                        d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                </svg></li>
-                                            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                    viewBox="0 0 24 24" fill="currentColor"
-                                                    class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                    <path
-                                                        d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                </svg></li>
-                                            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                    viewBox="0 0 24 24" fill="currentColor"
-                                                    class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                    <path
-                                                        d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                </svg></li>
-                                            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                    viewBox="0 0 24 24" fill="currentColor"
-                                                    class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                    <path
-                                                        d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                </svg></li>
-                                            <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                    viewBox="0 0 24 24" fill="currentColor"
-                                                    class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                    <path
-                                                        d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                </svg></li>
-                                        </ul>
-                                        <span>Trusted by Clients</span>
-                                    </span>
-                                </div>
-                                <a href="#" class="mt-reviews__footer-btn mt-theme-btn"><span>All Review</span></a>
-                                <!-- Trusted by Clients -->
-                            </div>
-
-                        </div>
-                    </div>
-
-
+    <section class="mt-reviews fix d-none">
+      <div class="container">
+        <div class="row">
+          <div class="col-xxl-3 col-xl-3 col-lg-3 col-md-12">
+            <div class="mt-reviews__header">
+              <div class="mt-reviews__rating">
+                <div class="mt-reviews__content">
+                  <h2 class="mt-reviews__score">4.9<span>/5</span></h2>
+                  <p>
+                    More than <strong>25,000</strong><br />
+                    <strong>5-Star</strong> Reviews for Our Award-Winning Eco
+                    Products
+                  </p>
                 </div>
-                <div class="col-xxl-9 col-xl-9 col-lg-9 col-md-12">
-                    <div class="mt-reviews__grid">
-                        <!-- Review Item -->
-                        <div class="swiper mt-reviews-active position-relative">
-                            <div class="swiper-wrapper">
-                                <div class="swiper-slide">
-                                    <article class="mt-reviews__item position-relative">
-                                        <a href="#" class="mt-reviews__product mt-reviews__footer-top">
-                                            <div class="mt-reviews__product-image">
-                                                <img src="assets/img/instagram/account-1.jpeg" alt="Sarah Miles">
-                                            </div>
 
-                                            <div class="mt-reviews__product-info">
-                                                <h4 class="mt-reviews__product-info-title mt-theme-underline">Sarah
-                                                    Miles</h4>
-                                                <span
-                                                    class="mt-reviews__product-info-subtitle mt-theme-underline">Fashion</span>
-                                            </div>
-                                        </a>
-
-                                        <div class="mt-reviews__customerproduct-image">
-                                            <img src="assets/img/product-image/testimonials-img1.webp"
-                                                alt="Product Image">
-                                        </div>
-
-                                        <div class="mt-reviews__text">
-                                            <div class="mt-reviews__stars">
-                                                <ul>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                </ul>
-                                            </div>
-                                            <h4 class="mt-reviews__text-author">
-                                                Wilson J. <span class="mt-reviews__text-verified">Verified Buyer</span>
-                                            </h4>
-                                            <p class="mt-reviews__text-content">
-                                                “Hands down one of the best shirts I’ve ever owned. Fits great, feels
-                                                amazing, seems
-                                                to stay cool.”
-                                            </p>
-                                        </div>
-                                    </article>
-                                </div>
-                                <div class="swiper-slide">
-                                    <article class="mt-reviews__item position-relative">
-                                        <div class="mt-reviews__text">
-                                            <div class="mt-reviews__stars">
-                                                <ul>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                </ul>
-                                            </div>
-                                            <h4 class="mt-reviews__text-author">
-                                                Wilson J. <span class="mt-reviews__text-verified">Verified Buyer</span>
-                                            </h4>
-
-                                            <p class="mt-reviews__text-content">
-                                                Love the sustainable quality! My bamboo utensils are
-                                                perfect for
-                                                daily use.
-                                            </p>
-                                        </div>
-
-                                        <div class="mt-reviews__customerproduct-image">
-                                            <img src="assets/img/product-image/gallery-img5.webp" alt="Product Image">
-                                        </div>
-
-                                        <a href="#" class="mt-reviews__product mt-reviews__footer-bottom">
-                                            <div class="mt-reviews__product-image">
-                                                <img src="assets/img/instagram/account-1.jpeg" alt="Sarah Miles">
-                                            </div>
-
-                                            <div class="mt-reviews__product-info">
-                                                <h4 class="mt-reviews__product-info-title mt-theme-underline">Sarah
-                                                    Miles</h4>
-                                                <span
-                                                    class="mt-reviews__product-info-subtitle mt-theme-underline">Fashion</span>
-                                            </div>
-                                        </a>
-
-
-                                    </article>
-                                </div>
-                                <div class="swiper-slide">
-                                    <article class="mt-reviews__item position-relative">
-                                        <a href="#" class="mt-reviews__product mt-reviews__footer-top">
-                                            <div class="mt-reviews__product-image">
-                                                <img src="assets/img/instagram/account-1.jpeg" alt="Sarah Miles">
-                                            </div>
-
-                                            <div class="mt-reviews__product-info">
-                                                <h4 class="mt-reviews__product-info-title mt-theme-underline">Sarah
-                                                    Miles</h4>
-                                                <span
-                                                    class="mt-reviews__product-info-subtitle mt-theme-underline">Fashion</span>
-                                            </div>
-                                        </a>
-
-                                        <div class="mt-reviews__customerproduct-image">
-                                            <img src="assets/img/product-image/testimonials-im6.webp"
-                                                alt="Product Image">
-                                        </div>
-
-                                        <div class="mt-reviews__text">
-                                            <div class="mt-reviews__stars">
-                                                <ul>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                </ul>
-                                            </div>
-                                            <h4 class="mt-reviews__text-author">
-                                                Wilson J. <span class="mt-reviews__text-verified">Verified Buyer</span>
-                                            </h4>
-                                            <p class="mt-reviews__text-content">
-                                                Love the sustainable quality! My bamboo utensils are
-                                                perfect for
-                                                daily use.
-                                            </p>
-                                        </div>
-                                    </article>
-                                </div>
-                                <div class="swiper-slide">
-                                    <article class="mt-reviews__item position-relative">
-                                        <div class="mt-reviews__text">
-                                            <div class="mt-reviews__stars">
-                                                <ul>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                    <li><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                            viewBox="0 0 24 24" fill="currentColor"
-                                                            class="icon icon-tabler icons-tabler-filled icon-tabler-star">
-                                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                                                            <path
-                                                                d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
-                                                        </svg></li>
-                                                </ul>
-                                            </div>
-                                            <h4 class="mt-reviews__text-author">
-                                                Wilson J. <span class="mt-reviews__text-verified">Verified Buyer</span>
-                                            </h4>
-
-                                            <p class="mt-reviews__text-content">
-                                                Love the sustainable quality! My bamboo utensils are
-                                                perfect for
-                                                daily use.
-                                            </p>
-                                        </div>
-
-                                        <div class="mt-reviews__customerproduct-image">
-                                            <img src="assets/img/product-image/gallery-img5.webp" alt="Product Image">
-                                        </div>
-
-                                        <a href="#" class="mt-reviews__product mt-reviews__footer-bottom">
-                                            <div class="mt-reviews__product-image">
-                                                <img src="assets/img/instagram/account-1.jpeg" alt="Sarah Miles">
-                                            </div>
-
-                                            <div class="mt-reviews__product-info">
-                                                <h4 class="mt-reviews__product-info-title mt-theme-underline">Sarah
-                                                    Miles</h4>
-                                                <span
-                                                    class="mt-reviews__product-info-subtitle mt-theme-underline">Fashion</span>
-                                            </div>
-                                        </a>
-
-
-                                    </article>
-                                </div>
-
-                            </div>
-
-                            <div class="slider-controls mt-reviews-arrow">
-                                <span class="slider-controls__arrow slider-controls__prev mt-reviews-prev">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 64 64">
-                                        <g transform="matrix(-1,0,0,1,64,0)">
-                                            <path d="M51.93 33 1 32.959a1 1 0 0 1 0-2L51.931 31a1 1 0 0 1 0 2z"></path>
-                                            <path
-                                                d="M64 32.012c-5.681 2.1-12.731 5.692-17.1 9.5L50.346 32l-3.433-9.513C51.278 26.3 58.322 29.9 64 32.012z">
-                                            </path>
-                                        </g>
-                                    </svg>
-                                </span>
-
-                                <div class="slider-controls-pagination mt-reviews-pagination"></div>
-
-                                <span class="slider-controls__arrow slider-controls__next mt-reviews-next">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 64 64">
-                                        <path d="m51.93 33-50.93-.041a1 1 0 0 1 0-2l50.931.041a1 1 0 0 1 0 2z"></path>
-                                        <path
-                                            d="m64 32.012c-5.681 2.1-12.731 5.692-17.1 9.5l3.446-9.512-3.433-9.513c4.365 3.813 11.409 7.413 17.087 9.525z">
-                                        </path>
-                                    </svg>
-                                </span>
-                            </div>
-
-
-                        </div>
-                    </div>
+                <div class="mt-reviews__footer">
+                  <div
+                    class="mt-reviews__trusted d-flex align-items-center gap-3"
+                  >
+                    <ul class="mt-reviews__clients">
+                      <li>
+                        <img
+                          src="assets/img/instagram/account-1.jpeg"
+                          alt="Client"
+                        />
+                      </li>
+                      <li>
+                        <img
+                          src="assets/img/instagram/account-2.jpeg"
+                          alt="Client"
+                        />
+                      </li>
+                      <li>
+                        <img
+                          src="assets/img/instagram/account-3.jpeg"
+                          alt="Client"
+                        />
+                      </li>
+                      <li>
+                        <img
+                          src="assets/img/instagram/account-1.jpeg"
+                          alt="Client"
+                        />
+                      </li>
+                      <li class="mt-reviews__clients-count">25k+</li>
+                    </ul>
+                    <span
+                      class="mt-reviews__stars d-flex align-items-center flex-column"
+                    >
+                      <ul>
+                        <li>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="currentColor"
+                            class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                          >
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                              d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                            />
+                          </svg>
+                        </li>
+                        <li>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="currentColor"
+                            class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                          >
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                              d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                            />
+                          </svg>
+                        </li>
+                        <li>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="currentColor"
+                            class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                          >
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                              d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                            />
+                          </svg>
+                        </li>
+                        <li>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="currentColor"
+                            class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                          >
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                              d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                            />
+                          </svg>
+                        </li>
+                        <li>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="currentColor"
+                            class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                          >
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                              d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                            />
+                          </svg>
+                        </li>
+                      </ul>
+                      <span>Trusted by Clients</span>
+                    </span>
+                  </div>
+                  <a href="#" class="mt-reviews__footer-btn mt-theme-btn"
+                    ><span>All Review</span></a
+                  >
+                  <!-- Trusted by Clients -->
                 </div>
+              </div>
             </div>
+          </div>
+          <div class="col-xxl-9 col-xl-9 col-lg-9 col-md-12">
+            <div class="mt-reviews__grid">
+              <!-- Review Item -->
+              <div class="swiper mt-reviews-active position-relative">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <article class="mt-reviews__item position-relative">
+                      <a
+                        href="#"
+                        class="mt-reviews__product mt-reviews__footer-top"
+                      >
+                        <div class="mt-reviews__product-image">
+                          <img
+                            src="assets/img/instagram/account-1.jpeg"
+                            alt="Sarah Miles"
+                          />
+                        </div>
+
+                        <div class="mt-reviews__product-info">
+                          <h4
+                            class="mt-reviews__product-info-title mt-theme-underline"
+                          >
+                            Sarah Miles
+                          </h4>
+                          <span
+                            class="mt-reviews__product-info-subtitle mt-theme-underline"
+                            >Fashion</span
+                          >
+                        </div>
+                      </a>
+
+                      <div class="mt-reviews__customerproduct-image">
+                        <img
+                          src="assets/img/product-image/testimonials-img1.webp"
+                          alt="Product Image"
+                        />
+                      </div>
+
+                      <div class="mt-reviews__text">
+                        <div class="mt-reviews__stars">
+                          <ul>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                          </ul>
+                        </div>
+                        <h4 class="mt-reviews__text-author">
+                          Wilson J.
+                          <span class="mt-reviews__text-verified"
+                            >Verified Buyer</span
+                          >
+                        </h4>
+                        <p class="mt-reviews__text-content">
+                          “Hands down one of the best shirts I’ve ever owned.
+                          Fits great, feels amazing, seems to stay cool.”
+                        </p>
+                      </div>
+                    </article>
+                  </div>
+                  <div class="swiper-slide">
+                    <article class="mt-reviews__item position-relative">
+                      <div class="mt-reviews__text">
+                        <div class="mt-reviews__stars">
+                          <ul>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                          </ul>
+                        </div>
+                        <h4 class="mt-reviews__text-author">
+                          Wilson J.
+                          <span class="mt-reviews__text-verified"
+                            >Verified Buyer</span
+                          >
+                        </h4>
+
+                        <p class="mt-reviews__text-content">
+                          Love the sustainable quality! My bamboo utensils are
+                          perfect for daily use.
+                        </p>
+                      </div>
+
+                      <div class="mt-reviews__customerproduct-image">
+                        <img
+                          src="assets/img/product-image/gallery-img5.webp"
+                          alt="Product Image"
+                        />
+                      </div>
+
+                      <a
+                        href="#"
+                        class="mt-reviews__product mt-reviews__footer-bottom"
+                      >
+                        <div class="mt-reviews__product-image">
+                          <img
+                            src="assets/img/instagram/account-1.jpeg"
+                            alt="Sarah Miles"
+                          />
+                        </div>
+
+                        <div class="mt-reviews__product-info">
+                          <h4
+                            class="mt-reviews__product-info-title mt-theme-underline"
+                          >
+                            Sarah Miles
+                          </h4>
+                          <span
+                            class="mt-reviews__product-info-subtitle mt-theme-underline"
+                            >Fashion</span
+                          >
+                        </div>
+                      </a>
+                    </article>
+                  </div>
+                  <div class="swiper-slide">
+                    <article class="mt-reviews__item position-relative">
+                      <a
+                        href="#"
+                        class="mt-reviews__product mt-reviews__footer-top"
+                      >
+                        <div class="mt-reviews__product-image">
+                          <img
+                            src="assets/img/instagram/account-1.jpeg"
+                            alt="Sarah Miles"
+                          />
+                        </div>
+
+                        <div class="mt-reviews__product-info">
+                          <h4
+                            class="mt-reviews__product-info-title mt-theme-underline"
+                          >
+                            Sarah Miles
+                          </h4>
+                          <span
+                            class="mt-reviews__product-info-subtitle mt-theme-underline"
+                            >Fashion</span
+                          >
+                        </div>
+                      </a>
+
+                      <div class="mt-reviews__customerproduct-image">
+                        <img
+                          src="assets/img/product-image/testimonials-im6.webp"
+                          alt="Product Image"
+                        />
+                      </div>
+
+                      <div class="mt-reviews__text">
+                        <div class="mt-reviews__stars">
+                          <ul>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                          </ul>
+                        </div>
+                        <h4 class="mt-reviews__text-author">
+                          Wilson J.
+                          <span class="mt-reviews__text-verified"
+                            >Verified Buyer</span
+                          >
+                        </h4>
+                        <p class="mt-reviews__text-content">
+                          Love the sustainable quality! My bamboo utensils are
+                          perfect for daily use.
+                        </p>
+                      </div>
+                    </article>
+                  </div>
+                  <div class="swiper-slide">
+                    <article class="mt-reviews__item position-relative">
+                      <div class="mt-reviews__text">
+                        <div class="mt-reviews__stars">
+                          <ul>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                            <li>
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="24"
+                                height="24"
+                                viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-star"
+                              >
+                                <path
+                                  stroke="none"
+                                  d="M0 0h24v24H0z"
+                                  fill="none"
+                                />
+                                <path
+                                  d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z"
+                                />
+                              </svg>
+                            </li>
+                          </ul>
+                        </div>
+                        <h4 class="mt-reviews__text-author">
+                          Wilson J.
+                          <span class="mt-reviews__text-verified"
+                            >Verified Buyer</span
+                          >
+                        </h4>
+
+                        <p class="mt-reviews__text-content">
+                          Love the sustainable quality! My bamboo utensils are
+                          perfect for daily use.
+                        </p>
+                      </div>
+
+                      <div class="mt-reviews__customerproduct-image">
+                        <img
+                          src="assets/img/product-image/gallery-img5.webp"
+                          alt="Product Image"
+                        />
+                      </div>
+
+                      <a
+                        href="#"
+                        class="mt-reviews__product mt-reviews__footer-bottom"
+                      >
+                        <div class="mt-reviews__product-image">
+                          <img
+                            src="assets/img/instagram/account-1.jpeg"
+                            alt="Sarah Miles"
+                          />
+                        </div>
+
+                        <div class="mt-reviews__product-info">
+                          <h4
+                            class="mt-reviews__product-info-title mt-theme-underline"
+                          >
+                            Sarah Miles
+                          </h4>
+                          <span
+                            class="mt-reviews__product-info-subtitle mt-theme-underline"
+                            >Fashion</span
+                          >
+                        </div>
+                      </a>
+                    </article>
+                  </div>
+                </div>
+
+                <div class="slider-controls mt-reviews-arrow">
+                  <span
+                    class="slider-controls__arrow slider-controls__prev mt-reviews-prev"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="35"
+                      height="35"
+                      viewBox="0 0 64 64"
+                    >
+                      <g transform="matrix(-1,0,0,1,64,0)">
+                        <path
+                          d="M51.93 33 1 32.959a1 1 0 0 1 0-2L51.931 31a1 1 0 0 1 0 2z"
+                        ></path>
+                        <path
+                          d="M64 32.012c-5.681 2.1-12.731 5.692-17.1 9.5L50.346 32l-3.433-9.513C51.278 26.3 58.322 29.9 64 32.012z"
+                        ></path>
+                      </g>
+                    </svg>
+                  </span>
+
+                  <div
+                    class="slider-controls-pagination mt-reviews-pagination"
+                  ></div>
+
+                  <span
+                    class="slider-controls__arrow slider-controls__next mt-reviews-next"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="35"
+                      height="35"
+                      viewBox="0 0 64 64"
+                    >
+                      <path
+                        d="m51.93 33-50.93-.041a1 1 0 0 1 0-2l50.931.041a1 1 0 0 1 0 2z"
+                      ></path>
+                      <path
+                        d="m64 32.012c-5.681 2.1-12.731 5.692-17.1 9.5l3.446-9.512-3.433-9.513c4.365 3.813 11.409 7.413 17.087 9.525z"
+                      ></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
     <!--========== Review Section End ==========-->
+
+
+    <!--========== Featured In Video Area Start ==========-->
+    <section class="mt-featured-vdieo-area fix pt-80 pb-80">
+        <div class="container">
+            <header class="mt-section__header mb-4 d-flex align-items-center justify-content-between">
+                <h2 class="mt-section__header-title">Featured In Video</h2>
+                <a href="#" class="mt-gram__account mt-theme-underline">
+                    <span>View All</span>
+                </a>
+            </header>
+            
+        </div>
+    </section>
+    <!--========== Featured In Video Area End ==========-->
 
 
 
@@ -2193,47 +2744,47 @@
     <script src="assets/js/splide.min.js"></script>
     <script src="assets/js/main.js"></script>
 
-<script>
-    var swiper = new Swiper(".mt-reviews-active", {
-        slidesPerView: 5,
-        spaceBetween: 20,
-        rewind: true,
-        paginationClickable: true,
-        autoplay: {
-            delay: 2000,
-            disableOnInteraction: false,
-        },
-        pagination: {
-            el: ".mt-reviews-pagination",
-            clickable: true,
-        },
-        navigation: {
-            nextEl: ".mt-reviews-next",
-            prevEl: ".mt-reviews-prev",
-        },
-        breakpoints: {
-            320: {
-                slidesPerView: 1,
-                spaceBetween: 10
+    <script>
+        var swiper = new Swiper(".mt-reviews-active", {
+            slidesPerView: 5,
+            spaceBetween: 20,
+            rewind: true,
+            paginationClickable: true,
+            autoplay: {
+                delay: 2000,
+                disableOnInteraction: false,
             },
-            768: {
-                slidesPerView: 2,
+            pagination: {
+                el: ".mt-reviews-pagination",
+                clickable: true,
             },
-            992: {
-                slidesPerView: 2,
+            navigation: {
+                nextEl: ".mt-reviews-next",
+                prevEl: ".mt-reviews-prev",
             },
-            1028: {
-                slidesPerView: 2,
+            breakpoints: {
+                320: {
+                    slidesPerView: 1,
+                    spaceBetween: 10
+                },
+                768: {
+                    slidesPerView: 2,
+                },
+                992: {
+                    slidesPerView: 2,
+                },
+                1028: {
+                    slidesPerView: 2,
+                },
+                1200: {
+                    slidesPerView: 3,
+                },
+                1400: {
+                    slidesPerView: 3,
+                },
             },
-            1200: {
-                slidesPerView: 3,
-            },
-            1400: {
-                slidesPerView: 3,
-            },
-        },
-    });
-</script>
+        });
+    </script>
 
 
 
