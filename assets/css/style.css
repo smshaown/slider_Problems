@@ -2312,34 +2312,6 @@ img {
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2), 0 0 0 4px rgba(255, 255, 255, 0.15);
   }
 }
-@media (max-width: 768px) {
-  .product-with-hotspots {
-    width: 90%;
-    height: auto;
-  }
-  .product-with-hotspots__hotspot {
-    width: 24px;
-    height: 24px;
-  }
-  .product-with-hotspots__hotspot::before {
-    width: 14px;
-    height: 14px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .product-with-hotspots__hotspot {
-    animation: none;
-  }
-  .product-with-hotspots__hotspot .ripple, .product-with-hotspots__hotspot::after {
-    animation: none;
-  }
-  .product-with-hotspots__image-wrapper .product-with-hotspots__image {
-    transition: none;
-  }
-  .product-with-hotspots__image-wrapper .product-with-hotspots__image:hover {
-    transform: none;
-  }
-}
 .mt-header__main {
   border-bottom: 1px solid var(--mt-border-color);
 }
