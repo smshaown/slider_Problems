@@ -1,301 +1,497 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Enhanced Winter Sale Section</title>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Enhanced GSAP Scrolling Banner with Smooth Effects" />
+    <title>Enhanced GSAP Scrolling Banner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: #0a0a0a;
+        color: #fff;
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+      section.cards-section {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        background: radial-gradient(ellipse at center, #1a1a2e 0%, #0a0a0a 100%);
+      }
+      .card-container {
+        width: 90%;
+        max-width: 1200px;
+        height: 70vh;
+        position: relative;
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6),
+          0 0 0 1px rgba(255, 255, 255, 0.1),
+          inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(20px);
+      }
+      .card-slide {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        overflow: hidden;
+        border-radius: 24px;
+        will-change: transform;
+      }
+      .card-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        filter: brightness(0.8) contrast(1.1) saturate(1.2);
+        will-change: transform, filter;
+      }
+      .card-slide:hover img {
+        transform: scale(1.08);
+        filter: brightness(0.9) contrast(1.15) saturate(1.3);
+      }
+      .slide-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(
+          180deg,
+          transparent 0%,
+          rgba(0, 0, 0, 0.3) 40%,
+          rgba(0, 0, 0, 0.8) 100%
+        );
+        padding: 40px;
+        transform: translateY(60px);
+        opacity: 0;
+        transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        backdrop-filter: blur(10px);
+      }
+      .card-slide:hover .slide-overlay,
+      .slide-overlay.active {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      .slide-title {
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 12px;
+        color: #fff;
+        text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+        transform: translateY(20px);
+        opacity: 0;
+        transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.2s;
+        letter-spacing: -0.5px;
+      }
+      .slide-description {
+        font-size: 16px;
+        opacity: 0;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.9);
+        transform: translateY(20px);
+        transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.3s;
+        font-weight: 400;
+      }
+      .card-slide:hover .slide-title,
+      .slide-title.active {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      .card-slide:hover .slide-description,
+      .slide-description.active {
+        transform: translateY(0);
+        opacity: 0.9;
+      }
+      .slide-counter {
+        position: absolute;
+        top: 30px;
+        right: 30px;
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(15px);
+        padding: 12px 24px;
+        border-radius: 50px;
+        font-size: 14px;
+        font-weight: 600;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        z-index: 10;
+        transition: all 0.3s ease;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      }
+      .slide-counter:hover {
+        background: rgba(0, 0, 0, 0.6);
+        transform: translateY(-2px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+      }
+      .current {
+        font-weight: 800;
+        color: #00d4ff;
+        text-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+      }
+      
+      /* Progress indicator */
+      .progress-bar {
+        position: absolute;
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 200px;
+        height: 4px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 2px;
+        overflow: hidden;
+        z-index: 10;
+      }
+      .progress-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #00d4ff, #0099cc);
+        border-radius: 2px;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.3s ease;
+        box-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+      }
+      
+      /* Floating particles */
+      .particle {
+        position: absolute;
+        width: 4px;
+        height: 4px;
+        background: rgba(255, 255, 255, 0.6);
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 5;
+      }
+      
+      /* Smooth scroll indicator */
+      .scroll-indicator {
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        z-index: 10;
+        opacity: 0.7;
+        transition: opacity 0.3s ease;
+      }
+      .scroll-indicator:hover {
+        opacity: 1;
+      }
+      .scroll-text {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: 600;
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+      }
+      .scroll-line {
+        width: 1px;
+        height: 40px;
+        background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.6), transparent);
+      }
 
-        /* Your Original CSS - keeping exactly the same */
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
+      @media (max-width: 768px) {
+        .card-container {
+          width: 95%;
+          height: 60vh;
+          border-radius: 16px;
         }
-
-        .mt-sale {
-            background: #F7EFED;
-            padding: 80px 0;
+        .slide-overlay {
+          padding: 24px;
         }
-
-        .mt-sale__wrapper {
-            display: flex;
-            align-items: center;
-            gap: 32px;
-            position: relative;
-            width: 100%;
+        .slide-title {
+          font-size: 24px;
         }
-
-        .mt-sale__wrapper-title {
-            position: absolute;
-            left: 62%;
-            top: 50%;
-            transform: translate(-50%, -50%);
-            z-index: 4;
-            color: white;
-            font-size: 172px;
-            width: 100%;
-            text-align: center;
+        .slide-description {
+          font-size: 14px;
         }
-
-        .mt-sale__content {
-            background: rgba(255, 255, 255, 0.6);
-            width: 710px;
-            padding: 30px 0;
-            margin-left: 80px;
-            text-align: center;
-            border-radius: 16px;
-            position: relative;
-            z-index: 111;
+        .progress-bar {
+          width: 150px;
         }
-
-        .mt-sale__content-heading {
-            margin: 0;
+        .scroll-indicator {
+          display: none;
         }
-
-        .mt-sale__content-offer {
-            padding: 0px 20px;
-            font-weight: 600;
-            font-size: 36px;
-            position: relative;
-            z-index: 1;
-        }
-
-        .mt-sale__content-offer::after {
-            content: '';
-            position: absolute;
-            left: 0;
-            bottom: -4px;
-            background-color: #ff6b6b;
-            width: 100%;
-            height: 27px;
-            z-index: -1;
-        }
-
-        .mt-sale__content-title {
-            width: 200px;
-            margin-left: 20px;
-            display: inline-block;
-            font-size: 24px;
-            font-weight: 600;
-            color: #333;
-        }
-
-        .mt-sale__content-subtitle {
-            font-size: 12px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-top: 28px;
-        }
-
-        .mt-sale__content-btn {
-            display: inline-block;
-            background-color: #ff6b6b;
-            color: white;
-            padding: 12px 24px;
-            border-radius: 4px;
-            text-decoration: none;
-            margin-top: 20px;
-            font-weight: 600;
-        }
-
-        .mt-sale__content-btn:hover {
-            background-color: #ff5252;
-        }
-
-        .mt-sale__image {
-            width: 350px;
-        }
-
-        .mt-sale__image img {
-            width: 100%;
-            position: relative;
-            z-index: 111;
-        }
-
-        /* Countdown styles - your original */
-        .mt-sale__countdown {
-            margin: 24px 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .mt-countdown__box {
-            text-align: center;
-            margin: 0 10px;
-        }
-
-        .mt-countdown__time {
-            font-size: 44px;
-            line-height: 50px;
-            font-weight: 700;
-            display: block;
-        }
-
-        .mt-countdown__label {
-            font-size: 14px;
-            line-height: 20px;
-            text-transform: uppercase;
-        }
-
-        .mt-countdown__separator {
-            font-size: 24px;
-            font-weight: 700;
-        }
-
-        /* Animation enhancement styles - minimal additions */
-        .floating-particles {
-            position: absolute;
-            width: 4px;
-            height: 4px;
-            background: rgba(255, 255, 255, 0.6);
-            border-radius: 50%;
-            pointer-events: none;
-        }
-
-        .glowing-text {
-            text-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
-        }
-
-        /* Mobile responsive */
-        @media (max-width: 768px) {
-            .mt-sale__wrapper {
-                flex-direction: column;
-                gap: 20px;
-            }
-            
-            .mt-sale__content {
-                width: 100%;
-                margin-left: 0;
-                padding: 20px;
-            }
-            
-            .mt-sale__wrapper-title {
-                font-size: 80px;
-                left: 50%;
-            }
-            
-            .mt-sale__image {
-                width: 280px;
-            }
-        }
+      }
     </style>
-</head>
-<body>
-
-<!--========== Winter Sale Section Start ==========-->
-<section class="mt-sale pt-25 mt-80 overflow-hidden" aria-labelledby="mt-sale-heading">
-  <div class="container">
-    <div class="mt-sale__wrapper">
-       <h2 class="mt-sale__wrapper-title">Winter Sale</h2>
-       
-       <!-- Left Content -->
-      <div class="mt-sale__content">
-        <h2 class="mt-sale__content-heading position-relative" id="mt-sale-heading">
-          <span class="mt-sale__content-offer">Get 30% Off</span>
-          <span class="mt-sale__content-title">
-            Winter Collection
-          </span>
-        </h2>
-
-        <p class="mt-sale__content-subtitle">Limited time only – don't miss out!</p>
-
-        <!-- Countdown -->
-        <div class="mt-sale__countdown mt-countdown" id="mt-countdown" aria-label="Countdown timer">
-          <div class="mt-countdown__box">
-            <h5 class="mt-countdown__time" id="mt-days">15</h5>
-            <span class="mt-countdown__label">Days</span>
+  </head>
+  <body>
+    <main>
+      <section class="cards-section">
+        <div class="card-container" role="region" aria-label="Scrolling slides">
+          <div class="slide-counter">
+            <span class="current">1</span> / <span class="total">4</span>
           </div>
-          <span class="mt-countdown__separator">:</span>
-          <div class="mt-countdown__box">
-            <h5 class="mt-countdown__time" id="mt-hours">08</h5>
-            <span class="mt-countdown__label">Hours</span>
+          
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
           </div>
-          <span class="mt-countdown__separator">:</span>
-          <div class="mt-countdown__box">
-            <h5 class="mt-countdown__time" id="mt-minutes">45</h5>
-            <span class="mt-countdown__label">Minutes</span>
+          
+          <div class="scroll-indicator">
+            <span class="scroll-text">Scroll</span>
+            <div class="scroll-line"></div>
           </div>
-          <span class="mt-countdown__separator">:</span>
-          <div class="mt-countdown__box">
-            <h5 class="mt-countdown__time" id="mt-seconds">30</h5>
-            <span class="mt-countdown__label">Seconds</span>
-          </div>
+          
+          <article class="card-slide">
+            <img
+              src="https://minicom.risingbamboo.com/wp-content/uploads/2022/09/home1-banner-3.avif"
+              alt="Mountain Landscape"
+            />
+            <div class="slide-overlay">
+              <h2 class="slide-title">Mountain Peak</h2>
+              <p class="slide-description">
+                Discover breathtaking mountain landscapes that inspire adventure
+                and wonder, where every summit tells a story of perseverance.
+              </p>
+            </div>
+          </article>
+          
+          <article class="card-slide">
+            <img
+              src="https://minicom.risingbamboo.com/wp-content/uploads/2022/09/home1-banner-1.avif"
+              alt="Ocean Waves"
+            />
+            <div class="slide-overlay">
+              <h2 class="slide-title">Ocean Waves</h2>
+              <p class="slide-description">
+                Feel the power and serenity of endless ocean horizons,
+                where the rhythm of waves creates nature's perfect symphony.
+              </p>
+            </div>
+          </article>
+          
+          <article class="card-slide">
+            <img
+              src="https://minicom.risingbamboo.com/wp-content/uploads/2022/09/home1-banner-2.avif"
+              alt="Forest Path"
+            />
+            <div class="slide-overlay">
+              <h2 class="slide-title">Forest Trail</h2>
+              <p class="slide-description">
+                Walk through ancient forests where nature tells its timeless
+                stories, and every step reveals new mysteries.
+              </p>
+            </div>
+          </article>
+          
+          <article class="card-slide">
+            <img
+              src="https://picsum.photos/id/1045/1200/600"
+              alt="Desert Sunset"
+            />
+            <div class="slide-overlay">
+              <h2 class="slide-title">Desert Sunset</h2>
+              <p class="slide-description">
+                Witness the magical colors painting the endless desert sky,
+                where silence speaks louder than words.
+              </p>
+            </div>
+          </article>
         </div>
+      </section>
+    </main>
 
-        <!-- Button -->
-        <a href="#" class="mt-sale__content-btn mt-theme-btn"><span>Explore</span></a>
-      </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
 
-       <!-- Right Image -->
-      <div class="mt-sale__image">
-        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Woman wearing winter sweater" loading="lazy">
-      </div>
-    </div>
-  </div>
-</section>
-<!--========== Winter Sale Section End ==========-->
+    const slides = gsap.utils.toArray(".card-slide");
+    const total = slides.length;
+    let current = 1;
 
-<script>
+    // Set initial states
+    gsap.set(slides, { yPercent: 100 });
+    gsap.set(slides[0], { yPercent: 0 });
 
-// ৮. Mouse Movement Effects
-document.addEventListener("mousemove", (e) => {
-    const { clientX, clientY } = e;
-    const centerX = window.innerWidth / 2;
-    const centerY = window.innerHeight / 2;
-    
-    const moveX = (clientX - centerX) * 0.01;
-    const moveY = (clientY - centerY) * 0.01;
-    
-    gsap.to(".mt-sale__image img", {
-        x: moveX,
-        y: moveY,
-        duration: 0.8,
-        ease: "power2.out"
-    });
-    
-    gsap.to(".mt-sale__wrapper-title", {
-        x: moveX * 0.5,
-        y: moveY * 0.5,
-        duration: 1,
-        ease: "power2.out"
-    });
-});
-
-// ৯. Text Reveal Animation
-function splitTextAnimation() {
-    const titleText = document.querySelector(".mt-sale__content-title");
-    if (titleText) {
-        const words = titleText.textContent.split(" ");
-        titleText.innerHTML = words.map(word => 
-            `<span style="display: inline-block; opacity: 0;">${word}&nbsp;</span>`
-        ).join("");
+    // Create floating particles
+    function createParticles() {
+      const container = document.querySelector('.card-container');
+      for (let i = 0; i < 20; i++) {
+        const particle = document.createElement('div');
+        particle.className = 'particle';
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.top = Math.random() * 100 + '%';
+        container.appendChild(particle);
         
-        gsap.to(titleText.querySelectorAll("span"), {
-            opacity: 1,
-            y: 0,
-            duration: 0.6,
-            stagger: 0.1,
-            ease: "back.out(1.7)",
-            delay: 2
+        // Animate particles
+        gsap.to(particle, {
+          y: 'random(-50, 50)',
+          x: 'random(-30, 30)',
+          opacity: 'random(0.3, 0.8)',
+          scale: 'random(0.5, 1.5)',
+          duration: 'random(3, 6)',
+          repeat: -1,
+          yoyo: true,
+          ease: "sine.inOut"
         });
+      }
     }
-}
+    createParticles();
 
-// Initialize text animation
-setTimeout(splitTextAnimation, 100);
+    // Enhanced slide animation with smooth effects
+    const slideAnimation = gsap.timeline({
+      scrollTrigger: {
+        trigger: ".cards-section",
+        start: "top top",
+        end: "+=" + total * 100 + "%",
+        pin: true,
+        scrub: 1,
+        onUpdate: (self) => {
+          const progress = self.progress;
+          const i = Math.min(Math.floor(progress * total) + 1, total);
+          
+          // Update counter with smooth animation
+          if (i !== current) {
+            current = i;
+            gsap.to(".current", {
+              textContent: current,
+              duration: 0.5,
+              snap: { textContent: 1 },
+              ease: "back.out(1.7)"
+            });
+          }
+          
+          // Update progress bar
+          gsap.to(".progress-fill", {
+            scaleX: progress,
+            duration: 0.3,
+            ease: "power2.out"
+          });
+          
+          // Hide scroll indicator after first scroll
+          if (progress > 0.05) {
+            gsap.to(".scroll-indicator", {
+              opacity: 0,
+              duration: 0.5
+            });
+          }
+        }
+      }
+    });
 
-console.log("🎯 Enhanced Winter Sale Section Loaded with Advanced GSAP Animations!");
-</script>
+    // Main slide transition
+    slideAnimation.to(slides, {
+      yPercent: 0,
+      ease: "power2.inOut",
+      stagger: 1
+    });
 
-</body>
+    // Add smooth parallax effect to images
+    slides.forEach((slide, index) => {
+      const img = slide.querySelector('img');
+      gsap.to(img, {
+        yPercent: -20,
+        ease: "none",
+        scrollTrigger: {
+          trigger: slide,
+          start: "top bottom",
+          end: "bottom top",
+          scrub: 1
+        }
+      });
+    });
+
+    // Smooth overlay animations on active slide
+    ScrollTrigger.create({
+      trigger: ".cards-section",
+      start: "top top",
+      end: "+=" + total * 100 + "%",
+      onUpdate: (self) => {
+        const activeIndex = Math.floor(self.progress * total);
+        
+        slides.forEach((slide, index) => {
+          const overlay = slide.querySelector('.slide-overlay');
+          const title = slide.querySelector('.slide-title');
+          const description = slide.querySelector('.slide-description');
+          
+          if (index === activeIndex) {
+            overlay.classList.add('active');
+            title.classList.add('active');
+            description.classList.add('active');
+          } else {
+            overlay.classList.remove('active');
+            title.classList.remove('active');
+            description.classList.remove('active');
+          }
+        });
+      }
+    });
+
+    // Counter pulse animation
+    gsap.to(".slide-counter", {
+      scale: 1.05,
+      duration: 2,
+      repeat: -1,
+      yoyo: true,
+      ease: "power2.inOut"
+    });
+
+    // Smooth scroll line animation
+    gsap.to(".scroll-line", {
+      backgroundPosition: "0 100%",
+      duration: 2,
+      repeat: -1,
+      ease: "power2.inOut"
+    });
+
+    // Set total slides
+    document.querySelector(".total").textContent = total;
+
+    // Add smooth mouse movement parallax
+    let mouseX = 0, mouseY = 0;
+    let targetX = 0, targetY = 0;
+    
+    document.addEventListener('mousemove', (e) => {
+      mouseX = (e.clientX - window.innerWidth / 2) * 0.01;
+      mouseY = (e.clientY - window.innerHeight / 2) * 0.01;
+    });
+    
+    function updateParallax() {
+      targetX += (mouseX - targetX) * 0.1;
+      targetY += (mouseY - targetY) * 0.1;
+      
+      gsap.set('.card-container', {
+        rotationY: targetX,
+        rotationX: -targetY,
+        transformPerspective: 1000
+      });
+      
+      requestAnimationFrame(updateParallax);
+    }
+    updateParallax();
+
+    // Preload images for smoother transitions
+    const imageUrls = [
+      "https://minicom.risingbamboo.com/wp-content/uploads/2022/09/home1-banner-3.avif",
+      "https://minicom.risingbamboo.com/wp-content/uploads/2022/09/home1-banner-1.avif",
+      "https://minicom.risingbamboo.com/wp-content/uploads/2022/09/home1-banner-2.avif",
+      "https://picsum.photos/id/1045/1200/600"
+    ];
+
+    imageUrls.forEach(url => {
+      const img = new Image();
+      img.src = url;
+    });
+  </script>
+  </body>
 </html>

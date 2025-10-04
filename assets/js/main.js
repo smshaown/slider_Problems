@@ -26,6 +26,16 @@
         $(this).css("background", $(this).attr("data-circle-bar"))
     })
 
+    // data hotspot position (top/left/right/bottom)
+    $("[data-top], [data-left], [data-right], [data-bottom]").each(function () {
+        const cssProps = {}
+        if ($(this).attr("data-top")) cssProps.top = $(this).attr("data-top")
+        if ($(this).attr("data-left")) cssProps.left = $(this).attr("data-left")
+        if ($(this).attr("data-right")) cssProps.right = $(this).attr("data-right")
+        if ($(this).attr("data-bottom")) cssProps.bottom = $(this).attr("data-bottom")
+        $(this).css(cssProps)
+    })
+
 
     // $('.popup-image').magnificPopup({
     //     type: 'image'

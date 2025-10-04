@@ -1,34 +1,120 @@
 @use '../utils/' as *;
 
-.mt-product-video__wrapper {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 24px;
-    margin-top: 20px;
-}
+$product-border-radius: 3px;
+$hotspot-size: 20px; // w-5 h-5
+$hotspot-inner-size: 12px;
+$cart-btn-size: 50px;
 
-.mt-product-video-card {
+.product-with-hotspots {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: $product-border-radius;
+  background: #fff;
+
+  &__image-wrapper {
     width: 100%;
-    border-radius: 8px;
+    height: 100%;
     overflow: hidden;
-    background: #fff;
-    font-family: sans-serif;
-    transition: box-shadow 0.3s ease;
 
+    & .product-with-hotspots__image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
 
-    &__media {
-        width: 100%;
-        aspect-ratio: 3 / 4;
-        // max-height: 350px;
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
 
-        &>video,
-        &>img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
+  &__hotspot {
+    position: absolute;
+    width: $hotspot-size;
+    height: $hotspot-size;
+    background: transparent;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 1;
+    top: var(--top);
+    left: var(--left);
+    transform: translate(-50%, -50%);
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: $hotspot-inner-size;
+      height: $hotspot-inner-size;
+      background: #fff;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      opacity: 1;
+      transition: all 0.3s ease-in-out;
     }
 
+    &:hover {
+      transform: translate(-50%, -50%) scale(1.1);
 
+      &::before {
+        opacity: 0.5;
+      }
+    }
+
+    // Ripple effect
+    .ripple {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      border: 2px solid rgba(255, 255, 255, 0.8);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      animation: ripple-animation 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      pointer-events: none;
+    }
+
+    // Multiple ripples for enhanced effect
+    &::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      border: 2px solid rgba(255, 255, 255, 0.6);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      animation: ripple-animation 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      animation-delay: 0.5s;
+      pointer-events: none;
+    }
+  }
+}
+
+@keyframes ripple-animation {
+  0% {
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+  }
+  100% {
+    width: 200%;
+    height: 200%;
+    opacity: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-with-hotspots {
+    width: 90%;
+    height: auto;
+  }
 }
