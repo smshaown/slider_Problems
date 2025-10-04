@@ -2206,24 +2206,24 @@ img {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.3s ease;
-}
-.product-with-hotspots__image-wrapper .product-with-hotspots__image:hover {
-  transform: scale(1.05);
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
 }
 .product-with-hotspots__hotspot {
   position: absolute;
   width: 20px;
   height: 20px;
-  background: transparent;
-  border: 1px solid #fff;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(4px);
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
   border-radius: 50%;
   cursor: pointer;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   z-index: 1;
   top: var(--top);
   left: var(--left);
   transform: translate(-50%, -50%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15), 0 0 0 0 rgba(255, 255, 255, 0.4);
+  animation: pulse-glow 2.5s ease-in-out infinite;
 }
 .product-with-hotspots__hotspot::before {
   content: "";
@@ -2234,15 +2234,33 @@ img {
   height: 12px;
   background: #fff;
   border-radius: 50%;
-  transform: translate(-50%, -50%);
-  opacity: 1;
-  transition: all 0.3s ease-in-out;
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 0.9;
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
 }
 .product-with-hotspots__hotspot:hover {
-  transform: translate(-50%, -50%) scale(1.1);
+  transform: translate(-50%, -50%) scale(1.15);
+  background: rgba(255, 255, 255, 0.35);
+  border-color: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25), 0 0 20px rgba(255, 255, 255, 0.3);
 }
 .product-with-hotspots__hotspot:hover::before {
-  opacity: 0.5;
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1.1);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
+}
+.product-with-hotspots__hotspot:hover .ripple {
+  animation-play-state: paused;
+  opacity: 0.3;
+}
+.product-with-hotspots__hotspot:hover::after {
+  animation-play-state: paused;
+  opacity: 0.2;
+}
+.product-with-hotspots__hotspot:active {
+  transform: translate(-50%, -50%) scale(0.95);
+  transition: transform 0.1s ease;
 }
 .product-with-hotspots__hotspot .ripple {
   position: absolute;
@@ -2250,10 +2268,10 @@ img {
   left: 50%;
   width: 100%;
   height: 100%;
-  border: 2px solid rgba(255, 255, 255, 0.8);
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
   border-radius: 50%;
   transform: translate(-50%, -50%);
-  animation: ripple-animation 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation: ripple-animation 3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
   pointer-events: none;
 }
 .product-with-hotspots__hotspot::after {
@@ -2263,11 +2281,11 @@ img {
   left: 50%;
   width: 100%;
   height: 100%;
-  border: 2px solid rgba(255, 255, 255, 0.6);
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
   border-radius: 50%;
   transform: translate(-50%, -50%);
-  animation: ripple-animation 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-  animation-delay: 0.5s;
+  animation: ripple-animation 3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation-delay: 1s;
   pointer-events: none;
 }
 
@@ -2275,18 +2293,51 @@ img {
   0% {
     width: 100%;
     height: 100%;
-    opacity: 1;
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
   }
   100% {
-    width: 200%;
-    height: 200%;
+    width: 250%;
+    height: 250%;
     opacity: 0;
+  }
+}
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15), 0 0 0 0 rgba(255, 255, 255, 0.4);
+  }
+  50% {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2), 0 0 0 4px rgba(255, 255, 255, 0.15);
   }
 }
 @media (max-width: 768px) {
   .product-with-hotspots {
     width: 90%;
     height: auto;
+  }
+  .product-with-hotspots__hotspot {
+    width: 24px;
+    height: 24px;
+  }
+  .product-with-hotspots__hotspot::before {
+    width: 14px;
+    height: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-with-hotspots__hotspot {
+    animation: none;
+  }
+  .product-with-hotspots__hotspot .ripple, .product-with-hotspots__hotspot::after {
+    animation: none;
+  }
+  .product-with-hotspots__image-wrapper .product-with-hotspots__image {
+    transition: none;
+  }
+  .product-with-hotspots__image-wrapper .product-with-hotspots__image:hover {
+    transform: none;
   }
 }
 .mt-header__main {
