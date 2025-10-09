@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Hotspot Section</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f5f5;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    /* Section Header */
+    .mt-section-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .mt-section-title {
+      font-size: 42px;
+      font-weight: 700;
+      color: #222;
+      margin-bottom: 15px;
+    }
+
+    .mt-section-subtitle {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    /* View Toggle */
+    .mt-view-toggle {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .mt-view-btn {
+      padding: 10px 24px;
+      border: 2px solid #ddd;
+      background: white;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      color: #666;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .mt-view-btn:hover {
+      border-color: #333;
+      color: #333;
+      transform: translateY(-2px);
+    }
+
+    .mt-view-btn.active {
+      background: #333;
+      color: white;
+      border-color: #333;
+    }
+
+    /* Grid Layout */
+    .mt-hotspot-products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      opacity: 0;
+      animation: fadeInUp 0.6s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+    }
+
+    .mt-hotspot-products.slider-view {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 20px;
+      padding-bottom: 20px;
+    }
+
+    .mt-hotspot-products.slider-view .mt-hotspot-product {
+      flex: 0 0 320px;
+      scroll-snap-align: start;
+    }
+
+    /* Product Card */
+    .mt-hotspot-product {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .mt-hotspot-product:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    .mt-hotspot-product__image-wrapper {
+      position: relative;
+      width: 100%;
+      height: 400px;
+      overflow: hidden;
+      background: #f8f8f8;
+    }
+
+    .mt-hotspot-product__image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .mt-hotspot-product:hover .mt-hotspot-product__image {
+      transform: scale(1.05);
+    }
+
+    /* Video Toggle Button */
+    .mt-video-toggle {
+      position: absolute;
+      top: 16px;
+      right: -50px;
+      width: 44px;
+      height: 44px;
+      border: none;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      cursor: pointer;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .mt-hotspot-product__image-wrapper:hover .mt-video-toggle {
+      right: 16px;
+    }
+
+    .mt-video-toggle:hover {
+      background: white;
+      transform: scale(1.1);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .mt-video-toggle:active {
+      transform: scale(0.95);
+    }
+
+    .mt-video-icon {
+      font-size: 16px;
+      color: #333;
+    }
+
+    /* Hotspot */
+    .mt-hotspot {
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      border: 2px solid rgba(255, 255, 255, 0.95);
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(4px);
+      cursor: pointer;
+      z-index: 5;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      animation: pulse-glow 2.5s ease-in-out infinite;
+    }
+
+    .mt-hotspot::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 10px;
+      height: 10px;
+      background: white;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    }
+
+    .mt-hotspot:hover {
+      transform: scale(1.2);
+      background: rgba(255, 255, 255, 0.4);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .mt-hotspot:hover .mt-ripple,
+    .mt-hotspot:hover::after {
+      animation-play-state: paused;
+      opacity: 0.2;
+    }
+
+    .mt-ripple {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      border: 2px solid rgba(255, 255, 255, 0.8);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      animation: ripple-animation 3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+
+    .mt-hotspot::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      height: 100%;
+      border: 2px solid rgba(255, 255, 255, 0.6);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      animation: ripple-animation 3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      animation-delay: 1s;
+    }
+
+    @keyframes ripple-animation {
+      0% {
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        width: 280%;
+        height: 280%;
+        opacity: 0;
+      }
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% {
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      }
+      50% {
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2), 0 0 0 6px rgba(255, 255, 255, 0.15);
+      }
+    }
+
+    /* Tooltip */
+    .mt-hotspot-tooltip {
+      position: absolute;
+      bottom: calc(100% + 15px);
+      left: 50%;
+      transform: translateX(-50%) translateY(10px);
+      background: white;
+      padding: 16px;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+      min-width: 240px;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      pointer-events: none;
+      z-index: 100;
+    }
+
+    .mt-hotspot-tooltip::after {
+      content: '';
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border: 8px solid transparent;
+      border-top-color: white;
+    }
+
+    .mt-hotspot:hover .mt-hotspot-tooltip {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .mt-tooltip-image {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    .mt-tooltip-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #222;
+      margin-bottom: 6px;
+    }
+
+    .mt-tooltip-price {
+      font-size: 16px;
+      font-weight: 700;
+      color: #e74c3c;
+      margin-bottom: 10px;
+    }
+
+    .mt-tooltip-btn {
+      width: 100%;
+      padding: 8px;
+      background: #333;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .mt-tooltip-btn:hover {
+      background: #000;
+      transform: translateY(-2px);
+    }
+
+    /* Quick View Modal */
+    .mt-quickview-modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+      padding: 20px;
+    }
+
+    .mt-quickview-modal.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .mt-quickview-content {
+      background: white;
+      border-radius: 16px;
+      max-width: 900px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      padding: 40px;
+      transform: scale(0.9);
+      transition: transform 0.3s ease;
+      position: relative;
+    }
+
+    .mt-quickview-modal.active .mt-quickview-content {
+      transform: scale(1);
+    }
+
+    .mt-quickview-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 36px;
+      height: 36px;
+      border: none;
+      background: #f5f5f5;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+      z-index: 10;
+    }
+
+    .mt-quickview-close:hover {
+      background: #333;
+      color: white;
+      transform: rotate(90deg);
+    }
+
+    .mt-quickview-image {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .mt-quickview-details h2 {
+      font-size: 28px;
+      margin-bottom: 12px;
+      color: #222;
+    }
+
+    .mt-quickview-price {
+      font-size: 32px;
+      font-weight: 700;
+      color: #e74c3c;
+      margin-bottom: 20px;
+    }
+
+    .mt-quickview-description {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #666;
+      margin-bottom: 24px;
+    }
+
+    .mt-quickview-options {
+      margin-bottom: 24px;
+    }
+
+    .mt-option-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .mt-size-options {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .mt-size-btn {
+      padding: 10px 20px;
+      border: 2px solid #ddd;
+      background: white;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .mt-size-btn:hover,
+    .mt-size-btn.active {
+      border-color: #333;
+      background: #333;
+      color: white;
+    }
+
+    .mt-quickview-actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    .mt-add-to-cart,
+    .mt-buy-now {
+      flex: 1;
+      padding: 16px;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .mt-add-to-cart {
+      background: #333;
+      color: white;
+    }
+
+    .mt-add-to-cart:hover {
+      background: #000;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .mt-buy-now {
+      background: #e74c3c;
+      color: white;
+    }
+
+    .mt-buy-now:hover {
+      background: #c0392b;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(231, 76, 60, 0.3);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .mt-section-title {
+        font-size: 32px;
+      }
+
+      .mt-quickview-content {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 24px;
+      }
+
+      .mt-hotspot-products {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+      }
+
+      .mt-hotspot-product__image-wrapper {
+        height: 320px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Section Header -->
+    <header class="mt-section-header">
+      <h2 class="mt-section-title">Shop the Look</h2>
+      <p class="mt-section-subtitle">Click on the hotspots to explore products</p>
+      
+      <!-- View Toggle -->
+      <div class="mt-view-toggle">
+        <button class="mt-view-btn active" data-view="grid">
+          <i class="fas fa-grid"></i> Grid View
+        </button>
+        <button class="mt-view-btn" data-view="slider">
+          <i class="fas fa-slider"></i> Slider View
+        </button>
+      </div>
+    </header>
+
+    <!-- Products Grid -->
+    <div class="mt-hotspot-products">
+      
+      <!-- Product 1 -->
+      <div class="mt-hotspot-product">
+        <div class="mt-hotspot-product__image-wrapper">
+          <img class="mt-hotspot-product__image" src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&h=800&fit=crop" alt="Product">
+        </div>
+
+        <button class="mt-hotspot" style="top: 57%; left: 42%;" data-product="1">
+          <span class="mt-ripple"></span>
+          <div class="mt-hotspot-tooltip">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=240&h=120&fit=crop" alt="T-Shirt" class="mt-tooltip-image">
+            <div class="mt-tooltip-title">Premium Cotton T-Shirt</div>
+            <div class="mt-tooltip-price">$49.99</div>
+            <button class="mt-tooltip-btn">Quick View</button>
+          </div>
+        </button>
+
+        <button class="mt-hotspot" style="top: 25%; left: 43%;" data-product="2">
+          <span class="mt-ripple"></span>
+          <div class="mt-hotspot-tooltip">
+            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=240&h=120&fit=crop" alt="Watch" class="mt-tooltip-image">
+            <div class="mt-tooltip-title">Classic Wristwatch</div>
+            <div class="mt-tooltip-price">$129.99</div>
+            <button class="mt-tooltip-btn">Quick View</button>
+          </div>
+        </button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="mt-hotspot-product">
+        <div class="mt-hotspot-product__image-wrapper">
+          <img class="mt-hotspot-product__image" src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?w=600&h=800&fit=crop" alt="Product">
+        </div>
+
+        <button class="mt-hotspot" style="top: 60%; left: 50%;" data-product="3">
+          <span class="mt-ripple"></span>
+          <div class="mt-hotspot-tooltip">
+            <img src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?w=240&h=120&fit=crop" alt="Sneakers" class="mt-tooltip-image">
+            <div class="mt-tooltip-title">Sport Sneakers</div>
+            <div class="mt-tooltip-price">$89.99</div>
+            <button class="mt-tooltip-btn">Quick View</button>
+          </div>
+        </button>
+
+        <button class="mt-hotspot" style="top: 30%; left: 45%;" data-product="4">
+          <span class="mt-ripple"></span>
+          <div class="mt-hotspot-tooltip">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=240&h=120&fit=crop" alt="Jacket" class="mt-tooltip-image">
+            <div class="mt-tooltip-title">Denim Jacket</div>
+            <div class="mt-tooltip-price">$159.99</div>
+            <button class="mt-tooltip-btn">Quick View</button>
+          </div>
+        </button>
+      </div>
+
+      <!-- Product 3 - Video -->
+      <div class="mt-hotspot-product">
+        <div class="mt-hotspot-product__image-wrapper">
+          <video class="mt-hotspot-product__image" src="https://videos.pexels.com/video-files/3762102/3762102-sd_640_360_25fps.mp4" autoplay loop muted playsinline></video>
+
+          <button class="mt-video-toggle">
+            <i class="fa-solid fa-pause mt-video-icon"></i>
+          </button>
+        </div>
+
+        <button class="mt-hotspot" style="top: 50%; left: 50%;" data-product="5">
+          <span class="mt-ripple"></span>
+          <div class="mt-hotspot-tooltip">
+            <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=240&h=120&fit=crop" alt="Backpack" class="mt-tooltip-image">
+            <div class="mt-tooltip-title">Urban Backpack</div>
+            <div class="mt-tooltip-price">$79.99</div>
+            <button class="mt-tooltip-btn">Quick View</button>
+          </div>
+        </button>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="mt-hotspot-product">
+        <div class="mt-hotspot-product__image-wrapper">
+          <img class="mt-hotspot-product__image" src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600&h=800&fit=crop" alt="Product">
+        </div>
+
+        <button class="mt-hotspot" style="top: 55%; left: 48%;" data-product="6">
+          <span class="mt-ripple"></span>
+          <div class="mt-hotspot-tooltip">
+            <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=240&h=120&fit=crop" alt="Hoodie" class="mt-tooltip-image">
+            <div class="mt-tooltip-title">Comfort Hoodie</div>
+            <div class="mt-tooltip-price">$69.99</div>
+            <button class="mt-tooltip-btn">Quick View</button>
+          </div>
+        </button>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="mt-hotspot-product">
+        <div class="mt-hotspot-product__image-wrapper">
+          <img class="mt-hotspot-product__image" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=800&fit=crop" alt="Product">
+        </div>
+
+        <button class="mt-hotspot" style="top: 45%; left: 52%;" data-product="7">
+          <span class="mt-ripple"></span>
+          <div class="mt-hotspot-tooltip">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=240&h=120&fit=crop" alt="Fashion" class="mt-tooltip-image">
+            <div class="mt-tooltip-title">Designer Outfit</div>
+            <div class="mt-tooltip-price">$199.99</div>
+            <button class="mt-tooltip-btn">Quick View</button>
+          </div>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Quick View Modal -->
+  <div class="mt-quickview-modal">
+    <div class="mt-quickview-content">
+      <button class="mt-quickview-close">
+        <i class="fas fa-times"></i>
+      </button>
+      
+      <div class="mt-quickview-image-wrapper">
+        <img class="mt-quickview-image" src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&h=800&fit=crop" alt="Product">
+      </div>
+      
+      <div class="mt-quickview-details">
+        <h2>Premium Cotton T-Shirt</h2>
+        <div class="mt-quickview-price">$49.99</div>
+        <p class="mt-quickview-description">
+          Experience ultimate comfort with our premium cotton t-shirt. Crafted from 100% organic cotton, this versatile piece features a relaxed fit and breathable fabric perfect for everyday wear. Available in multiple colors and sizes.
+        </p>
+        
+        <div class="mt-quickview-options">
+          <label class="mt-option-label">Select Size:</label>
+          <div class="mt-size-options">
+            <button class="mt-size-btn">S</button>
+            <button class="mt-size-btn active">M</button>
+            <button class="mt-size-btn">L</button>
+            <button class="mt-size-btn">XL</button>
+            <button class="mt-size-btn">XXL</button>
+          </div>
+        </div>
+
+        <div class="mt-quickview-actions">
+          <button class="mt-add-to-cart">
+            <i class="fas fa-shopping-cart"></i> Add to Cart
+          </button>
+          <button class="mt-buy-now">
+            <i class="fas fa-bolt"></i> Buy Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Video Toggle
+    document.querySelectorAll('.mt-video-toggle').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const video = this.closest('.mt-hotspot-product__image-wrapper').querySelector('video');
+        const icon = this.querySelector('.mt-video-icon');
+        
+        if (video.paused) {
+          video.play();
+          icon.classList.remove('fa-play');
+          icon.classList.add('fa-pause');
+        } else {
+          video.pause();
+          icon.classList.remove('fa-pause');
+          icon.classList.add('fa-play');
+        }
+      });
+    });
+
+    // View Toggle
+    document.querySelectorAll('.mt-view-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.mt-view-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        
+        const view = this.dataset.view;
+        const productsContainer = document.querySelector('.mt-hotspot-products');
+        
+        if (view === 'slider') {
+          productsContainer.classList.add('slider-view');
+        } else {
+          productsContainer.classList.remove('slider-view');
+        }
+      });
+    });
+
+    // Quick View Modal
+    const modal = document.querySelector('.mt-quickview-modal');
+    const modalClose = document.querySelector('.mt-quickview-close');
+
+    document.querySelectorAll('.mt-tooltip-btn, .mt-hotspot').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        if (!e.target.classList.contains('mt-tooltip-btn') && e.target.closest('.mt-tooltip-btn')) {
+          return;
+        }
+        modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    modalClose.addEventListener('click', () => {
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+
+    // Size Selection
+    document.querySelectorAll('.mt-size-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.mt-size-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+      });
+    });
+
+    // Add to Cart
+    document.querySelector('.mt-add-to-cart').addEventListener('click', () => {
+      alert('Product added to cart!');
+    });
+
+    // Buy Now
+    document.querySelector('.mt-buy-now').addEventListener('click', () => {
+      alert('Proceeding to checkout!');
+    });
+  </script>
+
+</body>
+</html>

@@ -4,11 +4,6 @@ $mt-border-radius-sm: 3px;
 $mt-hotspot-size: 20px;
 $mt-hotspot-inner-size: 12px;
 
-
-
-
-
-
 .mt-hotspot-products {
   .mt-hotspot-product {
     position: relative;
@@ -22,6 +17,7 @@ $mt-hotspot-inner-size: 12px;
       width: 100%;
       height: 100%;
       overflow: hidden;
+      position: relative;
     }
 
     &__image {
@@ -30,14 +26,62 @@ $mt-hotspot-inner-size: 12px;
       object-fit: cover;
       display: block;
       transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      aspect-ratio: 3 / 4;
+    }
+
+    .mt-video-toggle {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 42px;
+      height: 42px;
+      border: none;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      cursor: pointer;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+      opacity: 0;
+      transform: translate(20px, -20px) scale(0.8);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+      &:hover {
+        background: #fff;
+        transform: scale(1.1);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      &:active {
+        transform: scale(0.95);
+      }
+
+      .mt-video-icon {
+        font-size: 16px;
+        color: #333;
+        transition: color 0.3s ease;
+      }
+
+      &.paused .mt-video-icon {
+        color: #666;
+      }
+    }
+
+    &__image-wrapper:hover .mt-video-toggle {
+      opacity: 1;
+      transform: translate(0, 0) scale(1);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     }
 
     .mt-hotspot {
       position: absolute;
       width: $mt-hotspot-size;
       height: $mt-hotspot-size;
-      // top: var(--top);
-      // left: var(--left);
+      top: var(--top);
+      left: var(--left);
       transform: translate(-50%, -50%);
       border: 1.5px solid rgba(255, 255, 255, 0.9);
       border-radius: 50%;

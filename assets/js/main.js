@@ -121,6 +121,22 @@
         moveAnimation(activeIndex);
     });
 
+    // Video toggle code
+   $('.mt-video-toggle').on('click', function () {
+        var $btn = $(this);
+        var $video = $btn.closest('.mt-hotspot-product__image-wrapper').find('video').get(0);
+        var $icon = $btn.find('.mt-video-icon');
+
+        if ($video.paused) {
+        $video.play();
+        $icon.removeClass('fa-play').addClass('fa-pause');
+        $btn.removeClass('paused');
+        } else {
+        $video.pause();
+        $icon.removeClass('fa-pause').addClass('fa-play');
+        $btn.addClass('paused');
+        }
+    });
 
 
     // Banner 1 Slider 
