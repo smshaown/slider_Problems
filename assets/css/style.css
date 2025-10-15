@@ -2201,6 +2201,7 @@ img {
   height: 100%;
   overflow: hidden;
   position: relative;
+  aspect-ratio: 3/5;
 }
 .mt-hotspot-products .mt-hotspot-product__image {
   width: 100%;
@@ -2208,7 +2209,7 @@ img {
   object-fit: cover;
   display: block;
   transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-  aspect-ratio: 3/4;
+  aspect-ratio: 3/5;
 }
 .mt-hotspot-products .mt-hotspot-product .mt-video-toggle {
   position: absolute;
@@ -2346,6 +2347,12 @@ img {
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2), 0 0 0 4px rgba(255, 255, 255, 0.15);
   }
 }
+.host_sport_products_container {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
 .mt-header__main {
   border-bottom: 1px solid var(--mt-border-color);
 }

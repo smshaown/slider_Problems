@@ -18,6 +18,7 @@ $mt-hotspot-inner-size: 12px;
       height: 100%;
       overflow: hidden;
       position: relative;
+       aspect-ratio: 3 / 5;
     }
 
     &__image {
@@ -26,7 +27,7 @@ $mt-hotspot-inner-size: 12px;
       object-fit: cover;
       display: block;
       transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-      aspect-ratio: 3 / 4;
+      aspect-ratio: 3 / 5;
     }
 
     .mt-video-toggle {
@@ -181,4 +182,11 @@ $mt-hotspot-inner-size: 12px;
   50% {
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2), 0 0 0 4px rgba(255, 255, 255, 0.15);
   }
+}
+
+
+.host_sport_products_container{
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
 }
