@@ -35,6 +35,14 @@
         if ($(this).attr("data-bottom")) cssProps.bottom = $(this).attr("data-bottom")
         $(this).css(cssProps)
     })
+    // data width and height 
+    $("[data-width], [data-height]").each(function () {
+        const cssProps = {}
+        if ($(this).attr("data-width")) cssProps.width = $(this).attr("data-width")
+        if ($(this).attr("data-height")) cssProps.height = $(this).attr("data-height")
+        $(this).css(cssProps)
+        })
+
 
 
     // $('.popup-image').magnificPopup({
