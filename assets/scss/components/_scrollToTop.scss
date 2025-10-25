@@ -1,15 +1,12 @@
 @use '../utils/' as *;
 
-
-
 // =======================
 // Scroll To Top Button
 // =======================
-
 .scrollToTop {
   position: fixed;
   bottom: 20px;
-  right: 20px;
+  left: 20px;
   height: 55px;
   width: 55px;
   background-color: var(--mt-white-color);
@@ -17,11 +14,21 @@
   overflow: hidden;
   cursor: pointer;
   z-index: 999;
-  transition: 0.5s;
-  display: none;
+  display: block;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(100px); 
+  transition: opacity 0.4s ease, visibility 0.4s ease, transform 0.5s ease;
+
+  &.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0); 
+  }
 
   &:hover {
-    transform: translateY(-15%);
+    transform: translateY(-15px) !important;
   }
 
   @media (max-width: 991px) {
@@ -29,7 +36,6 @@
     width: 40px;
   }
 
-  // Arrow icon section
   .arrowUp {
     position: absolute;
     inset: 0;
@@ -44,6 +50,11 @@
     i {
       font-size: 19px;
     }
+    svg{
+      width: 24px;
+      height: 24px;
+    }
+
   }
 
   // Water wave effect
@@ -53,7 +64,7 @@
     z-index: 2;
     transform: translateY(100%);
     background-color: var(--mt-theme-color);
-    transition: all 0.3s;
+    transition: transform 0.1s linear; 
 
     svg use {
       position: relative;
