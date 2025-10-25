@@ -180,7 +180,7 @@ JS TABLE OF CONTENTS
 
 
     /*===========================================
-	==         Scroll To Top         ==
+	==         Scroll To Top         =
 	=============================================*/
     
   function scrollTop() {

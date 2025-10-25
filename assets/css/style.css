@@ -2353,67 +2353,6 @@ img {
   gap: 16px;
 }
 
-.swiper {
-  width: 100%;
-  height: 100%;
-}
-
-.swiper-slide {
-  text-align: center;
-  font-size: 18px;
-  background: #444;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.swiper-slide img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.swiper {
-  width: 100%;
-  height: 300px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.swiper-slide {
-  background-size: cover;
-  background-position: center;
-}
-
-.mySwiper2 {
-  height: 80%;
-  width: 100%;
-}
-
-.mySwiper {
-  height: 20%;
-  box-sizing: border-box;
-  padding: 10px 0;
-}
-
-.mySwiper .swiper-slide {
-  width: 25%;
-  height: 100%;
-  opacity: 0.4;
-}
-
-.mySwiper .swiper-slide-thumb-active {
-  opacity: 1;
-}
-
-.swiper-slide img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 .mt-hero {
   position: relative;
   width: 100%;
@@ -2597,14 +2536,14 @@ img {
   inset: 0;
   z-index: 2;
   transform: translateY(100%);
-  background-color: var(--mt---theme-color);
+  background-color: var(--mt-theme-color);
   transition: all 0.3s;
 }
 .scrollToTop .water svg use {
   position: relative;
   bottom: -1px;
   margin-bottom: -1px;
-  fill: var(--mt---theme-color) !important;
+  fill: var(--mt-theme-color) !important;
 }
 .scrollToTop .water .water_wave {
   width: 200%;

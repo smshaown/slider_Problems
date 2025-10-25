@@ -52,14 +52,14 @@
     inset: 0;
     z-index: 2;
     transform: translateY(100%);
-    background-color: var(--mt---theme-color);
+    background-color: var(--mt-theme-color);
     transition: all 0.3s;
 
     svg use {
       position: relative;
       bottom: -1px;
       margin-bottom: -1px;
-      fill: var(--mt---theme-color) !important;
+      fill: var(--mt-theme-color) !important;
     }
 
     .water_wave {
