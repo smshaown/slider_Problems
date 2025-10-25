@@ -1,5 +1,36 @@
+/*-----------------------------------------------------------------
+
+Template Name: Mohasagor - IT Solutions HTML5 Template
+Author:  Mohasagor
+Author URI: 
+Version: 1.0.0
+Description: Mohasagor - IT Solutions HTML5 Template
+
+-------------------------------------------------------------------
+JS TABLE OF CONTENTS
+-------------------------------------------------------------------
+
+01. Preloader
+02. Scroll to Top
+03. magnificPopup
+04. Smooth Scrolling
+21.Swiper Slider
+
+------------------------------------------------------------------*/
+
+
 (function ($) {
     "use strict";
+
+    /*===========================================
+      =    On Load Function      =
+  =============================================*/
+    $(window).on("load", function () {
+        magicCursor();
+        smoothScrolling();
+    });
+
+    scrollTop();
 
     // data bg img 
     $("[data-bg-img]").each(function () {
@@ -35,13 +66,14 @@
         if ($(this).attr("data-bottom")) cssProps.bottom = $(this).attr("data-bottom")
         $(this).css(cssProps)
     })
+
     // data width and height 
     $("[data-width], [data-height]").each(function () {
         const cssProps = {}
         if ($(this).attr("data-width")) cssProps.width = $(this).attr("data-width")
         if ($(this).attr("data-height")) cssProps.height = $(this).attr("data-height")
         $(this).css(cssProps)
-        })
+    })
 
 
 
@@ -117,7 +149,7 @@
                 activeIndex = index;
                 moveAnimation(index);
             });
-            
+
             $(this).on("mouseenter", function () {
                 moveAnimation(index);
             });
@@ -130,21 +162,62 @@
     });
 
     // Video toggle code
-   $('.mt-video-toggle').on('click', function () {
+    $('.mt-video-toggle').on('click', function () {
         var $btn = $(this);
         var $video = $btn.closest('.mt-hotspot-product__image-wrapper').find('video').get(0);
         var $icon = $btn.find('.mt-video-icon');
 
         if ($video.paused) {
-        $video.play();
-        $icon.removeClass('fa-play').addClass('fa-pause');
-        $btn.removeClass('paused');
+            $video.play();
+            $icon.removeClass('fa-play').addClass('fa-pause');
+            $btn.removeClass('paused');
         } else {
-        $video.pause();
-        $icon.removeClass('fa-pause').addClass('fa-play');
-        $btn.addClass('paused');
+            $video.pause();
+            $icon.removeClass('fa-pause').addClass('fa-play');
+            $btn.addClass('paused');
         }
     });
+
+
+    /*===========================================
+	==         Scroll To Top         ==
+	=============================================*/
+    
+  function scrollTop() {
+    document.addEventListener("DOMContentLoaded", () => {
+      const box = document.querySelector(".scrollToTop"),
+        water = box?.querySelector(".water");
+
+      if (!box || !water) return;
+
+      const updateScroll = ({ scroll }) => {
+        let percent = Math.min(
+          (scroll /
+            (document.documentElement.scrollHeight - window.innerHeight)) *
+            100,
+          100
+        );
+        water.style.transform = `translateY(${100 - percent}%)`;
+        box.style.display = scroll >= 200 ? "block" : "none";
+      };
+
+      const lenis = new Lenis({ lerp: 0.1, smoothWheel: true });
+      lenis.on("scroll", updateScroll);
+
+      box.addEventListener("click", () =>
+        lenis.scrollTo(0, {
+          duration: 1.5,
+          easing: (t) => 1 - Math.pow(2, -10 * t),
+        })
+      );
+
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+      requestAnimationFrame(raf);
+    });
+  }
 
 
     // Banner 1 Slider 
@@ -222,7 +295,7 @@
         },
     });
 
-        // stop autoplay on hover
+    // stop autoplay on hover
     $(".mtblog-slider-acitve").mouseenter(function () {
         swiper.autoplay.stop();
     });
@@ -238,39 +311,39 @@
     // =========================
 
     var swiper = new Swiper(".mt-brand-active", {
-            slidesPerView: 5,
-            spaceBetween: 16,
-            loop: true,
-            autoplay: {
-                delay: 2000,
-                disableOnInteraction: false,
+        slidesPerView: 5,
+        spaceBetween: 16,
+        loop: true,
+        autoplay: {
+            delay: 2000,
+            disableOnInteraction: false,
+        },
+        pagination: {
+            el: ".mt-barnd-pagination",
+            clickable: true,
+        },
+        breakpoints: {
+            320: {
+                slidesPerView: 2,
+                spaceBetween: 10,
             },
-            pagination: {
-                el: ".mt-barnd-pagination",
-                clickable: true,
+            768: {
+                slidesPerView: 3,
             },
-            breakpoints: {
-                320: {
-                    slidesPerView: 2,
-                    spaceBetween: 10,
-                },
-                768: {
-                    slidesPerView: 3,
-                },
-                992: {
-                    slidesPerView: 4,
-                },
-                1028: {
-                    slidesPerView: 4,
-                },
-                1200: {
-                    slidesPerView: 6,
-                },
-                1400: {
-                    slidesPerView: 7,
-                },
+            992: {
+                slidesPerView: 4,
             },
-        });
+            1028: {
+                slidesPerView: 4,
+            },
+            1200: {
+                slidesPerView: 6,
+            },
+            1400: {
+                slidesPerView: 7,
+            },
+        },
+    });
 
     // stop autoplay on hover
     $(".mt-brand-active").mouseenter(function () {
