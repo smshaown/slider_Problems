@@ -160,8 +160,40 @@ JS TABLE OF CONTENTS
     });
 
     /*===========================================
+  =         Magic Cursor         =
+  =============================================*/
+    function magicCursor() {
+        $("body").append('<div class="magic-cursor"></div>');
+
+        var cursor = $(".magic-cursor");
+
+        $(window).on("mousemove", function (e) {
+            cursor.css({
+                transform: "translate(" + (e.clientX - 15) + "px," + (e.clientY - 15) + "px)",
+                visibility: "visible",
+            });
+        });
+
+        $("a, button, .theme-button, .scroll-top, .acc-btn").on("mouseenter", function () {
+            cursor.addClass("cursor-grow");
+        });
+
+        $("a, button, .theme-button, .scroll-top, .acc-btn").on("mouseleave", function () {
+            cursor.removeClass("cursor-grow");
+        });
+    }
+
+    $(document).ready(function () {
+        magicCursor();
+    });
+
+
+
+
+    /*===========================================
       = Scroll To Top (with Water Fill Animation) =
     =============================================*/
+
     $(document).ready(function () {
         const $scrollToTop = $(".scrollToTop");
         const $water = $(".water");
