@@ -271,7 +271,26 @@ JS TABLE OF CONTENTS
     =============================================*/
 
     function allSlider() {
- 
+        // Hero Slider 1 
+        if ($(".mt-grid-banner-acitve")) {
+            new Swiper(".mt-grid-banner-acitve", {
+                loop: true,
+                spaceBetween: 30,
+                centeredSlides: false,
+                autoplay: {
+                    delay: 2000,
+                    disableOnInteraction: false,
+                },
+                navigation: {
+                    nextEl: ".mt-arrow-next",
+                    prevEl: ".mt-arrow-prev",
+                },
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                },
+            });
+        }
 
         // Blog Slider
         if ($(".mtblog-slider-active")) {
@@ -346,28 +365,4 @@ JS TABLE OF CONTENTS
         }
 
     }
-
-    // Banner Slider
-    const progressCircle = document.querySelector(".autoplay-progress svg");
-    const progressContent = document.querySelector(".autoplay-progress span");
-
-    var swiper = new Swiper(".mt-grid-banner-acitve", {
-        loop: true,
-        spaceBetween: 30,
-        centeredSlides: false,
-        autoplay: {
-            delay: 2000,
-            disableOnInteraction: false,
-        },
-        navigation: {
-            nextEl: ".mt-arrow-next",
-            prevEl: ".mt-arrow-prev",
-        },
-        pagination: {
-            el: ".swiper-pagination",
-            clickable: true,
-        },
-    });
-
-
 })(jQuery);
