@@ -275,6 +275,10 @@
       display: inline-block;
       line-height: 26px;
       flex-grow: 1;
+      display: -webkit-box;       
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 1; 
+      overflow: hidden;
        @include mt-transition(); 
 
        &:hover{

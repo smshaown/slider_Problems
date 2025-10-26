@@ -1630,6 +1630,10 @@ img {
   display: inline-block;
   line-height: 26px;
   flex-grow: 1;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  overflow: hidden;
   transition: 0.3s;
 }
 .mt-product-card__info .mt-title-link:hover {
