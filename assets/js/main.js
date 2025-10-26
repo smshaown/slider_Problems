@@ -13,7 +13,8 @@ JS TABLE OF CONTENTS
 02. Scroll to Top
 03. magnificPopup
 04. Product Card Hover Cange Imags
-05. Product Tabs Hover Animations Colors 
+05. Product Tabs Hover Animations Colors
+06. All Swiper Slider 
 ------------------------------------------------------------------*/
 
 (function ($) {
@@ -208,7 +209,6 @@ JS TABLE OF CONTENTS
 
         moveAnimation(activeIndex);
     }
-
 
 
 
