@@ -271,34 +271,11 @@ JS TABLE OF CONTENTS
     =============================================*/
 
     function allSlider() {
-        // Hero Slider
-        if ($(".hero-slider1").length) {
-            new Swiper(".hero-slider1", {
-                loop: true,
-                speed: 800,
-                autoplay: {
-                    delay: 5000,
-                    disableOnInteraction: false,
-                },
-                effect: "cube",
-                cubeEffect: {
-                    shadow: true,
-                    slideShadows: true,
-                    shadowOffset: 20,
-                    shadowScale: 0.94,
-                },
-                navigation: {
-                    prevEl: ".array-prev",
-                    nextEl: ".array-next",
-                },
-                pagination: false,
-                slidesPerView: 1,
-            });
-        }
+ 
 
         // Blog Slider
-        if ($(".mtblog-slider-active")) {            
-           new Swiper(".mtblog-slider-active", {
+        if ($(".mtblog-slider-active")) {
+            var blogSwiper = new Swiper(".mtblog-slider-active", {
                 slidesPerView: 5,
                 spaceBetween: 20,
                 loop: true,
@@ -323,6 +300,48 @@ JS TABLE OF CONTENTS
                     1200: { slidesPerView: 3 },
                     1400: { slidesPerView: 4 },
                 },
+            });
+            // Mouse hover events
+            $(".mtblog-slider-active").mouseenter(function () {
+                blogSwiper.autoplay.stop();
+            });
+
+            $(".mtblog-slider-active").mouseleave(function () {
+                blogSwiper.autoplay.start();
+            });
+        }
+
+        // Brand Slider 
+        if ($(".mt-brand-active").length) {
+            var brandSwiper = new Swiper(".mt-brand-active", {
+                slidesPerView: 5,
+                spaceBetween: 16,
+                loop: true,
+                autoplay: {
+                    delay: 2000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: ".mt-barnd-pagination",
+                    clickable: true,
+                },
+                breakpoints: {
+                    320: { slidesPerView: 2, spaceBetween: 10 },
+                    768: { slidesPerView: 3 },
+                    992: { slidesPerView: 4 },
+                    1028: { slidesPerView: 4 },
+                    1200: { slidesPerView: 6 },
+                    1400: { slidesPerView: 7 },
+                },
+            });
+
+            // Mouse hover events
+            $(".mt-brand-active").mouseenter(function () {
+                brandSwiper.autoplay.stop();
+            });
+
+            $(".mt-brand-active").mouseleave(function () {
+                brandSwiper.autoplay.start();
             });
         }
 
@@ -351,36 +370,4 @@ JS TABLE OF CONTENTS
     });
 
 
-
-
-    // Brand Slider
-    var swiper = new Swiper(".mt-brand-active", {
-        slidesPerView: 5,
-        spaceBetween: 16,
-        loop: true,
-        autoplay: {
-            delay: 2000,
-            disableOnInteraction: false,
-        },
-        pagination: {
-            el: ".mt-barnd-pagination",
-            clickable: true,
-        },
-        breakpoints: {
-            320: { slidesPerView: 2, spaceBetween: 10 },
-            768: { slidesPerView: 3 },
-            992: { slidesPerView: 4 },
-            1028: { slidesPerView: 4 },
-            1200: { slidesPerView: 6 },
-            1400: { slidesPerView: 7 },
-        },
-    });
-
-    $(".mt-brand-active").mouseenter(function () {
-        swiper.autoplay.stop();
-    });
-
-    $(".mt-brand-active").mouseleave(function () {
-        swiper.autoplay.start();
-    });
 })(jQuery);
