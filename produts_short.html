@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shorts With Top</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #f5f5f5;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 60px;
+            letter-spacing: -1px;
+        }
+
+        .product-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        /* Image Section */
+        .image-container {
+            position: relative;
+        }
+
+        .main-image {
+            width: 100%;
+            border-radius: 30px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #e8f5a8 0%, #d4e896 100%);
+        }
+
+        .main-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .thumbnail-nav {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: white;
+            border-radius: 50px;
+            padding: 15px 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .thumbnail {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin: 10px 0;
+            cursor: pointer;
+            overflow: hidden;
+            border: 2px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .thumbnail:hover {
+            border-color: #333;
+        }
+
+        .thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .nav-arrow {
+            text-align: center;
+            padding: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .carousel-controls {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+            align-items: center;
+        }
+
+        .carousel-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            transition: all 0.3s;
+        }
+
+        .carousel-btn.prev {
+            background: #e8f5a8;
+        }
+
+        .carousel-btn.next {
+            background: #333;
+            color: white;
+        }
+
+        .carousel-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .carousel-dots {
+            display: flex;
+            gap: 8px;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #ddd;
+            cursor: pointer;
+        }
+
+        .dot.active {
+            background: #333;
+            width: 25px;
+            border-radius: 4px;
+        }
+
+        /* Product Details */
+        .product-details {
+            padding: 20px 0;
+        }
+
+        .price-rating {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: 500;
+        }
+
+        .rating {
+            color: #333;
+            font-size: 1.2rem;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 40px;
+        }
+
+        .size-section {
+            margin-bottom: 40px;
+        }
+
+        .size-section h3 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .size-options {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .size-btn {
+            padding: 12px 28px;
+            border: 2px solid #e0e0e0;
+            background: white;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .size-btn:hover {
+            border-color: #333;
+        }
+
+        .size-btn.active {
+            background: #333;
+            color: white;
+            border-color: #333;
+        }
+
+        .color-section {
+            margin-bottom: 40px;
+        }
+
+        .color-section h3 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .color-selector {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .quantity {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: #f5f5f5;
+            padding: 8px 20px;
+            border-radius: 50px;
+        }
+
+        .quantity-btn {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: #666;
+        }
+
+        .quantity-value {
+            font-size: 1.1rem;
+            min-width: 30px;
+            text-align: center;
+        }
+
+        .color-options {
+            display: flex;
+            gap: 15px;
+        }
+
+        .color-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 3px solid transparent;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .color-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .color-btn.active {
+            border-color: #333;
+            box-shadow: 0 0 0 2px white, 0 0 0 4px #333;
+        }
+
+        .color-btn.yellow {
+            background: #e8f5a8;
+        }
+
+        .color-btn.black {
+            background: #333;
+        }
+
+        .color-btn.purple {
+            background: #d4b5e8;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .add-cart-btn, .buy-now-btn {
+            flex: 1;
+            padding: 18px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: all 0.3s;
+        }
+
+        .add-cart-btn {
+            background: #e8d4f5;
+        }
+
+        .add-cart-btn:hover {
+            background: #d4b5e8;
+        }
+
+        .buy-now-btn {
+            background: #333;
+            color: white;
+        }
+
+        .buy-now-btn:hover {
+            background: #000;
+        }
+
+        @media (max-width: 968px) {
+            .product-section {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .action-buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Shorts With Top</h1>
+        
+        <div class="product-section">
+            <!-- Image Section -->
+            <div class="image-container">
+                <div class="main-image">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&h=800&fit=crop" alt="Model wearing yellow outfit">
+                </div>
+                
+                <div class="thumbnail-nav">
+                    <div class="nav-arrow">▲</div>
+                    <div class="thumbnail">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=100&h=100&fit=crop" alt="Thumbnail 1">
+                    </div>
+                    <div class="thumbnail">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=100&h=100&fit=crop" alt="Thumbnail 2">
+                    </div>
+                    <div class="thumbnail">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=100&h=100&fit=crop" alt="Thumbnail 3">
+                    </div>
+                    <div class="nav-arrow">▼</div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev">←</button>
+                    <div class="carousel-dots">
+                        <div class="dot active"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                    <button class="carousel-btn next">→</button>
+                </div>
+            </div>
+
+            <!-- Product Details -->
+            <div class="product-details">
+                <div class="price-rating">
+                    <div class="price">368000</div>
+                    <div class="rating">★ ★ ★ ★ ★</div>
+                </div>
+
+                <p class="description">
+                    Experience a harmonious blend of premium sound quality and ergonomic design that allows.
+                </p>
+
+                <div class="size-section">
+                    <h3>Size</h3>
+                    <div class="size-options">
+                        <button class="size-btn">S</button>
+                        <button class="size-btn">M</button>
+                        <button class="size-btn active">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                </div>
+
+                <div class="color-section">
+                    <h3>Color/Black</h3>
+                    <div class="color-selector">
+                        <div class="quantity">
+                            <button class="quantity-btn">−</button>
+                            <span class="quantity-value">01</span>
+                            <button class="quantity-btn">+</button>
+                        </div>
+                        <div class="color-options">
+                            <button class="color-btn yellow"></button>
+                            <button class="color-btn black active"></button>
+                            <button class="color-btn purple"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="add-cart-btn">Add to Cart <span>+</span></button>
+                    <button class="buy-now-btn">Buy it now <span>→</span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Size selection
+        document.querySelectorAll('.size-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Color selection
+        document.querySelectorAll('.color-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.color-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Quantity controls
+        let quantity = 1;
+        const quantityValue = document.querySelector('.quantity-value');
+        
+        document.querySelectorAll('.quantity-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (this.textContent === '+') {
+                    quantity++;
+                } else if (quantity > 1) {
+                    quantity--;
+                }
+                quantityValue.textContent = quantity.toString().padStart(2, '0');
+            });
+        });
+
+        // Carousel controls
+        let currentSlide = 0;
+        const dots = document.querySelectorAll('.dot');
+        
+        document.querySelector('.carousel-btn.next').addEventListener('click', () => {
+            currentSlide = (currentSlide + 1) % 3;
+            updateCarousel();
+        });
+        
+        document.querySelector('.carousel-btn.prev').addEventListener('click', () => {
+            currentSlide = (currentSlide - 1 + 3) % 3;
+            updateCarousel();
+        });
+        
+        function updateCarousel() {
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+    </script>
+</body>
+</html>

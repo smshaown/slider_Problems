@@ -2000,7 +2000,7 @@
   <!--========== Product Highlight Section Start ==========-->
   <section class="mt-product-highlight-area pt-80 pb-80 fix ">
     <div class="container">
-      <header class="mt-section-header text-center">
+      <header class="mt-section-header text-center mb-40">
         <h2 class="mt-section-title">Shop the Look</h2>
       </header>
 
@@ -2525,7 +2525,29 @@
       spaceBetween: 10,
       slidesPerView: 3,
       freeMode: true,
+       direction: "vertical",
       watchSlidesProgress: true,
+      breakpoints: {
+        320: {
+          slidesPerView: 1,
+          spaceBetween: 10
+        },
+        768: {
+          slidesPerView: 2,
+        },
+        992: {
+          slidesPerView: 2,
+        },
+        1028: {
+          slidesPerView: 2,
+        },
+        1200: {
+          slidesPerView: 3,
+        },
+        1400: {
+          slidesPerView: 3,
+        },
+      },
     });
     var swiper2 = new Swiper(".productHighlightMain", {
       loop: true,
