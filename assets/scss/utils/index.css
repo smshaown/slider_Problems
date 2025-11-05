@@ -1,0 +1,18 @@
+:root {
+  --mt-body-color: #fff;
+  --mt-theme-color: #ff6f61;
+  --mt-primary-color: #ff6f61;
+  --mt-primary-color-hover: #113534;
+  --mt-white-color: #fff;
+  --mt-black-color: #000;
+  --mt-border-color: #efefef;
+  --mt-secondary-color: #fff2f1;
+  --mt-gray-color: #4d4d4d;
+}
+
+:root {
+  --mt-font-body: "Bricolage Grotesque", sans-serif;
+  --mt-font-heading: "Bricolage Grotesque", sans-serif;
+  --mt-font-sub-heading: "Bricolage Grotesque", sans-serif;
+  --mt-font-sub-heading-2: "Bricolage Grotesque", sans-serif;
+}/*# sourceMappingURL=index.css.map */

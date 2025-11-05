@@ -1,1 +1,0 @@
-sass --watch "D:\selim-rana-themes\clothing\assets\scss\main.scss":"D:\selim-rana-themes\clothing\assets\css\style.css"
