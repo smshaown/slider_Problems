@@ -31,7 +31,7 @@
 
         .swiper-slide {
             width: auto;
-            height: 400px;
+            height: 100%;
 
             img {
                 display: block;
@@ -49,8 +49,8 @@
         overflow: hidden;
 
         .swiper-slide {
-            width: 100px;
-            height: 100px;
+            width: 100%;
+            height: 100%;
             text-align: center;
             overflow: hidden;
             opacity: .1;
@@ -65,19 +65,19 @@
             }
         }
 
-      
+
     }
 }
 
-  .thumbs-img {
-            aspect-ratio: 1 / 1;
-            width: 100%;
-            height: 100%;
-            border-radius: 50%;
-        }
+.thumbs-img {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
 
-        .thumbs-img img {
-            width: 100%;
-            height: 100%;
-             border-radius: 50%;
-        }
+.thumbs-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
